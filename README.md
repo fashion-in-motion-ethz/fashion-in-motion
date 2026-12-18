@@ -20,6 +20,7 @@ thinking: family-level F1 0.81, $15.18 per 1,000 videos). End to end: F1 0.78, a
 | [`bench/`](bench/) | Benchmark: one config per method, frozen runs, scoring, MLflow store, Pareto fronts. Video type: all 66 configurations, prompt fixes, confidence thresholds | 4.1, 5, 6.1, 6.4 | Vassili De Palma (video type), Christophe Hatoum (shared benchmark, full-length runs) |
 | [`garments_step4/`](garments_step4/) | Garment extraction: inputs, prompts, scoring, paired tests, plots and tables | 4.2, 6.2, 6.3 | Hugo Posada Saiz |
 | [`audio_routing/`](audio_routing/) | Transcripts of the audio and a test of routing by speech | 7 | Juan Carlos Meyer |
+| [`docs/`](docs/) | The poster's QR pages, served by GitHub Pages: what every method name in the two plots means, with all results (video type: 66 configurations; garments: 17 methods) | 6 | Hugo Posada Saiz |
 | [`pipeline/`](pipeline/), `run.py`, [`simple/`](simple/), [`results/`](results/), [`eval/`](eval/), [`demo/`](demo/), [`tests/`](tests/) | First prototype: YOLO keyframe pipeline (detection, tracking, visibility, frame selection, tagging) and its evaluation. Used for the keyframe inputs (P4, VP4) | 2, 4.2 | Juan Carlos Meyer, Christophe Hatoum |
 
 Each folder has its own README or notebook with the commands that produced its numbers. Every final number in the

@@ -1,0 +1,17 @@
+{
+ "clip_id": "e4e9ffa619664085963c16414c3eafb4",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:42:19",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "not clear if topic is fashion"
+}

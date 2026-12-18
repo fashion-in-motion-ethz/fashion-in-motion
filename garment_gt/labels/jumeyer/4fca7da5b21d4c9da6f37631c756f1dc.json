@@ -1,0 +1,561 @@
+{
+ "clip_id": "4fca7da5b21d4c9da6f37631c756f1dc",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:57:17",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BRAS",
+  "HEELS",
+  "JACKETS",
+  "SHIRTS",
+  "SKIRTS",
+  "SWEATERS",
+  "TRENCHES"
+ ],
+ "unsure": false,
+ "notes": "runway, too many outfits",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BRAS",
+   "HEELS",
+   "JACKETS",
+   "SHIRTS",
+   "SKIRTS",
+   "SWEATERS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:A-LINE",
+     "LENGTH:KNEE-LENGTH",
+     "TYPE:WRAP"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrast panel",
+      "The skirt features a contrasting black panel."
+     ],
+     [
+      "wrap design",
+      "The skirt has a wrap-around construction."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C8102E",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "BRAS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:EMBROIDERY",
+     "FIT:REGULAR",
+     "TYPE:BRALETTE",
+     "TYPE:TRIANGLE"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral embroidery",
+      "The bra has floral embroidery details."
+     ],
+     [
+      "sheer inserts",
+      "The bra features sheer or cut-out sections."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:SCULPTURAL",
+     "TOE SHAPE:ALMOND",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "PATENT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural heel",
+      "The shoes feature a unique sculptural heel design."
+     ],
+     [
+      "high shine",
+      "The shoes have a glossy, high-shine finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:A-LINE",
+     "LENGTH:KNEE-LENGTH",
+     "TYPE:WRAP"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrast panel",
+      "The skirt features a contrasting grey panel."
+     ],
+     [
+      "wrap design",
+      "The skirt has a wrap-around construction."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 80.0
+     },
+     {
+      "hex": "#808080",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:LONG",
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fine knit",
+      "The sweater is made of a fine knit material."
+     ],
+     [
+      "slouchy fit",
+      "The sweater has a slightly relaxed, slouchy fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:A-LINE",
+     "LENGTH:KNEE-LENGTH",
+     "TYPE:WRAP"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tailored fit",
+      "The skirt has a tailored, structured fit."
+     ],
+     [
+      "wrap design",
+      "The skirt has a wrap-around construction."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#008000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "OFFICE"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic collar",
+      "The shirt features a classic pointed collar."
+     ],
+     [
+      "button cuffs",
+      "The sleeves have buttoned cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:SCULPTURAL",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "PATENT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural heel",
+      "The mules feature a unique sculptural heel design."
+     ],
+     [
+      "high shine",
+      "The shoes have a glossy, high-shine finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The tote bag has a structured, rectangular shape."
+     ],
+     [
+      "brand logo",
+      "The bag features a visible brand logo."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#008000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SIDE POCKETS",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:OVERSHIRT"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "distressed finish",
+      "The leather has a slightly distressed or worn-in look."
+     ],
+     [
+      "boxy silhouette",
+      "The jacket has a boxy, oversized silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "MESH",
+      "pct": 80.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "crystal embellishments",
+      "The shoes are covered in sparkling crystal embellishments."
+     ],
+     [
+      "sheer upper",
+      "The upper part of the shoe is made of a sheer material."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:SLITS",
+     "FIT:A-LINE",
+     "LENGTH:KNEE-LENGTH",
+     "TYPE:WRAP"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 20.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral appliqué",
+      "The skirt features a contrasting panel with floral appliqué."
+     ],
+     [
+      "wrap design",
+      "The skirt has a wrap-around construction."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFB6C1",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "TRENCHES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:CLASSIC TRENCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "Prada",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tie belt",
+      "The trench coat is cinched at the waist with a matching tie belt."
+     ],
+     [
+      "classic lapels",
+      "The coat features classic notched lapels."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

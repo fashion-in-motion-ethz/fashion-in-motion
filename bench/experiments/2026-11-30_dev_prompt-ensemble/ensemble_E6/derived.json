@@ -1,0 +1,15 @@
+{
+ "alias": "E6",
+ "approach": "one yes/no question per class",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "is_haul",
+  "is_shopping_discovery",
+  "is_outfit_styling",
+  "is_fashion_commentary",
+  "is_not_fashion"
+ ],
+ "production_question_tokens": 946,
+ "escalation": null
+}

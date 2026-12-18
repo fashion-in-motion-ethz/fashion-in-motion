@@ -1,0 +1,17 @@
+{
+ "clip_id": "9d17958865004685a61a2badf67e7eba",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T13:12:26",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "many people",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "\"street runway\", the caption could count as comment"
+}

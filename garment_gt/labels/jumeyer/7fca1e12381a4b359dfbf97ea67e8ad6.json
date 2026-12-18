@@ -1,0 +1,797 @@
+{
+ "clip_id": "7fca1e12381a4b359dfbf97ea67e8ad6",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:24:20",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "BAGS",
+  "BRAS",
+  "COATS",
+  "DRESSES",
+  "GLASSES",
+  "HEELS",
+  "JACKETS",
+  "JEANS",
+  "PANTS",
+  "SKIRTS",
+  "SNEAKERS",
+  "T-SHIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "dress shape in first frame mistaken with top",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BRAS",
+   "COATS",
+   "DRESSES",
+   "GLASSES",
+   "HEELS",
+   "JACKETS",
+   "JEANS",
+   "PANTS",
+   "SKIRTS",
+   "SNEAKERS",
+   "T-SHIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:PEPLUM",
+     "DETAILS:ZIP FRONT",
+     "FIT:SLIM FIT",
+     "NECKLINE:HIGH",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "PARTY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "peplum hem",
+      "The top features a peplum hemline."
+     ],
+     [
+      "zip front",
+      "The top has a zipper running down the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MINI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "PARTY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "mini length",
+      "The skirt is cut to a mini length."
+     ],
+     [
+      "fitted silhouette",
+      "The skirt has a tight, fitted silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLINGBACK STRAP",
+     "DETAILS:TOE CAP",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "PARTY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold toe cap",
+      "The shoes feature a contrasting gold toe cap."
+     ],
+     [
+      "slingback design",
+      "The shoes have a slingback strap."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#D4AF37",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "SHAPE:MINI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "PARTY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chain strap",
+      "The bag has a metallic chain strap."
+     ],
+     [
+      "mini size",
+      "The bag is very small in size."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BRAS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "TYPE:TRIANGLE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "BASIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "nude colour",
+      "The bra is in a nude shade."
+     ],
+     [
+      "triangle cups",
+      "The bra features triangle-shaped cups."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5D3C8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:LONG",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "curved hem",
+      "The jacket features a curved hemline."
+     ],
+     [
+      "textured fabric",
+      "The jacket is made of a textured, fluffy fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:MID"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "straight leg",
+      "The jeans have a straight leg cut."
+     ],
+     [
+      "light wash",
+      "The denim is a light blue wash."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C85C4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "SNAKE",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "snake print",
+      "The shoes feature a snake skin pattern."
+     ],
+     [
+      "pointed toe",
+      "The shoes have a sharp pointed toe."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A9A9A9",
+      "pct": 50.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:MEDIUM",
+     "TYPE:CLUTCH"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "SNAKE",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "snake print",
+      "The bag features a snake skin pattern."
+     ],
+     [
+      "clutch style",
+      "The bag is designed to be held as a clutch."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A9A9A9",
+      "pct": 50.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "NECKLINE:HALTER",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:SLIP"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "halter neckline",
+      "The dress features a crossed halter neckline."
+     ],
+     [
+      "satin finish",
+      "The dress is made of a smooth satin fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:STRAPPY UPPER",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "strappy design",
+      "The heels feature multiple thin straps."
+     ],
+     [
+      "metallic finish",
+      "The shoes have a shiny metallic finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:MINI",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The clutch has a shiny metallic surface."
+     ],
+     [
+      "hard shell",
+      "The clutch appears to have a hard shell structure."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "LOUNGEWEAR",
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "curved hem",
+      "The top features a curved, asymmetric hemline."
+     ],
+     [
+      "long sleeves",
+      "The top has long, fitted sleeves."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C5454",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "RISE:MID",
+     "TYPE:JOGGER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "LOUNGEWEAR",
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "drawstring waist",
+      "The pants feature a drawstring tie at the waist."
+     ],
+     [
+      "wide leg",
+      "The pants have a loose, wide leg fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C5454",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:SIDE POCKETS",
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "maxi length",
+      "The coat extends down to the ankles."
+     ],
+     [
+      "lapel collar",
+      "The coat features a classic lapel collar."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8A9A9E",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SNEAKERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:CHUNKY",
+     "TOE SHAPE:ROUND",
+     "TYPE:LOW-TOP"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "ATHLEISURE"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky sole",
+      "The sneakers feature a thick, chunky sole."
+     ],
+     [
+      "white colour",
+      "The sneakers are entirely white."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "SHAPE:LARGE",
+     "TYPE:HOBO"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "Chanel",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hobo shape",
+      "The bag has a slouchy hobo silhouette."
+     ],
+     [
+      "chain strap",
+      "The bag features a metallic chain shoulder strap."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:SQUARE",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "square frames",
+      "The sunglasses feature large square frames."
+     ],
+     [
+      "tinted lenses",
+      "The lenses are darkly tinted."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "ATHLEISURE"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cropped length",
+      "The t-shirt is cut short to expose the midriff."
+     ],
+     [
+      "short sleeves",
+      "The t-shirt has standard short sleeves."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:LEGGINGS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "ATHLEISURE"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "form-fitting",
+      "The leggings fit tightly to the legs."
+     ],
+     [
+      "high waisted",
+      "The leggings sit high on the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:UTILITY POCKETS",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "utility pockets",
+      "The jacket features large utility-style pockets."
+     ],
+     [
+      "funnel neck",
+      "The jacket has a high funnel neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A4A4A",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

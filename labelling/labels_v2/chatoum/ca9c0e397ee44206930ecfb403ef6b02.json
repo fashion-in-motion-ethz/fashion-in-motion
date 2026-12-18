@@ -1,0 +1,28 @@
+{
+ "clip_id": "ca9c0e397ee44206930ecfb403ef6b02",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:49:20",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 19,
+   "timestamp_s": 9.0,
+   "source_frame_index": 270
+  },
+  {
+   "frame_number": 22,
+   "timestamp_s": 10.5,
+   "source_frame_index": 315
+  }
+ ],
+ "n_frames_available": 24,
+ "sampling_fps": 2,
+ "notes": "runway, Conner Ives SS27 caption"
+}

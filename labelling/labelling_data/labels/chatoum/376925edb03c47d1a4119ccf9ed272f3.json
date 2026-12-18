@@ -1,0 +1,46 @@
+{
+ "video_id": "376925edb03c47d1a4119ccf9ed272f3",
+ "post_id": "3991991553555901256",
+ "row_index": 42509,
+ "source": "https://static.inditex.com/assets/public/3769/25ed/b03c47d1a411/9ccf9ed272f3/stormibree_3991991553555901256_2026-09-22T18_41_38_4.mp4",
+ "username": "stormibree",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 1.93,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:35:20",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "1 second video"
+}

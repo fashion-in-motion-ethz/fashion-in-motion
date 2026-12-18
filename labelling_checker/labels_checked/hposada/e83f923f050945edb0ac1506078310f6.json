@@ -1,0 +1,29 @@
+{
+ "clip_id": "e83f923f050945edb0ac1506078310f6",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:36:30",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "hard to tell if its a photoshoot or self record to give recommendations",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  }
+ ],
+ "n_frames_available": 10,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:04:52",
+ "check_note": "",
+ "changed": [
+  "category_unsure"
+ ]
+}

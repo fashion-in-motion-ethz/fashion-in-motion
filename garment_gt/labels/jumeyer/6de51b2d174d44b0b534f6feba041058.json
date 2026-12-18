@@ -1,0 +1,249 @@
+{
+ "clip_id": "6de51b2d174d44b0b534f6feba041058",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:11:24",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "COATS",
+  "JACKETS",
+  "PANTS",
+  "SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "runway, too many people",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "COATS",
+   "JACKETS",
+   "PANTS",
+   "SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:OVERSHIRT"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "TIGER",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tiger stripes",
+      "The jacket features a bold tiger stripe pattern."
+     ],
+     [
+      "relaxed fit",
+      "The garment has a loose, relaxed fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B5651D",
+      "pct": 60.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sweeping length",
+      "The coat has a very long, sweeping silhouette."
+     ],
+     [
+      "open front",
+      "The coat is worn open, revealing the outfit underneath."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A1827",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:PATCH POCKETS",
+     "FIT:REGULAR",
+     "SLEEVES:ROLLED-UP"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "safari style",
+      "The shirt has a safari-inspired look with patch pockets."
+     ],
+     [
+      "rolled sleeves",
+      "The sleeves are rolled up to the elbows."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C3B091",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:FRONT PLEATS",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pleated front",
+      "The pants feature pleats at the front waist."
+     ],
+     [
+      "relaxed leg",
+      "The pants have a straight, slightly relaxed leg."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C3B091",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "SLEEVES:SHORT"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "zip-up front",
+      "The shirt fastens with a zipper down the front."
+     ],
+     [
+      "contrasting panels",
+      "The shirt features contrasting black and white panels."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SUIT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tailored fit",
+      "The blazer has a structured, tailored fit."
+     ],
+     [
+      "matching set",
+      "The blazer is worn as part of a matching suit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A1827",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

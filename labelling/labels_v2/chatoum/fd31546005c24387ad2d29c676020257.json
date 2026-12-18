@@ -1,0 +1,17 @@
+{
+ "clip_id": "fd31546005c24387ad2d29c676020257",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:29:16",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 17,
+ "sampling_fps": 2,
+ "notes": "forest drive"
+}

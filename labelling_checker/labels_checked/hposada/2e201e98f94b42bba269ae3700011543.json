@@ -1,0 +1,21 @@
+{
+ "clip_id": "2e201e98f94b42bba269ae3700011543",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:31:20",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 8,
+ "sampling_fps": 2,
+ "notes": "video of a city",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:32:57",
+ "check_note": "",
+ "changed": []
+}

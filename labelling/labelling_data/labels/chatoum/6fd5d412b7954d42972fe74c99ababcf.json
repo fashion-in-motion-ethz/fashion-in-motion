@@ -1,0 +1,24 @@
+{
+ "video_id": "6fd5d412b7954d42972fe74c99ababcf",
+ "post_id": "3992453846716767955",
+ "row_index": 10328,
+ "source": "https://static.inditex.com/assets/public/6fd5/d412/b7954d42972f/e74c99ababcf/voguegermany_3992453846716767955_2026-09-23T10_01_02_0.mp4",
+ "username": "voguegermany",
+ "role": "overlap",
+ "start_s": 0,
+ "duration_s": 17.7,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:40:02",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": true,
+ "uncertain_reason": "lots of models",
+ "notes": "too many models with not enough exposure each"
+}

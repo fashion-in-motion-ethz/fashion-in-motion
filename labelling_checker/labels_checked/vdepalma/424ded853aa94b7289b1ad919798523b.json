@@ -1,0 +1,24 @@
+{
+ "clip_id": "424ded853aa94b7289b1ad919798523b",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:39:32",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "only by looking at images can be mistaken  as fashion",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:22:35",
+ "check_note": "",
+ "changed": [
+  "category_unsure",
+  "difficult"
+ ]
+}

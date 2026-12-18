@@ -1,0 +1,114 @@
+{
+ "clip_id": "b554d80827a34a06a65e6f6def8b3de6",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:19:43",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:OPEN BACK",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:OFF-SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 70.0
+     },
+     {
+      "material": "LACE",
+      "pct": 30.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "corset bodice",
+      "The dress features a structured, corset-style bodice."
+     ],
+     [
+      "train",
+      "The dress has a long, flowing train at the back."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5E0D8",
+      "pct": 60.0
+     },
+     {
+      "hex": "#1A1A1A",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:CHOKER NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky design",
+      "The necklace has a thick, prominent design."
+     ],
+     [
+      "textured surface",
+      "The metal of the necklace appears to have a textured finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A5A5A",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

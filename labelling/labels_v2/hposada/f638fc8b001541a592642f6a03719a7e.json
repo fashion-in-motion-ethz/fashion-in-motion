@@ -1,0 +1,43 @@
+{
+ "clip_id": "f638fc8b001541a592642f6a03719a7e",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:53:53",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "no people to be seen, fashion week though",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  },
+  {
+   "frame_number": 11,
+   "timestamp_s": 5.0,
+   "source_frame_index": 150
+  },
+  {
+   "frame_number": 15,
+   "timestamp_s": 7.0,
+   "source_frame_index": 210
+  },
+  {
+   "frame_number": 30,
+   "timestamp_s": 14.5,
+   "source_frame_index": 435
+  },
+  {
+   "frame_number": 36,
+   "timestamp_s": 17.5,
+   "source_frame_index": 525
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": ""
+}

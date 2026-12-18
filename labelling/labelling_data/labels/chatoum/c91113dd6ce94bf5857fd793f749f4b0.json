@@ -1,0 +1,46 @@
+{
+ "video_id": "c91113dd6ce94bf5857fd793f749f4b0",
+ "post_id": "3986082152999325860",
+ "row_index": 29947,
+ "source": "https://static.inditex.com/assets/public/c911/13dd/6ce94bf5857f/d793f749f4b0/sashapieterse_3986082152999325860_2026-09-14T15_00_04_7.mp4",
+ "username": "sashapieterse",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 10.77,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:28:08",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "clothes not clearly visible",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "one woman shows up super briefly, not enough to make it useful"
+}

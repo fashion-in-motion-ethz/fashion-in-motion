@@ -1,0 +1,463 @@
+{
+ "clip_id": "afbe7dfaf05149af82b7ed2747f8b93b",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:51:43",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "JACKETS",
+  "JEANS",
+  "SCARVES & WRAPS",
+  "SHIRTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "JACKETS",
+   "JEANS",
+   "SCARVES & WRAPS",
+   "SHIRTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Levi's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "denim jacket",
+      "The jacket is made of denim material"
+     ],
+     [
+      "chest pockets",
+      "The jacket has flap pockets on the chest"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4C894",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 20.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Levi's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "crop top",
+      "The top is cropped above the waist"
+     ],
+     [
+      "logo print",
+      "The top has a logo printed on the front"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#221E1F",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 30,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DENIM WASH:COLORED",
+     "DETAILS:BUTTONS",
+     "FIT:STRAIGHT",
+     "RISE:MID"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Levi's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "colored denim",
+      "The jeans are made of colored denim"
+     ],
+     [
+      "front pockets",
+      "The jeans have front pockets"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4C894",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metal buckle",
+      "The belt has a metal buckle"
+     ],
+     [
+      "brown leather",
+      "The belt is made of brown leather"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B4226",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:NECK"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "PAISLEY",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bandana",
+      "The scarf is styled as a bandana"
+     ],
+     [
+      "tied neck",
+      "The scarf is tied around the neck"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Levi's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "denim jacket",
+      "The jacket is made of denim material"
+     ],
+     [
+      "chest pockets",
+      "The jacket has flap pockets on the chest"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A7097",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "crop top",
+      "The top is cropped above the waist"
+     ],
+     [
+      "ribbed texture",
+      "The top appears to have a ribbed texture"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:MINI",
+     "RISE:MID"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Levi's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "frayed hem",
+      "The skirt has a frayed hemline"
+     ],
+     [
+      "denim skirt",
+      "The skirt is made of denim material"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A7097",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metal buckle",
+      "The belt has a metal buckle"
+     ],
+     [
+      "black leather",
+      "The belt is made of black leather"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:NECK"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "PAISLEY",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bandana",
+      "The scarf is styled as a bandana"
+     ],
+     [
+      "tied neck",
+      "The scarf is tied around the neck"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C42026",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

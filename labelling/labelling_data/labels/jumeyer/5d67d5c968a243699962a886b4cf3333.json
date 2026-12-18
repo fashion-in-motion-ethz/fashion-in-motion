@@ -1,0 +1,24 @@
+{
+ "video_id": "5d67d5c968a243699962a886b4cf3333",
+ "post_id": "3957868629038996110",
+ "row_index": 18289,
+ "source": "https://static.inditex.com/assets/public/5d67/d5c9/68a243699962/a886b4cf3333/mariedopita_3957868629038996110_2026-08-06T16_45_29_5.mp4",
+ "username": "mariedopita",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 1.1,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:21:23",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

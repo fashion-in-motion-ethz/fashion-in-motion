@@ -1,0 +1,24 @@
+{
+ "video_id": "7efe7177423c479cb2423d024c59e6ff",
+ "post_id": "3999836010559053083",
+ "row_index": 61751,
+ "source": "https://static.inditex.com/assets/public/7efe/7177/423c479cb242/3d024c59e6ff/veronikaheilbrunner_3999836010559053083_2026-10-03T15_00_46_0.mp4",
+ "username": "veronikaheilbrunner",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:24:29",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": true,
+ "uncertain_reason": "too many models, that dont show up for at elast 2 seconds",
+ "notes": "too many models, that dont show up for at elast 2 seconds"
+}

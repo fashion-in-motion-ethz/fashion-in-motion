@@ -1,0 +1,576 @@
+{
+ "clip_id": "c494b9468bae4517838c8a7408ce51c5",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:08:18",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "COATS",
+  "FLATS & LOAFERS",
+  "GLASSES",
+  "HEELS",
+  "JACKETS",
+  "PANTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "COATS",
+   "FLATS & LOAFERS",
+   "GLASSES",
+   "HEELS",
+   "JACKETS",
+   "PANTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SOFT TOUCH",
+     "FIT:REGULAR",
+     "LENGTH:HIP",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 70.0
+     },
+     {
+      "material": "FUR",
+      "pct": 30.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fur trim",
+      "The coat features fur trim on the collar, cuffs, and hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3028",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:PENCIL",
+     "LENGTH:MIDI"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "HEEL HEIGHT:LOW",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:LONG LINE",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "MINIMAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tie belt",
+      "The coat is fastened with a matching tie belt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8A8D8F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "NECKLINE:MOCKNECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "TWEED",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured fabric",
+      "The jacket is made of a textured, possibly tweed, fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C5C5C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ALMOND"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BOX STRUCTURE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED",
+     "TYPE:BOWLING"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:PADDED SHOULDER",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#7A7A7A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:MOCKNECK",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "padded shoulders",
+      "The top has structured, padded shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TOGGLE CLOSURE",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "VELVET",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:OVAL",
+     "LENS COLOR:BLACK",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:SLIM",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

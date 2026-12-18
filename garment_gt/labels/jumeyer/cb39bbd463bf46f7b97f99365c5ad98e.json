@@ -1,0 +1,181 @@
+{
+ "clip_id": "cb39bbd463bf46f7b97f99365c5ad98e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:09:04",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BOOTS & ANKLE BOOTS",
+  "GLASSES",
+  "JACKETS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BOOTS & ANKLE BOOTS",
+   "GLASSES",
+   "JACKETS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:CAT-EYE",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized",
+      "The sunglasses are oversized."
+     ],
+     [
+      "sculptural frame",
+      "The sunglasses have a sculptural, exaggerated cat-eye frame."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:PADDED SHOULDER",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ribbed texture",
+      "The cardigan has a ribbed knit texture."
+     ],
+     [
+      "matching set",
+      "The cardigan is part of a matching set with the skirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ribbed texture",
+      "The skirt has a ribbed knit texture."
+     ],
+     [
+      "matching set",
+      "The skirt is part of a matching set with the cardigan."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:SLIM",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "SHAFT SHAPE:ANKLE",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:POINTED",
+     "TYPE:ANKLE"
+    ],
+    "material": [
+     {
+      "material": "MESH",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer material",
+      "The boots are made of a sheer mesh material."
+     ],
+     [
+      "front zipper",
+      "The boots feature a prominent zipper down the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

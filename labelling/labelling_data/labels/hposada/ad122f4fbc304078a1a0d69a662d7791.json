@@ -1,0 +1,46 @@
+{
+ "video_id": "ad122f4fbc304078a1a0d69a662d7791",
+ "post_id": "3983414370973968065",
+ "row_index": 48214,
+ "source": "https://static.inditex.com/assets/public/ad12/2f4f/bc304078a1a0/d69a662d7791/dazedfashion_3983414370973968065_2026-09-10T22_40_18_6.mp4",
+ "username": "dazedfashion",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 3.5,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:37:22",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": false,
+    "upper_body": true,
+    "arms": false,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "strange garment",
+ "notes": "very strange garment but visible"
+}

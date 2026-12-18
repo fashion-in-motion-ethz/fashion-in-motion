@@ -1,0 +1,194 @@
+{
+ "clip_id": "bc4de4efcb164c6295ebe5d7ecbf89d0",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:57:57",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "HEELS",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "HEELS",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "DETAILS:OPEN BACK",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:STRAPLESS",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "SNAKE",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "snake print",
+      "The dress features a snake print pattern."
+     ],
+     [
+      "butt cutout",
+      "The dress has a large cutout at the back exposing the buttocks."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#9C8A72",
+      "pct": 60.0
+     },
+     {
+      "hex": "#3B2F24",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:BOWLING"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "SNAKE",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cylindrical shape",
+      "The bag has a cylindrical, barrel-like shape."
+     ],
+     [
+      "snake print",
+      "The bag features a snake print pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C5BBAE",
+      "pct": 70.0
+     },
+     {
+      "hex": "#8A7D6D",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "clear strap",
+      "The heels appear to have a clear or very thin strap."
+     ],
+     [
+      "mule style",
+      "The shoes are backless mules."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2C4B6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "SUBTYPE:DROP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large earrings",
+      "The model is wearing large, dark drop earrings."
+     ],
+     [
+      "geometric shape",
+      "The earrings have a geometric, possibly cross-like shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

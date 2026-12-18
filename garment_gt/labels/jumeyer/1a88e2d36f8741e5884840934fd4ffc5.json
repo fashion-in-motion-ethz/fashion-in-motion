@@ -1,0 +1,176 @@
+{
+ "clip_id": "1a88e2d36f8741e5884840934fd4ffc5",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:27:33",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "HEELS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "HEELS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "FIT:REGULAR",
+     "LENGTH:SHORT",
+     "NECKLINE:HIGH",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:BLOUSE"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather details",
+      "The top features feather embellishments on the shoulders and front."
+     ],
+     [
+      "3D floral trim",
+      "There is a textured, 3D floral trim running down the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D22B2B",
+      "pct": 50.0
+     },
+     {
+      "hex": "#F4A460",
+      "pct": 30.0
+     },
+     {
+      "hex": "#FFF0F5",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "RISE:HIGH WAIST",
+     "TYPE:PENCIL"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "high side slit",
+      "The skirt has a prominent high slit on one side."
+     ],
+     [
+      "textured trim",
+      "A 3D textured trim runs along the edge of the slit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D22B2B",
+      "pct": 60.0
+     },
+     {
+      "hex": "#F4A460",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLINGBACK STRAP",
+     "DETAILS:TOE CAP",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "two-tone design",
+      "The shoes feature a light body with a contrasting dark toe cap."
+     ],
+     [
+      "slingback style",
+      "The heels have a strap that goes around the back of the heel."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "clip_id": "e75322b327954e9b89268acd181c7e2c",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:18",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 27,
+ "sampling_fps": 2,
+ "notes": "people at a party",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:16:46",
+ "check_note": "",
+ "changed": []
+}

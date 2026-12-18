@@ -1,0 +1,145 @@
+{
+ "clip_id": "3487b26d79924e28b32aa2034a44242e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:35:43",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "JACKETS",
+  "SHORTS & BERMUDAS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "JACKETS",
+   "SHORTS & BERMUDAS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cable knit",
+      "The garment features a textured cable knit pattern."
+     ],
+     [
+      "partially unbuttoned",
+      "The cardigan is styled partially unbuttoned at the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F4F4F4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:ELASTIC WAIST",
+     "FIT:REGULAR",
+     "LENGTH:MINI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "LOUNGEWEAR"
+    ],
+    "brand": "Alo",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cable knit",
+      "The shorts feature a textured cable knit pattern."
+     ],
+     [
+      "logo detail",
+      "There is a small logo patch on the front hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F4F4F4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "DETAILS:HARDWARE",
+     "DETAILS:ZIP CLOSURE",
+     "SHAPE:MEDIUM",
+     "TYPE:BOWLING"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Alo",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured",
+      "The bag has a firm, structured cylindrical shape."
+     ],
+     [
+      "debossed logo",
+      "The brand logo is debossed on the front of the bag."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A69D92",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

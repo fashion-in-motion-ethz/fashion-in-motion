@@ -1,0 +1,21 @@
+{
+ "clip_id": "7a4df10588bc4eafa252d2ba5fc2ec75",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:42:46",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 16,
+ "sampling_fps": 2,
+ "notes": "A woman getting her makeup done",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:08:16",
+ "check_note": "",
+ "changed": []
+}

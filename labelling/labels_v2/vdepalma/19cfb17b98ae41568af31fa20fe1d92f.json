@@ -1,0 +1,17 @@
+{
+ "clip_id": "19cfb17b98ae41568af31fa20fe1d92f",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:55:15",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "fashion but no people",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "fashion but no people"
+}

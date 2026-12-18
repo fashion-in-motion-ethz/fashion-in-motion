@@ -1,0 +1,163 @@
+{
+ "clip_id": "b03f68ebd3a440e98eebd0d2cd32afa5",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:54:15",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "GLASSES",
+  "HEELS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "GLASSES",
+   "HEELS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "FIT:SLIM FIT",
+     "LENGTH:REGULAR",
+     "NECKLINE:OFF-SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:PEPLUM"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fringe trim",
+      "The top features fringe details on the sleeves and hem."
+     ],
+     [
+      "textured fabric",
+      "The garment appears to be made of a textured material."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "DETAILS:SLITS",
+     "FIT:PENCIL",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "TYPE:PENCIL"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "back slit",
+      "The skirt has a slit at the back."
+     ],
+     [
+      "fringe hem",
+      "The bottom hem of the skirt is decorated with fringe."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "PATENT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FRAME STYLE:SQUARE",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized frames",
+      "The sunglasses feature large, oversized frames."
+     ],
+     [
+      "thick frames",
+      "The frames of the sunglasses are thick."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

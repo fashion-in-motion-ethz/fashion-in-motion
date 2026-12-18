@@ -1,0 +1,186 @@
+{
+ "clip_id": "0d1c9b4f2aba42418368ff144af30058",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:11:11",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "DRESSES",
+  "FLATS & LOAFERS",
+  "GLASSES",
+  "JEWELRY",
+  "SCARVES & WRAPS"
+ ],
+ "unsure": false,
+ "notes": "bracelets and rings not extracted by model",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "FLATS & LOAFERS",
+   "GLASSES",
+   "JEWELRY",
+   "SCARVES & WRAPS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "POLKA DOTS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer hem",
+      "The dress has a slightly sheer hemline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A302D",
+      "pct": 90.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:SQUARE",
+     "LENS COLOR:GRADIENT MULTITONE",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "TORTOISESHELL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#5C3A21",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:LAYERED NECKLACE",
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "multiple pendants",
+      "The necklace features multiple different pendants."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "DETAILS:STUDS",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:MULE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#5A4D3F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:BANDANA"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "GEOMETRIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#A04028",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

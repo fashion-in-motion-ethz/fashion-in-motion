@@ -1,0 +1,207 @@
+{
+ "clip_id": "051607f9bdac4b9baafa840b1f19ff8e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T15:57:57",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "JEANS",
+  "OTHER ACCESSORIES",
+  "SNEAKERS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "the first outfit counts as a transition, not sure if every outfit should be considered",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "JEANS",
+   "OTHER ACCESSORIES",
+   "SNEAKERS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SLEEVES:SLEEVELESS",
+     "NECKLINE:HALTER",
+     "DETAILS:CUT-OUTS",
+     "FIT:SLIM FIT",
+     "TYPE:HALTER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tied neck",
+      "The top is tied around the neck to create a halter style"
+     ],
+     [
+      "stretchy fabric",
+      "The garment appears to be made of a stretchy material"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SLEEVES:LONG",
+     "NECKLINE:V-NECK",
+     "DETAILS:TWISTED FRONT",
+     "LENGTH:CROPPED",
+     "FIT:SLIM FIT",
+     "TYPE:LONG SLEEVE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wrapped design",
+      "The top is wrapped and twisted at the front"
+     ],
+     [
+      "stretchy fabric",
+      "The garment appears to be made of a stretchy material"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "TYPE:WIDE LEG",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "faded details",
+      "The denim has faded areas on the front"
+     ],
+     [
+      "relaxed fit",
+      "The jeans have a loose, relaxed fit throughout the leg"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#89A8C9",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:STRUCTURED",
+     "DETAILS:TOP HANDLE",
+     "DETAILS:HARDWARE",
+     "DETAILS:FLAP CLOSURE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold-tone hardware",
+      "The bag features gold-tone metal details"
+     ],
+     [
+      "smooth finish",
+      "The material of the bag has a smooth finish"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7A432E",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SNEAKERS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

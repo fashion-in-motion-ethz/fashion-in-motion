@@ -1,0 +1,46 @@
+{
+ "video_id": "5b9e017dbae048e6aefbfe2cbe303c1c",
+ "post_id": "3960105244442244210",
+ "row_index": 71172,
+ "source": "https://static.inditex.com/assets/public/5b9e/017d/bae048e6aefb/fe2cbe303c1c/valerialipovetsky_3960105244442244210_2026-08-09T18_50_29_0.mp4",
+ "username": "valerialipovetsky",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 6.63,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:20:59",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

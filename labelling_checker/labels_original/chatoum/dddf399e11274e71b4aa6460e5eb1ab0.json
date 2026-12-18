@@ -1,0 +1,28 @@
+{
+ "clip_id": "dddf399e11274e71b4aa6460e5eb1ab0",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:44:16",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 45
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 120
+  }
+ ],
+ "n_frames_available": 10,
+ "sampling_fps": 2,
+ "notes": "runway, lace look with front row"
+}

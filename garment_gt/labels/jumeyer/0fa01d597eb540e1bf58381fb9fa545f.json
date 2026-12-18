@@ -1,0 +1,272 @@
+{
+ "clip_id": "0fa01d597eb540e1bf58381fb9fa545f",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:13:21",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "COATS",
+  "DRESSES",
+  "PANTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway: too many people and different garments. model mises many outfits",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "COATS",
+   "DRESSES",
+   "PANTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:LONG",
+     "TYPE:ASYMMETRIC",
+     "TYPE:BODYCON"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ribbed texture",
+      "The dress features a fine ribbed or pleated texture throughout."
+     ],
+     [
+      "one-shoulder design",
+      "The dress has an asymmetric design with one long sleeve."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A8C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "voluminous silhouette",
+      "The coat has a very large, balloon-like shape."
+     ],
+     [
+      "draped fabric",
+      "The material of the coat drapes heavily around the body."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFB020",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "SLEEVES:CAPE"
+    ],
+    "material": [
+     {
+      "material": "VISCOSE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "flowing fabric",
+      "The dress is made of a loose, flowing material that moves with the wearer."
+     ],
+     [
+      "draped sleeves",
+      "The sleeves are long and draped, resembling a cape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C40000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:PLEATED",
+     "FIT:FLARED",
+     "LENGTH:MAXI"
+    ],
+    "material": [
+     {
+      "material": "POLYESTER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "abstract pattern",
+      "The skirt features a large-scale abstract black and white pattern."
+     ],
+     [
+      "accordion pleats",
+      "The skirt is styled with sharp accordion pleats."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 60.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:FRONT PLEATS",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "RISE:LOW",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MASCULINE",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "folded waistband",
+      "The pants have a waistband that appears folded over."
+     ],
+     [
+      "baggy fit",
+      "The trousers have a very loose and baggy fit throughout the leg."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C4033",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:STRAPLESS",
+     "SLEEVES:STRAPLESS",
+     "TYPE:TUBE"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured fit",
+      "The top appears to have a structured, corset-like fit."
+     ],
+     [
+      "molded cups",
+      "The bust area of the top appears to be molded or structured."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FDFD96",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

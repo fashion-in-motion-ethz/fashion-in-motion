@@ -1,0 +1,46 @@
+{
+ "video_id": "1b81b951afd843edb8752aa825532b18",
+ "post_id": "3953419689164715381",
+ "row_index": 78398,
+ "source": "https://static.inditex.com/assets/public/1b81/b951/afd843edb875/2aa825532b18/alexxcoll_3953419689164715381_2026-07-31T13_28_52_0.mp4",
+ "username": "alexxcoll",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:21:38",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

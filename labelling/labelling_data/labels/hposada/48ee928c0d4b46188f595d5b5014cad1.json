@@ -1,0 +1,46 @@
+{
+ "video_id": "48ee928c0d4b46188f595d5b5014cad1",
+ "post_id": "3979553054287904433",
+ "row_index": 13396,
+ "source": "https://static.inditex.com/assets/public/48ee/928c/0d4b46188f59/5d5b5014cad1/retailcheapskate_3979553054287904433_2026-09-05T14_50_10_0.mp4",
+ "username": "retailcheapskate",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:31:41",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

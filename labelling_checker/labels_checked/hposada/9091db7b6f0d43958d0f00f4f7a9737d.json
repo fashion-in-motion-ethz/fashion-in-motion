@@ -1,0 +1,59 @@
+{
+ "clip_id": "9091db7b6f0d43958d0f00f4f7a9737d",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:33:39",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "difficult to tell which garment data to extract",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 12
+  },
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 48
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 84
+  },
+  {
+   "frame_number": 14,
+   "timestamp_s": 6.5,
+   "source_frame_index": 156
+  },
+  {
+   "frame_number": 18,
+   "timestamp_s": 8.5,
+   "source_frame_index": 204
+  },
+  {
+   "frame_number": 31,
+   "timestamp_s": 15.0,
+   "source_frame_index": 360
+  },
+  {
+   "frame_number": 38,
+   "timestamp_s": 18.5,
+   "source_frame_index": 444
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "woman discovering outfits",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:02:50",
+ "check_note": "",
+ "changed": [
+  "difficult"
+ ]
+}

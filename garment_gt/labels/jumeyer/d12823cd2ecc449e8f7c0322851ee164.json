@@ -1,0 +1,315 @@
+{
+ "clip_id": "d12823cd2ecc449e8f7c0322851ee164",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:04:42",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "JEANS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BRAS",
+   "JEANS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RIBBED CUFFS AND HEM",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "solid color",
+      "The sweater is a solid brown color."
+     ],
+     [
+      "crew neck",
+      "The sweater features a classic crew neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3728",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RIBBED CUFFS AND HEM",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "solid color",
+      "The sweater is a solid yellow color."
+     ],
+     [
+      "crew neck",
+      "The sweater features a classic crew neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F4E07A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RIBBED CUFFS AND HEM",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "NAUTICAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "horizontal stripes",
+      "The sweater has horizontal stripes."
+     ],
+     [
+      "crew neck",
+      "The sweater features a classic crew neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5F0",
+      "pct": 70.0
+     },
+     {
+      "hex": "#1A1A2E",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RIBBED CUFFS AND HEM",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "solid color",
+      "The sweater is a solid blue color."
+     ],
+     [
+      "crew neck",
+      "The sweater features a classic crew neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C6B8C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:EMBROIDERY",
+     "DETAILS:RIBBED CUFFS AND HEM",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "GWYN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "embroidered text",
+      "The sweater has the word GWYN embroidered on it."
+     ],
+     [
+      "crew neck",
+      "The sweater features a classic crew neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#9E9E9E",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "DETAILS:BUTTONS",
+     "DETAILS:DISTRESSED EFFECT",
+     "FIT:STRAIGHT",
+     "RISE:MID",
+     "TYPE:RIPPED"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "button fly",
+      "The jeans have a visible button fly."
+     ],
+     [
+      "ripped knee",
+      "The jeans have a rip on the knee."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7A9DC1",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BRAS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "TYPE:BRALETTE"
+    ],
+    "material": [
+     {
+      "material": "ELASTANE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "ACTIVE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "scoop neck",
+      "The bra has a scoop neckline."
+     ],
+     [
+      "solid color",
+      "The bra is a solid pink color."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D97B76",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

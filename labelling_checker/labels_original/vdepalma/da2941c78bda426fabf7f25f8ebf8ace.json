@@ -1,0 +1,17 @@
+{
+ "clip_id": "da2941c78bda426fabf7f25f8ebf8ace",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T14:42:18",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 29,
+ "sampling_fps": 2,
+ "notes": ""
+}

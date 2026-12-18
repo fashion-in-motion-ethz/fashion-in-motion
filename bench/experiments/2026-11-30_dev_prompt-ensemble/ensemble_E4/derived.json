@@ -1,0 +1,12 @@
+{
+ "alias": "E4",
+ "approach": "soft two-step (fashion? x type)",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "is_fashion",
+  "fashion_type"
+ ],
+ "production_question_tokens": 790,
+ "escalation": null
+}

@@ -1,0 +1,46 @@
+{
+ "video_id": "765a0ee7e5684643afd77160bc1da7eb",
+ "post_id": "3999611351307078231",
+ "row_index": 60040,
+ "source": "https://static.inditex.com/assets/public/765a/0ee7/e5684643afd7/7160bc1da7eb/ellethailandofficial_3999611351307078231_2026-10-03T07_00_26_0.mp4",
+ "username": "ellethailandofficial",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:19:15",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in red hair",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

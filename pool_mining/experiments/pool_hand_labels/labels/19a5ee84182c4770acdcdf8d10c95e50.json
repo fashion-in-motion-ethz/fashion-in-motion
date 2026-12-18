@@ -1,0 +1,43 @@
+{
+ "clip_id": "19a5ee84182c4770acdcdf8d10c95e50",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:48:34",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  },
+  {
+   "frame_number": 15,
+   "timestamp_s": 7.0,
+   "source_frame_index": 210
+  },
+  {
+   "frame_number": 18,
+   "timestamp_s": 8.5,
+   "source_frame_index": 255
+  },
+  {
+   "frame_number": 31,
+   "timestamp_s": 15.0,
+   "source_frame_index": 450
+  }
+ ],
+ "n_frames_available": 33,
+ "sampling_fps": 2,
+ "notes": ""
+}

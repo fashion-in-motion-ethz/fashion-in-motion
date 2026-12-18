@@ -1,0 +1,17 @@
+{
+ "clip_id": "92ed4569bd304fde8000b48cfb0f6991",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:29:15",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "its a video of a clothing shop",
+ "keyframes": [],
+ "n_frames_available": 32,
+ "sampling_fps": 2,
+ "notes": "its showing garments you can but not actually people wearing"
+}

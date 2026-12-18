@@ -1,0 +1,2 @@
+The input: {what}.
+Context: a person classified this video as {category}: "{question}" {definition} This is context only. Tag only items you can actually see; never add an item because it is typical for this kind of video.

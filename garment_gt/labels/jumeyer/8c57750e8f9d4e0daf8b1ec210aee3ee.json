@@ -1,0 +1,275 @@
+{
+ "clip_id": "8c57750e8f9d4e0daf8b1ec210aee3ee",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:30:04",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "BLAZERS",
+  "JEWELRY",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "BLAZERS",
+   "JEWELRY",
+   "PANTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:PADDED SHOULDER",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG LINE",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SUIT"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "MASCULINE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized fit",
+      "The blazer has a loose, oversized fit"
+     ],
+     [
+      "textured fabric",
+      "The blazer is made of a textured fabric"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B655C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:SOFT TOUCH",
+     "FIT:REGULAR",
+     "LENGTH:SHORT",
+     "NECKLINE:V-NECK",
+     "SLEEVES:STRAPS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 80.0
+     },
+     {
+      "material": "LACE",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace trim",
+      "The top features a contrasting lace trim along the neckline"
+     ],
+     [
+      "camisole style",
+      "The top is designed in a camisole style with thin straps"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F2E6E6",
+      "pct": 80.0
+     },
+     {
+      "hex": "#8B1A1A",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:FRONT PLEATS",
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "MASCULINE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide leg",
+      "The pants have a wide leg silhouette"
+     ],
+     [
+      "matching set",
+      "The pants match the blazer, forming a suit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B655C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold buckle",
+      "The belt features a gold-tone buckle"
+     ],
+     [
+      "leather material",
+      "The belt appears to be made of leather"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C3A21",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:HARDWARE",
+     "SHAPE:MEDIUM",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "Saint Laurent",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "logo hardware",
+      "The bag has prominent logo hardware on the front flap"
+     ],
+     [
+      "chain strap",
+      "The bag features a metal chain strap"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:DOME",
+     "SUBTYPE:STUD EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky design",
+      "The earrings have a thick, chunky design"
+     ],
+     [
+      "gold tone",
+      "The earrings are gold-toned"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

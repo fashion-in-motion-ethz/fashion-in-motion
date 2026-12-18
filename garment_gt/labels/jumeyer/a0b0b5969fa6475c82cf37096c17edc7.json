@@ -1,0 +1,119 @@
+{
+ "clip_id": "a0b0b5969fa6475c82cf37096c17edc7",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:47:01",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "COLLAR TYPE:MANDARIN COLLAR",
+     "DETAILS:CONTRAST PIPING",
+     "DETAILS:CUT-OUTS",
+     "DETAILS:SEQUINS",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:HIGH",
+     "NECKLINE:KEYHOLE",
+     "SLEEVES:CAP",
+     "TYPE:BODYCON",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "SPARKLE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sequin floral pattern",
+      "The dress features a floral pattern made entirely of sequins."
+     ],
+     [
+      "fitted silhouette",
+      "The dress has a very tight, fitted silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#E5D3B3",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:STUD EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     },
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral shape",
+      "The earrings are shaped like flowers or starbursts."
+     ],
+     [
+      "diamond earrings",
+      "The earrings appear to be made of diamonds or clear crystals."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0E0E0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

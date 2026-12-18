@@ -1,0 +1,123 @@
+{
+ "clip_id": "1dd4ecb9b3d24eaaae950b35a0e0bce9",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:27:51",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "GLASSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "GLASSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:SEQUINS",
+     "NECKLINE:STRAPLESS",
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:SLEEVELESS",
+     "SLEEVES:STRAPLESS"
+    ],
+    "material": [
+     {
+      "material": "SPARKLE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "maternity fit",
+      "The dress is worn over a pregnant belly"
+     ],
+     [
+      "textured fabric",
+      "The dress features a 3D textured fabric with embellishments"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:DROP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GEMSTONES",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "emerald stones",
+      "The earrings feature prominent green stones"
+     ],
+     [
+      "diamond accents",
+      "The earrings have clear sparkling stones surrounding the green ones"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#008000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#C0C0C0",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 30,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

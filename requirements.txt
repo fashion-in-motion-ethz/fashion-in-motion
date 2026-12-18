@@ -1,0 +1,7 @@
+opencv-python>=4.8
+numpy
+pyyaml
+ultralytics>=8.3
+scenedetect>=0.6.4
+pytest
+google-genai>=1.0

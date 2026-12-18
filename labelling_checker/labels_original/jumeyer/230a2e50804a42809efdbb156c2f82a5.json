@@ -1,0 +1,38 @@
+{
+ "clip_id": "230a2e50804a42809efdbb156c2f82a5",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:12:51",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 7,
+   "timestamp_s": 3.0,
+   "source_frame_index": 89
+  },
+  {
+   "frame_number": 12,
+   "timestamp_s": 5.5,
+   "source_frame_index": 164
+  },
+  {
+   "frame_number": 15,
+   "timestamp_s": 7.0,
+   "source_frame_index": 209
+  }
+ ],
+ "n_frames_available": 34,
+ "sampling_fps": 2,
+ "notes": "actos in red carpet,  no comments"
+}

@@ -1,0 +1,133 @@
+{
+ "sha256": "9d71d013e26ebd78fa51735f24cbe6ce6ca19e48cc5e22bdd6f22c353aed7cd9",
+ "frozen_at_utc": "2026-11-23T17:30:55.321+00:00",
+ "git": {
+  "commit": "acaab098168e545ec9a9b924adf6a7065d35dc30",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.6.1",
+  "google-cloud-videointelligence": "2.21.0",
+  "google-cloud-storage": "3.17.1"
+ },
+ "frozen": {
+  "task": "classify",
+  "features": [
+   "LABEL_DETECTION"
+  ],
+  "label_mode": "SHOT_AND_FRAME_MODE",
+  "min_conf": 0.5,
+  "label_map": {
+   "t-shirt": "T-SHIRTS",
+   "shirt": "SHIRTS",
+   "dress shirt": "SHIRTS",
+   "top": "TOPS",
+   "blouse": "TOPS",
+   "crop top": "TOPS",
+   "tank top": "TOPS",
+   "polo shirt": "TOPS",
+   "sweater": "SWEATERS",
+   "jumper": "SWEATERS",
+   "cardigan": "SWEATERS",
+   "sweatshirt": "SWEATSHIRTS",
+   "hoodie": "SWEATSHIRTS",
+   "jacket": "JACKETS",
+   "leather jacket": "JACKETS",
+   "jean jacket": "JACKETS",
+   "coat": "COATS",
+   "overcoat": "COATS",
+   "trench coat": "TRENCHES",
+   "puffer jacket": "PUFFERS",
+   "blazer": "BLAZERS",
+   "vest": "VESTS",
+   "waistcoat": "VESTS",
+   "dress": "DRESSES",
+   "day dress": "DRESSES",
+   "cocktail dress": "DRESSES",
+   "gown": "DRESSES",
+   "skirt": "SKIRTS",
+   "miniskirt": "SKIRTS",
+   "trousers": "PANTS",
+   "pants": "PANTS",
+   "jeans": "JEANS",
+   "denim": "JEANS",
+   "shorts": "SHORTS & BERMUDAS",
+   "jumpsuit": "JUMPSUITS",
+   "bodysuit": "BODIES",
+   "swimwear": "SWIMWEAR",
+   "swimsuit": "SWIMWEAR",
+   "bikini": "SWIMWEAR",
+   "brassiere": "BRAS",
+   "nightwear": "PAJAMAS & LOUNGEWEAR",
+   "pajamas": "PAJAMAS & LOUNGEWEAR",
+   "footwear": "SHOES",
+   "shoe": "SHOES",
+   "boot": "BOOTS & ANKLE BOOTS",
+   "sneakers": "SNEAKERS",
+   "sandal": "SANDALS",
+   "high heels": "HEELS",
+   "ballet flat": "FLATS & LOAFERS",
+   "loafer": "FLATS & LOAFERS",
+   "handbag": "BAGS",
+   "bag": "BAGS",
+   "shoulder bag": "BAGS",
+   "hat": "HEAD ACCESSORIES",
+   "cap": "HEAD ACCESSORIES",
+   "headgear": "HEAD ACCESSORIES",
+   "scarf": "SCARVES & WRAPS",
+   "belt": "BELTS",
+   "sunglasses": "GLASSES",
+   "glasses": "GLASSES",
+   "eyewear": "GLASSES",
+   "jewellery": "JEWELRY",
+   "necklace": "JEWELRY",
+   "earrings": "JEWELRY",
+   "tie": "OTHER ACCESSORIES",
+   "glove": "OTHER ACCESSORIES",
+   "tights": "OTHER ACCESSORIES"
+  },
+  "type_rules": [
+   [
+    "FASHION_COMMENTARY",
+    [
+     "catwalk",
+     "fashion show",
+     "fashion week",
+     "haute couture",
+     "runway"
+    ]
+   ],
+   [
+    "HAUL",
+    [
+     "packaging and labeling",
+     "paper bag",
+     "parcel",
+     "shopping bag",
+     "unboxing"
+    ]
+   ],
+   [
+    "SHOPPING_DISCOVERY",
+    [
+     "boutique",
+     "clothes hanger",
+     "clothing store",
+     "outlet store",
+     "retail",
+     "shopping",
+     "shopping mall"
+    ]
+   ]
+  ],
+  "outfit_hints": [
+   "fashion",
+   "fashion accessory",
+   "fashion design",
+   "fashion model",
+   "outfit",
+   "photo shoot",
+   "street fashion"
+  ]
+ }
+}

@@ -1,0 +1,465 @@
+{
+ "clip_id": "bdee56e2a22f4adaa5f764bf5a6f0d85",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:01:40",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "BAGS",
+  "FLATS & LOAFERS",
+  "GLASSES",
+  "PANTS",
+  "SCARVES & WRAPS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "FLATS & LOAFERS",
+   "GLASSES",
+   "PANTS",
+   "SCARVES & WRAPS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:TRAVEL"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 50.0
+     },
+     {
+      "material": "CANVAS",
+      "pct": 50.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 40.0
+     },
+     {
+      "print": "LETTER",
+      "pct": 30.0
+     },
+     {
+      "print": "GRAPHIC",
+      "pct": 30.0
+     }
+    ],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "passport cover",
+      "The item is a passport cover."
+     ],
+     [
+      "travel stamps",
+      "The cover features graphic travel stamps."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#89CFF0",
+      "pct": 70.0
+     },
+     {
+      "hex": "#5C4033",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CUFFED HEM",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "monogram cuffs",
+      "The pants feature cuffs with a monogram pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B8E23",
+      "pct": 80.0
+     },
+     {
+      "hex": "#D2B48C",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SOLE TYPE:PLATFORM",
+     "TOE SHAPE:ROUND",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "embossed monogram",
+      "The shoes have an embossed monogram pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 70.0
+     },
+     {
+      "hex": "#8B4513",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 50.0
+     },
+     {
+      "material": "RIBBED",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "BASIC"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:LONG"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hooded design",
+      "The scarf features an integrated hood."
+     ],
+     [
+      "patch pocket",
+      "There is a monogram patch pocket on the scarf."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 85.0
+     },
+     {
+      "hex": "#5C4033",
+      "pct": 15.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FRAME STYLE:SQUARE",
+     "LENS COLOR:BLACK",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "monogram flower detail",
+      "The sunglasses have a monogram flower detail on the frame."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "SHAPE:MINI"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 80.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 20.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "GIRLIE",
+     "PARTY"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "heart shape",
+      "The bag is shaped like a heart."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C4033",
+      "pct": 80.0
+     },
+     {
+      "hex": "#D2B48C",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:SQUARE"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 40.0
+     },
+     {
+      "print": "LOGO",
+      "pct": 30.0
+     },
+     {
+      "print": "LETTER",
+      "pct": 30.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED",
+     "CITY"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "travel motifs",
+      "The scarf features travel-related graphic motifs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 40.0
+     },
+     {
+      "hex": "#5C4033",
+      "pct": 30.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "TYPE:SUITCASE"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CITY",
+     "CASUAL"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "embossed monogram",
+      "The suitcase has an embossed monogram pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:BOWLING"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 80.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 20.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CITY",
+     "CASUAL"
+    ],
+    "brand": "Louis Vuitton",
+    "model": "Speedy",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#5C4033",
+      "pct": 80.0
+     },
+     {
+      "hex": "#D2B48C",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

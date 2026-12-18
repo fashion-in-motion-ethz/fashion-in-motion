@@ -1,0 +1,404 @@
+{
+ "clip_id": "35ea3477fb6c4fcc9d15ee22a1360887",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:36:37",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "DRESSES",
+  "JEWELRY",
+  "SKIRTS",
+  "SWEATERS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "DRESSES",
+   "JEWELRY",
+   "SKIRTS",
+   "SWEATERS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "rolled edges",
+      "The armholes of the sweater have rolled edges."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8CB4D6",
+      "pct": 60.0
+     },
+     {
+      "hex": "#E8D058",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:SIDE POCKETS",
+     "FIT:A-LINE",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LEAF",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 70.0
+     },
+     {
+      "hex": "#8B7355",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:MEDIUM",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D87093",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "SUBTYPE:STATEMENT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "RESIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "colorful beads",
+      "The necklace is made of large, colorful beads."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF69B4",
+      "pct": 30.0
+     },
+     {
+      "hex": "#FFFF00",
+      "pct": 30.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     },
+     {
+      "hex": "#00BFFF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SIDE POCKETS",
+     "FIT:OVERSIZED",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT",
+     "TYPE:TUNIC"
+    ],
+    "material": [
+     {
+      "material": "CREPE",
+      "pct": 90.0
+     },
+     {
+      "material": "SATIN",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrasting collar",
+      "The dress features a contrasting blue satin collar."
+     ],
+     [
+      "front embellishment",
+      "There is a decorative embellishment gathered at the front waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C88A9C",
+      "pct": 90.0
+     },
+     {
+      "hex": "#5A8BCA",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tucked in",
+      "The sweater is tucked into the waistband of the skirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4B85A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 30,
+    "list_of_tags": [
+     "NECKLINE:COLLARED",
+     "TYPE:POLO SHIRT"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#00A86B",
+      "pct": 50.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:PLEATED",
+     "DETAILS:SIDE POCKETS",
+     "FIT:FLARED",
+     "LENGTH:MIDI",
+     "RISE:HIGH WAIST",
+     "TYPE:BALLOON"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "paperbag waist",
+      "The skirt features a gathered, paperbag-style waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C8A2C8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 70.0
+     },
+     {
+      "hex": "#D4AF37",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:MINI",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

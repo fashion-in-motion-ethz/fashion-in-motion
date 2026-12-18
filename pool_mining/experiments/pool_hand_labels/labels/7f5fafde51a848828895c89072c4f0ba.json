@@ -1,0 +1,28 @@
+{
+ "clip_id": "7f5fafde51a848828895c89072c4f0ba",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:32:09",
+ "category": "HAUL",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 41,
+   "timestamp_s": 20.0,
+   "source_frame_index": 600
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": ""
+}

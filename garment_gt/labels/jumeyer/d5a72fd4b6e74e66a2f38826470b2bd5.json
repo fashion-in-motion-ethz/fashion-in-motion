@@ -1,0 +1,117 @@
+{
+ "clip_id": "d5a72fd4b6e74e66a2f38826470b2bd5",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:13:08",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BOOTS & ANKLE BOOTS",
+  "DRESSES",
+  "HEAD ACCESSORIES"
+ ],
+ "unsure": true,
+ "notes": "hard to describe what she's wearing",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BOOTS & ANKLE BOOTS",
+   "DRESSES",
+   "HEAD ACCESSORIES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "FIT:OVERSIZED",
+     "LENGTH:KNEE-LENGTH",
+     "NECKLINE:HIGH",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural design",
+      "The dress has a 3D wireframe structure"
+     ],
+     [
+      "fuzzy texture",
+      "The dress is covered in a fuzzy, fur-like material"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D3D3D3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:HAT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pink headpiece",
+      "The model is wearing a pink head covering"
+     ],
+     [
+      "fitted cap",
+      "The head accessory fits closely to the head"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFB6C1",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ROUND"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D3D3D3",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

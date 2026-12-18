@@ -1,0 +1,17 @@
+{
+ "clip_id": "be06332b27ba405089d124c093b19a34",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:44:52",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "TV cooking and cleaning talk"
+}

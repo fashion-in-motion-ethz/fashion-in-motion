@@ -1,0 +1,169 @@
+{
+ "clip_id": "ef7c2682481042c38be6bbabbc7b7a05",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:15:38",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "JEWELRY",
+  "SANDALS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "JEWELRY",
+   "SANDALS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "asymmetric fringe",
+      "The dress features asymmetric fringe detailing across the front and at the hem."
+     ],
+     [
+      "solid colour",
+      "The dress is a solid, uniform colour without any patterns."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5F5",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BOX STRUCTURE",
+     "DETAILS:CHAIN STRAP",
+     "SHAPE:MINI",
+     "SHAPE:STRUCTURED",
+     "TYPE:SHOULDER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "box shape",
+      "The bag has a rigid, box-like shape."
+     ],
+     [
+      "metallic chain",
+      "The bag features a metallic chain strap."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "DETAILS:TIE-UP",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wrap around straps",
+      "The sandals have straps that wrap and tie around the ankle."
+     ],
+     [
+      "strappy design",
+      "The sandals feature a design with multiple thin straps."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "SUBTYPE:BANGLE BRACELET",
+     "SUBTYPE:CUFF BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "stacked bracelets",
+      "The person is wearing multiple stacked bracelets on both wrists."
+     ],
+     [
+      "metallic finish",
+      "The bracelets have a shiny metallic finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFD700",
+      "pct": 50.0
+     }
+    ]
+   }
+  ]
+ }
+}

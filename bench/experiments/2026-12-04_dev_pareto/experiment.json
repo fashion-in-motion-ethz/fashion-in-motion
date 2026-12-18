@@ -1,0 +1,385 @@
+{
+ "id": "2026-12-04_dev_pareto",
+ "split": "dev",
+ "created_utc": "2026-12-04T23:31:39.056+00:00",
+ "note": "Cost / accuracy Pareto sweep on dev: Decisions API, Gemini static and agentic, official and two-step (F4) prompt, one setting changed at a time (audio, frames, length, resolution, pixels, thinking, short prompt) plus combinations",
+ "conclusion": "54 variants on 100 dev clips, 10.9 USD. The whole front is the Decisions API: short question on 2 frames without audio (L12) 0.77 at 0.03 USD per 1,000 videos; two-step prompt 0.86-0.91 at 0.14-0.18 (T8, T7, T5, T6). Gemini with the two-step prompt reaches the same accuracy at 10-40x the cost (static SF24 0.88 at 2.18, agentic AF4 0.90 at 8.26). The prompt is the lever: two-step +17 to +19 points on the Decisions API, +5 on Gemini static, +3 on agentic; the short question beats the full official question on the Decisions API (0.77-0.79 vs 0.69, p=0.04-0.12). No media setting changes accuracy significantly within a prompt (all sign tests p>0.1): fewer frames, no audio and a shorter clip only lower the cost. Gemini: thinking LOW removes ~30-40% of the cost at the same accuracy; thinking HIGH and resolution HIGH cost ~2x for +3 points (not significant). Probe: downscaling / cropping pixels and resolution LOW do not change billed tokens; thinking MINIMAL is refused. The two-step rules were written from dev errors: dev scores are optimistic, confirm on test. Tables: sweep_summary.csv, sweep_front.csv (bench.sweep)",
+ "created_by_git": {
+  "commit": "328d9187f1cc0e65e0408fd288af1a0ea65453bf",
+  "dirty": false
+ },
+ "commands": [
+  {
+   "utc": "2026-12-04T23:31:39.073+00:00",
+   "argv": "python -m bench.run score --exp pareto --split dev --note Cost / accuracy Pareto sweep on dev: Decisions API, Gemini static and agentic, official and two-step (F4) prompt, one setting changed at a time (audio, frames, length, resolution, pixels, thinking, short prompt) plus combinations --config L1,L2,L3,L4,L5,L6,L7,L8,L9,L10,L11,L12,L13,L14,L15,T0,T1,T4,T5,T6,T7,T8,T9,T13,T14,T15,L16,T16,T17 --runs 1 --limit 3",
+   "git": "328d918",
+   "configs": [
+    "gemini_decision_lean_l1",
+    "gemini_decision_lean_l2",
+    "gemini_decision_lean_l3",
+    "gemini_decision_lean_l4",
+    "gemini_decision_lean_l5",
+    "gemini_decision_lean_l6",
+    "gemini_decision_lean_l7",
+    "gemini_decision_lean_l8",
+    "gemini_decision_lean_l9",
+    "gemini_decision_lean_l10",
+    "gemini_decision_lean_l11",
+    "gemini_decision_lean_l12",
+    "gemini_decision_lean_l13",
+    "gemini_decision_lean_l14",
+    "gemini_decision_lean_l15",
+    "gemini_decision_lean_t0",
+    "gemini_decision_lean_t1",
+    "gemini_decision_lean_t4",
+    "gemini_decision_lean_t5",
+    "gemini_decision_lean_t6",
+    "gemini_decision_lean_t7",
+    "gemini_decision_lean_t8",
+    "gemini_decision_lean_t9",
+    "gemini_decision_lean_t13",
+    "gemini_decision_lean_t14",
+    "gemini_decision_lean_t15",
+    "gemini_decision_lean_l16",
+    "gemini_decision_lean_t16",
+    "gemini_decision_lean_t17"
+   ],
+   "clips": 3,
+   "clips_sha256": "9da94a879eb6aff9a77684b063dc3ddf89d441d3c398e864f1b2e39ff9dc25a6"
+  },
+  {
+   "utc": "2026-12-04T23:32:58.501+00:00",
+   "argv": "python -m bench.run score --exp pareto --config AF0,AO14,AO1,AF1,AO2,AF2,AO4,AF4,AO10,AF10 --runs 1 --limit 3",
+   "git": "328d918",
+   "configs": [
+    "gemini_lean_af0",
+    "gemini_lean_ao14",
+    "gemini_lean_ao1",
+    "gemini_lean_af1",
+    "gemini_lean_ao2",
+    "gemini_lean_af2",
+    "gemini_lean_ao4",
+    "gemini_lean_af4",
+    "gemini_lean_ao10",
+    "gemini_lean_af10"
+   ],
+   "clips": 3,
+   "clips_sha256": "9da94a879eb6aff9a77684b063dc3ddf89d441d3c398e864f1b2e39ff9dc25a6"
+  },
+  {
+   "utc": "2026-12-04T23:33:06.524+00:00",
+   "argv": "python -m bench.run score --exp pareto --config SO1,SF1,SO2,SF2,SO3,SF3,SO4,SF4,SO5,SF5,SO6,SF6,SO7,SF7,SO8,SF8,SO9,SF9,SO10,SF10,SO11,SF11,SO12,SF12,SO13,SF13,SO20,SF20,SO21,SF21,SO22,SF22,SF0,SO14,SO23 --runs 1 --limit 3",
+   "git": "328d918",
+   "configs": [
+    "gemini_lean_so1",
+    "gemini_lean_sf1",
+    "gemini_lean_so2",
+    "gemini_lean_sf2",
+    "gemini_lean_so3",
+    "gemini_lean_sf3",
+    "gemini_lean_so4",
+    "gemini_lean_sf4",
+    "gemini_lean_so5",
+    "gemini_lean_sf5",
+    "gemini_lean_so6",
+    "gemini_lean_sf6",
+    "gemini_lean_so7",
+    "gemini_lean_sf7",
+    "gemini_lean_so8",
+    "gemini_lean_sf8",
+    "gemini_lean_so9",
+    "gemini_lean_sf9",
+    "gemini_lean_so10",
+    "gemini_lean_sf10",
+    "gemini_lean_so11",
+    "gemini_lean_sf11",
+    "gemini_lean_so12",
+    "gemini_lean_sf12",
+    "gemini_lean_so13",
+    "gemini_lean_sf13",
+    "gemini_lean_so20",
+    "gemini_lean_sf20",
+    "gemini_lean_so21",
+    "gemini_lean_sf21",
+    "gemini_lean_so22",
+    "gemini_lean_sf22",
+    "gemini_lean_sf0",
+    "gemini_lean_so14",
+    "gemini_lean_so23"
+   ],
+   "clips": 3,
+   "clips_sha256": "9da94a879eb6aff9a77684b063dc3ddf89d441d3c398e864f1b2e39ff9dc25a6"
+  },
+  {
+   "utc": "2026-12-04T23:39:38.494+00:00",
+   "argv": "python -m bench.run score --exp pareto --config L1,L2,L3,L4,L5,L6,L7,L8,L9,L10,L11,L12,L13,L14,L15,T0,T1,T4,T5,T6,T7,T8,T9,T13,T14,T15,L16,T16,T17 --runs 1",
+   "git": "575f3a3",
+   "configs": [
+    "gemini_decision_lean_l1",
+    "gemini_decision_lean_l2",
+    "gemini_decision_lean_l3",
+    "gemini_decision_lean_l4",
+    "gemini_decision_lean_l5",
+    "gemini_decision_lean_l6",
+    "gemini_decision_lean_l7",
+    "gemini_decision_lean_l8",
+    "gemini_decision_lean_l9",
+    "gemini_decision_lean_l10",
+    "gemini_decision_lean_l11",
+    "gemini_decision_lean_l12",
+    "gemini_decision_lean_l13",
+    "gemini_decision_lean_l14",
+    "gemini_decision_lean_l15",
+    "gemini_decision_lean_t0",
+    "gemini_decision_lean_t1",
+    "gemini_decision_lean_t4",
+    "gemini_decision_lean_t5",
+    "gemini_decision_lean_t6",
+    "gemini_decision_lean_t7",
+    "gemini_decision_lean_t8",
+    "gemini_decision_lean_t9",
+    "gemini_decision_lean_t13",
+    "gemini_decision_lean_t14",
+    "gemini_decision_lean_t15",
+    "gemini_decision_lean_l16",
+    "gemini_decision_lean_t16",
+    "gemini_decision_lean_t17"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:39:45.484+00:00",
+   "argv": "python -m bench.run score --exp pareto --config SF0,SO3,SF4,SO6,SF7,SO9,SF11,SO13,SO24,SF25,SO27 --runs 1",
+   "git": "575f3a3",
+   "configs": [
+    "gemini_lean_sf0",
+    "gemini_lean_so3",
+    "gemini_lean_sf4",
+    "gemini_lean_so6",
+    "gemini_lean_sf7",
+    "gemini_lean_so9",
+    "gemini_lean_sf11",
+    "gemini_lean_so13",
+    "gemini_lean_so24",
+    "gemini_lean_sf25",
+    "gemini_lean_so27"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:39:52.502+00:00",
+   "argv": "python -m bench.run score --exp pareto --config SO2,SF3,SO5,SF6,SO8,SF9,SO12,SF13,SF24,SO26 --runs 1",
+   "git": "575f3a3",
+   "configs": [
+    "gemini_lean_so2",
+    "gemini_lean_sf3",
+    "gemini_lean_so5",
+    "gemini_lean_sf6",
+    "gemini_lean_so8",
+    "gemini_lean_sf9",
+    "gemini_lean_so12",
+    "gemini_lean_sf13",
+    "gemini_lean_sf24",
+    "gemini_lean_so26"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:39:59.497+00:00",
+   "argv": "python -m bench.run score --exp pareto --config SF2,SO4,SF5,SO7,SF8,SO11,SF12,SO14,SO25,SF26 --runs 1",
+   "git": "575f3a3",
+   "configs": [
+    "gemini_lean_sf2",
+    "gemini_lean_so4",
+    "gemini_lean_sf5",
+    "gemini_lean_so7",
+    "gemini_lean_sf8",
+    "gemini_lean_so11",
+    "gemini_lean_sf12",
+    "gemini_lean_so14",
+    "gemini_lean_so25",
+    "gemini_lean_sf26"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:40:06.492+00:00",
+   "argv": "python -m bench.run score --exp pareto --config AF0,AF4,AO4,AO16 --runs 1",
+   "git": "575f3a3",
+   "configs": [
+    "gemini_lean_af0",
+    "gemini_lean_af4",
+    "gemini_lean_ao4",
+    "gemini_lean_ao16"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:40:13.537+00:00",
+   "argv": "python -m bench.run score --exp pareto --config AF2,AO2,AO14 --runs 1",
+   "git": "575f3a3",
+   "configs": [
+    "gemini_lean_af2",
+    "gemini_lean_ao2",
+    "gemini_lean_ao14"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:40:13.632+00:00",
+   "argv": "python -m bench.run score --exp pareto --config AF0,AF4,AO4,AO16 --runs 1",
+   "git": "575f3a3",
+   "configs": [
+    "gemini_lean_af0",
+    "gemini_lean_af4",
+    "gemini_lean_ao4",
+    "gemini_lean_ao16"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:40:20.639+00:00",
+   "argv": "python -m bench.run score --exp pareto --config AF2,AO2,AO14 --runs 1",
+   "git": "575f3a3",
+   "configs": [
+    "gemini_lean_af2",
+    "gemini_lean_ao2",
+    "gemini_lean_ao14"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:45:49.997+00:00",
+   "argv": "python -m bench.run score --exp pareto --config L1,L2,L3,L4,L5,L6,L7,L8,L9,L10,L11,L12,T0,T1,T4,T5,T6,T7,T8,T9 --runs 1",
+   "git": "c5d7cda",
+   "configs": [
+    "gemini_decision_lean_l1",
+    "gemini_decision_lean_l2",
+    "gemini_decision_lean_l3",
+    "gemini_decision_lean_l4",
+    "gemini_decision_lean_l5",
+    "gemini_decision_lean_l6",
+    "gemini_decision_lean_l7",
+    "gemini_decision_lean_l8",
+    "gemini_decision_lean_l9",
+    "gemini_decision_lean_l10",
+    "gemini_decision_lean_l11",
+    "gemini_decision_lean_l12",
+    "gemini_decision_lean_t0",
+    "gemini_decision_lean_t1",
+    "gemini_decision_lean_t4",
+    "gemini_decision_lean_t5",
+    "gemini_decision_lean_t6",
+    "gemini_decision_lean_t7",
+    "gemini_decision_lean_t8",
+    "gemini_decision_lean_t9"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:45:56.090+00:00",
+   "argv": "python -m bench.run score --exp pareto --config SF0,SO3,SF4,SO6,SF7,SO9,SF11,SO24,SF25,SO27 --runs 1",
+   "git": "c5d7cda",
+   "configs": [
+    "gemini_lean_sf0",
+    "gemini_lean_so3",
+    "gemini_lean_sf4",
+    "gemini_lean_so6",
+    "gemini_lean_sf7",
+    "gemini_lean_so9",
+    "gemini_lean_sf11",
+    "gemini_lean_so24",
+    "gemini_lean_sf25",
+    "gemini_lean_so27"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:46:02.024+00:00",
+   "argv": "python -m bench.run score --exp pareto --config SO2,SF3,SO5,SF6,SO8,SF9,SF24,SO26 --runs 1",
+   "git": "ec2150a",
+   "configs": [
+    "gemini_lean_so2",
+    "gemini_lean_sf3",
+    "gemini_lean_so5",
+    "gemini_lean_sf6",
+    "gemini_lean_so8",
+    "gemini_lean_sf9",
+    "gemini_lean_sf24",
+    "gemini_lean_so26"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T23:46:08.008+00:00",
+   "argv": "python -m bench.run score --exp pareto --config SF2,SO4,SF5,SO7,SF8,SO11,SO14,SO25,SF26 --runs 1",
+   "git": "ec2150a",
+   "configs": [
+    "gemini_lean_sf2",
+    "gemini_lean_so4",
+    "gemini_lean_sf5",
+    "gemini_lean_so7",
+    "gemini_lean_sf8",
+    "gemini_lean_so11",
+    "gemini_lean_so14",
+    "gemini_lean_so25",
+    "gemini_lean_sf26"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-05T00:55:31.196+00:00",
+   "argv": "python -m bench.run score --exp pareto --config SO26,SF25,SO27 --runs 1",
+   "git": "ec2150a",
+   "configs": [
+    "gemini_lean_so26",
+    "gemini_lean_sf25",
+    "gemini_lean_so27"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-05T01:07:31.193+00:00",
+   "argv": "python -m bench.run score --exp pareto --config R0,R1,R4,R5,R6,R7,R8,R9 --runs 1",
+   "git": "c7e73ae+dirty(9102365e)",
+   "configs": [
+    "gemini_decision_lean_r0",
+    "gemini_decision_lean_r1",
+    "gemini_decision_lean_r4",
+    "gemini_decision_lean_r5",
+    "gemini_decision_lean_r6",
+    "gemini_decision_lean_r7",
+    "gemini_decision_lean_r8",
+    "gemini_decision_lean_r9"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-05T14:53:41.413+00:00",
+   "argv": "python -m bench.run score --exp pareto --config RS0,RS1,RS7,RS8 --runs 1",
+   "git": "98d2843+dirty(981ef820)",
+   "configs": [
+    "gemini_decision_lean_rs0",
+    "gemini_decision_lean_rs1",
+    "gemini_decision_lean_rs7",
+    "gemini_decision_lean_rs8"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  }
+ ]
+}

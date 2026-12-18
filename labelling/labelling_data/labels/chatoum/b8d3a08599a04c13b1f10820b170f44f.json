@@ -1,0 +1,24 @@
+{
+ "video_id": "b8d3a08599a04c13b1f10820b170f44f",
+ "post_id": "3996046597610830441",
+ "row_index": 33249,
+ "source": "https://static.inditex.com/assets/public/b8d3/a085/99a04c13b1f1/0820b170f44f/burberry_3996046597610830441_2026-09-28T08_59_42_0.mp4",
+ "username": "burberry",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.08,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:22:40",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "no protagonist , a bunch of very brief clips of differnet models and people, not useful"
+}

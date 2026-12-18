@@ -1,0 +1,46 @@
+{
+ "video_id": "31f10b90024b4cde9adb317ab2e7c0f7",
+ "post_id": "3986229775942143978",
+ "row_index": 29819,
+ "source": "https://static.inditex.com/assets/public/31f1/0b90/024b4cde9adb/317ab2e7c0f7/jessicaalba_3986229775942143978_2026-09-14T19_54_01_13.mp4",
+ "username": "jessicaalba",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 7.97,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:27:56",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in striped blue short",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "in the first scene the woman is in a batchrobe and then she swtches to the real outfit"
+}

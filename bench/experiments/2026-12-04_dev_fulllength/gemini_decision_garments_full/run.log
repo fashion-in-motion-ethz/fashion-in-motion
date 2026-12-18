@@ -1,0 +1,54 @@
+
+=== 2026-12-04T16:25:50.008+00:00 | score, 1 run(s), 50 clips | gemini_decision_garments_full (DGF) | git 27239d3+dirty(ab789f23) | /Users/chrishatoum/Developer/school/inditex-project/.worktrees/modular/bench/run.py score --exp fulllength --config DG,DGF --runs 1
+    dirty files: bench/garments_gt.csv
+    versions: {'google-genai': '3.6.1'} | frozen sha256 b2d934c2f429
+2026-12-04T16:25:50.011+00:00 run 0 10b59b78 gt=NOT_FASHION        pred=SHOPPING_DISCOVERY in  3,439 out     0 (think 0) $0.0003 (total $0.000)  
+2026-12-04T16:25:50.373+00:00 run 0 1689ad6e gt=SHOPPING_DISCOVERY pred=OUTFIT_STYLING     in  3,649 out     0 (think 0) $0.0004 (total $0.001) ['BELTS', 'BODIES', 'COATS', 'GLASSES', 'HEELS', 'JACKETS', 'JEANS', 'OTHER ACCESSORIES', 'PANTS', 'SHOES', 'TOPS', 'TRENCHES'] 
+2026-12-04T16:25:50.950+00:00 run 0 17ab14e1 gt=SHOPPING_DISCOVERY pred=FASHION_COMMENTARY in  8,818 out     0 (think 0) $0.0009 (total $0.002) ['BODIES', 'DRESSES', 'JEWELRY', 'OTHER ACCESSORIES', 'SCARVES & WRAPS', 'SKIRTS'] 
+2026-12-04T16:25:54.225+00:00 run 0 21401b7e gt=NOT_FASHION        pred=NOT_FASHION        in  3,859 out     0 (think 0) $0.0004 (total $0.002)  
+2026-12-04T16:25:54.768+00:00 run 0 224f30c3 gt=FASHION_COMMENTARY pred=OUTFIT_STYLING     in  4,278 out     0 (think 0) $0.0004 (total $0.002) ['BELTS', 'BOOTS & ANKLE BOOTS', 'COATS', 'HEELS', 'JACKETS', 'JEANS', 'OTHER ACCESSORIES', 'PANTS', 'SHIRTS', 'SHOES', 'SWEATERS', 'TOPS'] 
+2026-12-04T16:25:55.347+00:00 run 0 2867cdef gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  6,414 out     0 (think 0) $0.0006 (total $0.003) ['FLATS & LOAFERS', 'GLASSES', 'JEANS', 'OTHER ACCESSORIES', 'PANTS', 'SANDALS', 'SHIRTS', 'SHOES', 'SWEATERS', 'T-SHIRTS', 'TOPS'] 
+2026-12-04T16:25:57.892+00:00 run 0 2ba4bd74 gt=HAUL               pred=HAUL               in  8,619 out     0 (think 0) $0.0009 (total $0.004) ['BODIES', 'FLATS & LOAFERS', 'HEELS', 'JEANS', 'PANTS', 'SHIRTS', 'SHOES', 'T-SHIRTS', 'TOPS'] 
+2026-12-04T16:26:04.202+00:00 run 0 3116743e gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  4,691 out     0 (think 0) $0.0005 (total $0.004) ['GLASSES', 'JEWELRY', 'OTHER ACCESSORIES', 'PANTS', 'SHIRTS', 'TOPS'] 
+2026-12-04T16:26:04.795+00:00 run 0 376925ed gt=NOT_FASHION        pred=OUTFIT_STYLING     in  3,509 out     0 (think 0) $0.0004 (total $0.005) ['BODIES', 'BRAS', 'JUMPSUITS', 'PANTS', 'SHIRTS', 'T-SHIRTS', 'TOPS', 'VESTS'] 
+2026-12-04T16:26:06.294+00:00 run 0 3b4ab54f gt=NOT_FASHION        pred=NOT_FASHION        in  4,899 out     0 (think 0) $0.0005 (total $0.005)  
+2026-12-04T16:26:07.098+00:00 run 0 424ded85 gt=NOT_FASHION        pred=NOT_FASHION        in  7,359 out     0 (think 0) $0.0007 (total $0.006)  
+2026-12-04T16:26:11.345+00:00 run 0 48744abf gt=NOT_FASHION        pred=NOT_FASHION        in  6,519 out     0 (think 0) $0.0007 (total $0.007)  
+2026-12-04T16:26:17.691+00:00 run 0 4d56e3b9 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  7,674 out     0 (think 0) $0.0008 (total $0.007) ['BELTS', 'BODIES', 'HEELS', 'JACKETS', 'JEWELRY', 'OTHER ACCESSORIES', 'SHIRTS', 'SHOES', 'SKIRTS', 'TOPS'] 
+2026-12-04T16:26:21.448+00:00 run 0 53853f65 gt=NOT_FASHION        pred=NOT_FASHION        in  9,879 out     0 (think 0) $0.0010 (total $0.008)  
+2026-12-04T16:26:26.496+00:00 run 0 58022e93 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  5,355 out     0 (think 0) $0.0005 (total $0.009) ['BODIES', 'COATS', 'JACKETS', 'SHOES', 'TOPS'] 
+2026-12-04T16:26:27.859+00:00 run 0 59999c7d gt=NOT_FASHION        pred=NOT_FASHION        in  3,649 out     0 (think 0) $0.0004 (total $0.009)  
+2026-12-04T16:26:28.218+00:00 run 0 5b9e017d gt=NOT_FASHION        pred=NOT_FASHION        in  4,096 out     0 (think 0) $0.0004 (total $0.010)  
+2026-12-04T16:26:30.296+00:00 run 0 5d67d5c9 gt=NOT_FASHION        pred=NOT_FASHION        in  3,439 out     0 (think 0) $0.0003 (total $0.010)  
+2026-12-04T16:26:30.737+00:00 run 0 62cafd03 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  4,491 out     0 (think 0) $0.0004 (total $0.010) ['BODIES', 'DRESSES', 'HEELS', 'SHIRTS', 'SHOES', 'SKIRTS', 'TOPS'] 
+2026-12-04T16:26:31.397+00:00 run 0 63c26cf2 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  9,249 out     0 (think 0) $0.0009 (total $0.011) ['BELTS', 'BLAZERS', 'BOOTS & ANKLE BOOTS', 'COATS', 'DRESSES', 'GLASSES', 'HEAD ACCESSORIES', 'JACKETS', 'JEWELRY', 'OTHER ACCESSORIES', 'PANTS', 'SHIRTS', 'SHOES', 'TOPS', 'TRENCHES'] 
+2026-12-04T16:26:37.558+00:00 run 0 63ebe3a2 gt=FASHION_COMMENTARY pred=SHOPPING_DISCOVERY in  6,309 out     0 (think 0) $0.0006 (total $0.012) ['BELTS', 'BLAZERS', 'BODIES', 'COATS', 'JACKETS', 'JEANS', 'JEWELRY', 'PANTS', 'SHIRTS', 'T-SHIRTS', 'TOPS'] 
+2026-12-04T16:26:39.816+00:00 run 0 68dc3e07 gt=FASHION_COMMENTARY pred=NOT_FASHION        in  5,299 out     0 (think 0) $0.0005 (total $0.013)  
+2026-12-04T16:26:40.983+00:00 run 0 6fd2440e gt=NOT_FASHION        pred=NOT_FASHION        in  3,509 out     0 (think 0) $0.0004 (total $0.013)  
+2026-12-04T16:26:41.391+00:00 run 0 74fb8086 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  3,719 out     0 (think 0) $0.0004 (total $0.013) ['BODIES', 'COATS', 'GLASSES', 'HEELS', 'JACKETS', 'JEWELRY', 'OTHER ACCESSORIES', 'PANTS', 'TOPS'] 
+2026-12-04T16:26:41.950+00:00 run 0 765a0ee7 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  8,304 out     0 (think 0) $0.0008 (total $0.014) ['BLAZERS', 'BODIES', 'COATS', 'HEELS', 'JACKETS', 'JEWELRY', 'PANTS', 'SHIRTS', 'SHOES', 'TOPS'] 
+2026-12-04T16:26:44.168+00:00 run 0 7fca1e12 gt=HAUL               pred=OUTFIT_STYLING     in  6,099 out     0 (think 0) $0.0006 (total $0.015) ['COATS', 'JACKETS', 'JEANS', 'PANTS', 'SHIRTS', 'SHOES', 'SWEATERS'] 
+2026-12-04T16:26:46.139+00:00 run 0 80a28b65 gt=SHOPPING_DISCOVERY pred=NOT_FASHION        in  4,209 out     0 (think 0) $0.0004 (total $0.015)  
+2026-12-04T16:26:46.942+00:00 run 0 81452e41 gt=NOT_FASHION        pred=FASHION_COMMENTARY in 13,344 out     0 (think 0) $0.0013 (total $0.016) ['DRESSES', 'JEWELRY', 'OTHER ACCESSORIES', 'PAJAMAS & LOUNGEWEAR', 'TOPS'] 
+2026-12-04T16:26:52.001+00:00 run 0 8c57750e gt=FASHION_COMMENTARY pred=OUTFIT_STYLING     in  3,579 out     0 (think 0) $0.0004 (total $0.017) ['BELTS', 'BLAZERS', 'BODIES', 'COATS', 'JACKETS', 'JEWELRY', 'OTHER ACCESSORIES', 'PANTS', 'SHIRTS', 'TOPS'] 
+2026-12-04T16:26:52.458+00:00 run 0 93bc4309 gt=NOT_FASHION        pred=NOT_FASHION        in  3,579 out     0 (think 0) $0.0004 (total $0.017)  
+2026-12-04T16:26:53.081+00:00 run 0 95fcfe0c gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  4,181 out     0 (think 0) $0.0004 (total $0.018) ['BELTS', 'COATS', 'FLATS & LOAFERS', 'GLASSES', 'OTHER ACCESSORIES', 'PANTS', 'SANDALS', 'SHOES'] 
+2026-12-04T16:26:53.758+00:00 run 0 9f04fab6 gt=NOT_FASHION        pred=NOT_FASHION        in 10,706 out     0 (think 0) $0.0011 (total $0.019)  
+2026-12-04T16:27:03.263+00:00 run 0 a7378951 gt=NOT_FASHION        pred=NOT_FASHION        in  4,388 out     0 (think 0) $0.0004 (total $0.019)  
+2026-12-04T16:27:03.913+00:00 run 0 a77a8c64 gt=NOT_FASHION        pred=SHOPPING_DISCOVERY in  9,984 out     0 (think 0) $0.0010 (total $0.020)  
+2026-12-04T16:27:07.913+00:00 run 0 a99a8037 gt=SHOPPING_DISCOVERY pred=SHOPPING_DISCOVERY in  4,209 out     0 (think 0) $0.0004 (total $0.021)  
+2026-12-04T16:27:08.794+00:00 run 0 a9ac9573 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  7,149 out     0 (think 0) $0.0007 (total $0.021) ['BODIES', 'DRESSES', 'HEELS', 'JEWELRY', 'SANDALS', 'SHAPEWEAR', 'SHOES', 'TOPS'] 
+2026-12-04T16:27:12.558+00:00 run 0 af34f47d gt=NOT_FASHION        pred=NOT_FASHION        in  5,296 out     0 (think 0) $0.0005 (total $0.022)  
+2026-12-04T16:27:13.510+00:00 run 0 afbe7dfa gt=OUTFIT_STYLING     pred=FASHION_COMMENTARY in  6,309 out     0 (think 0) $0.0006 (total $0.022) ['BELTS', 'BODIES', 'BOOTS & ANKLE BOOTS', 'COATS', 'HEELS', 'JACKETS', 'JEANS', 'OTHER ACCESSORIES', 'PANTS', 'SCARVES & WRAPS', 'SHIRTS', 'SHOES', 'SKIRTS', 'TOPS'] 
+2026-12-04T16:27:16.789+00:00 run 0 b00a350a gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  7,644 out     0 (think 0) $0.0008 (total $0.023) ['BODIES', 'COATS', 'JACKETS', 'JEWELRY', 'OTHER ACCESSORIES', 'PANTS', 'SHIRTS', 'SWEATERS', 'TOPS'] 
+2026-12-04T16:27:18.740+00:00 run 0 b7993a8f gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  4,419 out     0 (think 0) $0.0004 (total $0.024) ['BELTS', 'BLAZERS', 'BODIES', 'COATS', 'HEAD ACCESSORIES', 'JACKETS', 'OTHER ACCESSORIES', 'PANTS', 'SHIRTS', 'SHOES', 'SNEAKERS', 'SWEATERS', 'T-SHIRTS', 'TOPS'] 
+2026-12-04T16:27:19.839+00:00 run 0 ba7f1a47 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  3,777 out     0 (think 0) $0.0004 (total $0.024) ['BELTS', 'BLAZERS', 'BODIES', 'COATS', 'FLATS & LOAFERS', 'JACKETS', 'PANTS', 'SHIRTS', 'SHOES', 'SWEATERS', 'TOPS'] 
+2026-12-04T16:27:20.503+00:00 run 0 c91113dd gt=NOT_FASHION        pred=NOT_FASHION        in  4,139 out     0 (think 0) $0.0004 (total $0.024)  
+2026-12-04T16:27:21.607+00:00 run 0 d12823cd gt=HAUL               pred=OUTFIT_STYLING     in  5,458 out     0 (think 0) $0.0005 (total $0.025) ['BODIES', 'BRAS', 'JEANS', 'JEWELRY', 'PANTS', 'SHIRTS', 'SWEATERS', 'SWEATSHIRTS', 'TOPS'] 
+2026-12-04T16:27:23.266+00:00 run 0 d45e2ac1 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  5,049 out     0 (think 0) $0.0005 (total $0.025) ['BELTS', 'JEANS', 'JEWELRY', 'OTHER ACCESSORIES', 'PANTS', 'SHIRTS', 'SHOES', 'T-SHIRTS', 'TOPS', 'VESTS'] 
+2026-12-04T16:27:24.379+00:00 run 0 d63f162c gt=NOT_FASHION        pred=NOT_FASHION        in  4,593 out     0 (think 0) $0.0005 (total $0.026)  
+2026-12-04T16:27:25.058+00:00 run 0 d785ffd4 gt=NOT_FASHION        pred=NOT_FASHION        in  4,559 out     0 (think 0) $0.0005 (total $0.026)  
+2026-12-04T16:27:26.479+00:00 run 0 eb5fe282 gt=OUTFIT_STYLING     pred=FASHION_COMMENTARY in  3,999 out     0 (think 0) $0.0004 (total $0.027) ['BODIES', 'HEELS', 'PANTS', 'SHIRTS', 'SHOES', 'T-SHIRTS', 'TOPS'] 
+2026-12-04T16:27:27.174+00:00 run 0 ed1a2c8f gt=OUTFIT_STYLING     pred=NOT_FASHION        in  3,649 out     0 (think 0) $0.0004 (total $0.027)  
+2026-12-04T16:27:27.934+00:00 run 0 f50d047a gt=NOT_FASHION        pred=NOT_FASHION        in 15,549 out     0 (think 0) $0.0016 (total $0.029)  
+2026-12-04T16:27:35.318+00:00 run 0 f7b0cfdc gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  3,649 out     0 (think 0) $0.0004 (total $0.029) ['BLAZERS', 'BODIES', 'COATS', 'GLASSES', 'JACKETS', 'JEANS', 'JEWELRY', 'OTHER ACCESSORIES', 'PANTS', 'SHIRTS', 'SHOES', 'T-SHIRTS', 'TOPS', 'TRENCHES'] 

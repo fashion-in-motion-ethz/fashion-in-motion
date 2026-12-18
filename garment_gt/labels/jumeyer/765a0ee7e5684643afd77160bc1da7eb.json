@@ -1,0 +1,187 @@
+{
+ "clip_id": "765a0ee7e5684643afd77160bc1da7eb",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:19:58",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "HEAD ACCESSORIES",
+  "JEWELRY",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "HEAD ACCESSORIES",
+   "JEWELRY",
+   "PANTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:FLAP POCKETS",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:REGULAR",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED",
+     "TYPE:SUIT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#7A7A7A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "TYPE:TAILORED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#7A7A7A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#222222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:INTERLACED",
+     "TYPE:HAT"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven design",
+      "The hat features a woven interlaced design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B5A2B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "DETAILS:INTERLACED",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven design",
+      "The bag features a woven interlaced design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B5A2B",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

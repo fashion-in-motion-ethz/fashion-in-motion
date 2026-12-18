@@ -1,0 +1,78 @@
+{
+ "clip_id": "d90ad876757448ac80868c17a0486b35",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T13:12:34",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 30
+  },
+  {
+   "frame_number": 7,
+   "timestamp_s": 3.0,
+   "source_frame_index": 90
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 120
+  },
+  {
+   "frame_number": 13,
+   "timestamp_s": 6.0,
+   "source_frame_index": 180
+  },
+  {
+   "frame_number": 17,
+   "timestamp_s": 8.0,
+   "source_frame_index": 240
+  },
+  {
+   "frame_number": 19,
+   "timestamp_s": 9.0,
+   "source_frame_index": 270
+  },
+  {
+   "frame_number": 24,
+   "timestamp_s": 11.5,
+   "source_frame_index": 345
+  },
+  {
+   "frame_number": 28,
+   "timestamp_s": 13.5,
+   "source_frame_index": 405
+  },
+  {
+   "frame_number": 32,
+   "timestamp_s": 15.5,
+   "source_frame_index": 465
+  },
+  {
+   "frame_number": 33,
+   "timestamp_s": 16.0,
+   "source_frame_index": 480
+  },
+  {
+   "frame_number": 37,
+   "timestamp_s": 18.0,
+   "source_frame_index": 540
+  },
+  {
+   "frame_number": 40,
+   "timestamp_s": 19.5,
+   "source_frame_index": 585
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "runway"
+}

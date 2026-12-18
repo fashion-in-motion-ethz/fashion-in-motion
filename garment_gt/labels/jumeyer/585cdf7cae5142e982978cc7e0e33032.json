@@ -1,0 +1,178 @@
+{
+ "clip_id": "585cdf7cae5142e982978cc7e0e33032",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:01:18",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "GLASSES",
+  "HEELS",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "GLASSES",
+   "HEELS",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:V-NECK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "Celine",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "back slit",
+      "The dress features a slit at the center back hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:MEDIUM",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "PATENT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "Celine",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "shiny finish",
+      "The bag has a high-gloss, shiny finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:SLIM",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "Celine",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:ROUND",
+     "LENS COLOR:YELLOW",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Celine",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#EED202",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Celine",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "sha256": "38e8105374050b569e5d4009aebf559c63b71ed57ea15f3b6efc983ac922140d",
+ "frozen_at_utc": "2026-11-23T17:29:43.033+00:00",
+ "git": {
+  "commit": "acaab098168e545ec9a9b924adf6a7065d35dc30",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.6.1",
+  "google-cloud-videointelligence": "2.21.0",
+  "google-cloud-storage": "3.17.1"
+ },
+ "frozen": {
+  "model": "gemini-decision-1",
+  "api_version": "v1beta",
+  "task": "combined",
+  "questions": {
+   "video_type": {
+    "type": "choice",
+    "instructions": "Classify this short Instagram video for a fashion retailer by its MAIN INTENT, not only what is visible. Test for NOT_FASHION: If the clothing or fashion element were removed, would the video still make essentially the same sense? If yes, it is NOT_FASHION. If no, it is one of the four fashion types. Runway rule: Runway videos, even with no one commenting (only models walking or posing), are FASHION_COMMENTARY.",
+    "criteria": {
+     "HAUL": "What have I bought / received? Videos whose main focus is showing clothing, accessories, or other fashion products that the person has recently bought or received. They may show them, try them on, or comment on them. The key point is that the narrative revolves around products they have already acquired. Examples: \"Zara haul\", \"everything I bought\", clothing unboxing, PR haul, try-on haul.",
+     "SHOPPING_DISCOVERY": "What can I find / buy? Videos whose main focus is discovering or exploring fashion products that are available to buy. They usually take place during the shopping process, whether in a physical store, on a website, or in an app. Examples: \"Come shopping with me\", \"New in Zara\", store walkthrough, new collection arrivals, products discovered while shopping.",
+     "OUTFIT_STYLING": "What should I wear / how should I style it? Videos whose main focus is showing, building, or inspiring looks and ways of wearing garments. This includes OOTDs, fit checks, clothing-focused GRWMs, outfit inspiration, transitions, and \"how to style\" videos. Examples: \"Outfit of the day\", \"3 ways to style...\", \"GRWM for dinner\", \"5 looks with these trousers\", fit check.",
+     "FASHION_COMMENTARY": "What do I think / know / observe about fashion? Videos whose main value comes from talking about fashion: giving opinions, analyzing, reacting, recommending, evaluating, explaining, or informing. This includes commentary on looks and runway shows, reviews, trends, fashion news, and educational content. Examples: Reaction to a runway show, analysis of celebrity looks, \"ballet flats are coming back\", a jeans review, seasonal trends, news about a brand.",
+     "NOT_FASHION": "Fashion is not really the subject. Videos where clothing or dressed people may appear, but fashion does not play a relevant role in the content. This category is used to remove noise and avoid treating any video featuring clothing as a trend signal. Examples: Storytime while getting dressed, dance videos, comedy, travel, podcasts, celebrity or lifestyle content where clothing is incidental."
+    }
+   },
+   "garment_bags": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family BAGS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_belts": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family BELTS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_blazers": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family BLAZERS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_bodies": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family BODIES? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_boots_ankle_boots": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family BOOTS & ANKLE BOOTS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_bras": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family BRAS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_coats": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family COATS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_dresses": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family DRESSES? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_flats_loafers": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family FLATS & LOAFERS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_glasses": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family GLASSES? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_head_accessories": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family HEAD ACCESSORIES? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_heels": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family HEELS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_jackets": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family JACKETS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_jeans": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family JEANS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_jewelry": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family JEWELRY? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_jumpsuits": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family JUMPSUITS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_other_accessories": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family OTHER ACCESSORIES? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_pajamas_loungewear": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family PAJAMAS & LOUNGEWEAR? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_panties": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family PANTIES? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_pants": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family PANTS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_puffers": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family PUFFERS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_sandals": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SANDALS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_scarves_wraps": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SCARVES & WRAPS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_shapewear": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SHAPEWEAR? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_shirts": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SHIRTS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_shoes": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SHOES? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_shorts_bermudas": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SHORTS & BERMUDAS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_skirts": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SKIRTS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_sneakers": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SNEAKERS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_sweaters": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SWEATERS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_sweatshirts": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SWEATSHIRTS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_swimwear": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family SWIMWEAR? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_t_shirts": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family T-SHIRTS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_tops": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family TOPS? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_trenches": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family TRENCHES? Ignore garments that are only held, on hangers or worn by people in the background."
+   },
+   "garment_vests": {
+    "type": "noul",
+    "instructions": "Is the main person or people in the video WEARING a garment of the family VESTS? Ignore garments that are only held, on hangers or worn by people in the background."
+   }
+  },
+  "worn_threshold": 0.5
+ }
+}

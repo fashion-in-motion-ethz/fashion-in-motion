@@ -1,0 +1,213 @@
+{
+ "clip_id": "0866dcaf120949799305d94f9e8e3559",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T15:58:17",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "BLAZERS",
+  "FLATS & LOAFERS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "BLAZERS",
+   "FLATS & LOAFERS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The blazer has slightly structured shoulders"
+     ],
+     [
+      "open front",
+      "The blazer is worn open"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:V-NECK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "simple design",
+      "The top has a simple, unadorned design"
+     ],
+     [
+      "relaxed fit",
+      "The top has a slightly relaxed fit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CHAIN DETAIL",
+     "TYPE:CHAIN"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metal rings",
+      "The belt features large metal rings"
+     ],
+     [
+      "interlocking design",
+      "The belt is made of interlocking metal pieces"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH",
+     "TYPE:PENCIL"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "straight silhouette",
+      "The skirt falls in a straight silhouette"
+     ],
+     [
+      "smooth finish",
+      "The skirt has a smooth leather finish"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:HORSEBIT",
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ALMOND",
+     "TYPE:LOAFERS",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "open heel",
+      "The shoes have an open heel design"
+     ],
+     [
+      "classic loafer front",
+      "The front of the shoe resembles a classic loafer"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C4033",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

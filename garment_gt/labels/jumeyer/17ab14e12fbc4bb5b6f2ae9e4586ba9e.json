@@ -1,0 +1,98 @@
+{
+ "clip_id": "17ab14e12fbc4bb5b6f2ae9e4586ba9e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:27:02",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "DRESSES",
+  "SCARVES & WRAPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "SCARVES & WRAPS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:PLEATED",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:STRAPLESS",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ballgown silhouette",
+      "The dress features a voluminous, full skirt typical of a ballgown."
+     ],
+     [
+      "drop waist",
+      "The structured bodice of the dress extends below the natural waistline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F4F4F0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:NECK"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thick choker style",
+      "The accessory is worn closely around the neck like a wide choker."
+     ],
+     [
+      "matching fabric",
+      "The neck piece appears to be made from the same material as the dress."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F4F4F0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

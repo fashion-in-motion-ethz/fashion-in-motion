@@ -1,0 +1,173 @@
+{
+ "experiment": "pool_hand_labels",
+ "what": "125 pool videos picked from the Decisions API answers (experiments/pool_decisions) and labelled by hand, blind to the API answer, in random order",
+ "selection": "pool_mining/mine_pool.py select --n-haul 20 --n-shopping 20 --n-outfit 20 --n-edge 15 --n-border 10 --n-random 15 (+ all 5 blocked); then mine_pool.py add --category FASHION_COMMENTARY --n 10 (most confident) and --n 10 --random",
+ "labeller": "jumeyer",
+ "labelled_on": {
+  "2026-11-30": 105,
+  "2026-12-01": 20
+ },
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "tool": "label_videos.ipynb (labelling notebook from the Inditex dataset package)",
+ "files": {
+  "labels/": "one JSON per video, same format as labels_v2 (category, unsure, difficult, keyframes, notes)",
+  "comparison.csv": "clip_id, group, the API answer and hand label side by side (no URLs or usernames)"
+ },
+ "results": {
+  "ai_answered": 120,
+  "same_category": 91,
+  "same_fashion_vs_not": 106,
+  "by_group": {
+   "blocked_by_google": {
+    "videos": 5,
+    "hand_labels": {
+     "FASHION_COMMENTARY": 2,
+     "NOT_FASHION": 2,
+     "OUTFIT_STYLING": 1
+    }
+   },
+   "edge:between_categories": {
+    "videos": 15,
+    "hand_labels": {
+     "FASHION_COMMENTARY": 7,
+     "NOT_FASHION": 4,
+     "OUTFIT_STYLING": 3,
+     "SHOPPING_DISCOVERY": 1
+    },
+    "same_category": 4,
+    "same_fashion_vs_not": 11
+   },
+   "edge:fashion_or_not": {
+    "videos": 10,
+    "hand_labels": {
+     "NOT_FASHION": 7,
+     "FASHION_COMMENTARY": 2,
+     "OUTFIT_STYLING": 1
+    },
+    "same_category": 7,
+    "same_fashion_vs_not": 7
+   },
+   "random": {
+    "videos": 15,
+    "hand_labels": {
+     "OUTFIT_STYLING": 1,
+     "FASHION_COMMENTARY": 5,
+     "NOT_FASHION": 9
+    },
+    "same_category": 11,
+    "same_fashion_vs_not": 14
+   },
+   "random:FASHION_COMMENTARY": {
+    "videos": 10,
+    "hand_labels": {
+     "FASHION_COMMENTARY": 7,
+     "NOT_FASHION": 2,
+     "OUTFIT_STYLING": 1
+    },
+    "same_category": 7,
+    "same_fashion_vs_not": 8
+   },
+   "rare:FASHION_COMMENTARY": {
+    "videos": 10,
+    "hand_labels": {
+     "FASHION_COMMENTARY": 10
+    },
+    "same_category": 10,
+    "same_fashion_vs_not": 10
+   },
+   "rare:HAUL": {
+    "videos": 20,
+    "hand_labels": {
+     "HAUL": 15,
+     "NOT_FASHION": 2,
+     "OUTFIT_STYLING": 1,
+     "SHOPPING_DISCOVERY": 2
+    },
+    "same_category": 15,
+    "same_fashion_vs_not": 18
+   },
+   "rare:OUTFIT_STYLING": {
+    "videos": 20,
+    "hand_labels": {
+     "OUTFIT_STYLING": 19,
+     "FASHION_COMMENTARY": 1
+    },
+    "same_category": 19,
+    "same_fashion_vs_not": 20
+   },
+   "rare:SHOPPING_DISCOVERY": {
+    "videos": 20,
+    "hand_labels": {
+     "SHOPPING_DISCOVERY": 18,
+     "NOT_FASHION": 2
+    },
+    "same_category": 18,
+    "same_fashion_vs_not": 18
+   }
+  },
+  "by_confidence": {
+   "0.9+": {
+    "videos": 64,
+    "same_category": 59
+   },
+   "0.7-0.9": {
+    "videos": 24,
+    "same_category": 17
+   },
+   "0.5-0.7": {
+    "videos": 15,
+    "same_category": 10
+   },
+   "<0.5": {
+    "videos": 17,
+    "same_category": 5
+   }
+  },
+  "confusion_ai_rows_hand_cols": {
+   "HAUL": {
+    "HAUL": 15,
+    "SHOPPING_DISCOVERY": 2,
+    "OUTFIT_STYLING": 1,
+    "FASHION_COMMENTARY": 0,
+    "NOT_FASHION": 3
+   },
+   "SHOPPING_DISCOVERY": {
+    "HAUL": 0,
+    "SHOPPING_DISCOVERY": 18,
+    "OUTFIT_STYLING": 1,
+    "FASHION_COMMENTARY": 1,
+    "NOT_FASHION": 3
+   },
+   "OUTFIT_STYLING": {
+    "HAUL": 0,
+    "SHOPPING_DISCOVERY": 1,
+    "OUTFIT_STYLING": 23,
+    "FASHION_COMMENTARY": 8,
+    "NOT_FASHION": 2
+   },
+   "FASHION_COMMENTARY": {
+    "HAUL": 0,
+    "SHOPPING_DISCOVERY": 0,
+    "OUTFIT_STYLING": 1,
+    "FASHION_COMMENTARY": 21,
+    "NOT_FASHION": 4
+   },
+   "NOT_FASHION": {
+    "HAUL": 0,
+    "SHOPPING_DISCOVERY": 0,
+    "OUTFIT_STYLING": 0,
+    "FASHION_COMMENTARY": 2,
+    "NOT_FASHION": 14
+   },
+   "BLOCKED": {
+    "HAUL": 0,
+    "SHOPPING_DISCOVERY": 0,
+    "OUTFIT_STYLING": 1,
+    "FASHION_COMMENTARY": 2,
+    "NOT_FASHION": 2
+   }
+  }
+ },
+ "caution": "Groups were chosen on purpose (confident candidates + edge cases), so the overall agreement is not the API's accuracy; use the frozen test split for that.",
+ "report": "Henrique doc, tab 'Decisions API: 5,000 pool videos'"
+}

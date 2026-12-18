@@ -1,0 +1,481 @@
+{
+ "clip_id": "7269d2e75e894753aebe0f2508be8438",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:18:28",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "BLAZERS",
+  "BOOTS & ANKLE BOOTS",
+  "COATS",
+  "DRESSES",
+  "GLASSES",
+  "JACKETS",
+  "PANTS",
+  "SHIRTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "BLAZERS",
+   "BOOTS & ANKLE BOOTS",
+   "COATS",
+   "DRESSES",
+   "GLASSES",
+   "JACKETS",
+   "PANTS",
+   "SHIRTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:DOUBLE-BREASTED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG LINE",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The coat features strong, structured shoulders."
+     ],
+     [
+      "wide lapels",
+      "The coat has prominent, wide lapels."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "NECKLINE:NOTCHED LAPEL"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#89CFF0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "creased legs",
+      "The trousers have sharp creases down the front of the legs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "scoop neckline",
+      "The top features a deep scoop neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:FRONT PLEATS",
+     "FIT:TAILORED",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "OFFICE"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "heathered texture",
+      "The fabric of the trousers has a slightly heathered or textured appearance."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#808080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:STATEMENT BUCKLE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold-tone hardware",
+      "The belt features a gold-tone metal buckle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:PADDED SHOULDER",
+     "DETAILS:ZIP FRONT",
+     "FIT:BOXY",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG",
+     "TYPE:BOMBER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "CITY"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural shoulders",
+      "The jacket has pronounced, sculptural padded shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "TYPE:PENCIL"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "CITY"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "form-fitting",
+      "The skirt is tightly fitted to the body."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "SHAFT SHAPE:KNEE-HIGH",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [
+     {
+      "material": "PATENT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "TREND"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thong detail",
+      "The boots feature a thong-style strap between the toes."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "LENS COLOR:BLACK",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:PADDED SHOULDER",
+     "DETAILS:ZIP FRONT",
+     "FIT:BOXY",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "CITY"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "exaggerated shoulders",
+      "The jacket features very prominent, exaggerated shoulder pads."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:DOUBLE WAISTBAND",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "TREND"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "denim waistband",
+      "The trousers feature a contrasting light wash denim inner waistband."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 90.0
+     },
+     {
+      "hex": "#89CFF0",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "Wardrobe.NYC x H&M",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The dress has structured, padded shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

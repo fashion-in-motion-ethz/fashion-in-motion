@@ -1,0 +1,46 @@
+{
+ "video_id": "da84408c58fc48ee9e55e4dc8a3141b7",
+ "post_id": "3993646678704009687",
+ "row_index": 39589,
+ "source": "https://static.inditex.com/assets/public/da84/408c/58fc48ee9e55/e4dc8a3141b7/i_am_kiko_3993646678704009687_2026-09-25T01_30_05_2.mp4",
+ "username": "i_am_kiko",
+ "role": "overlap",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:40:59",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "eoman",
+   "visible": {
+    "head": true,
+    "upper_body": false,
+    "arms": false,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "just shows her head and no clothes"
+}

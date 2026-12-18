@@ -1,0 +1,17 @@
+{
+ "clip_id": "04a77bbb84b44d5d883c00277635e7d8",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:57:55",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 28,
+ "sampling_fps": 2,
+ "notes": "makeup"
+}

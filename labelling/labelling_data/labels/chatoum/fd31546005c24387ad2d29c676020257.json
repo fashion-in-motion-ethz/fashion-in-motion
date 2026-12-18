@@ -1,0 +1,24 @@
+{
+ "video_id": "fd31546005c24387ad2d29c676020257",
+ "post_id": "3984275207879516689",
+ "row_index": 74162,
+ "source": "https://static.inditex.com/assets/public/fd31/5460/05c24387ad2d/29c676020257/bellahadid_3984275207879516689_2026-09-12T03_10_38_2.mp4",
+ "username": "bellahadid",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 8.27,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:27:07",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

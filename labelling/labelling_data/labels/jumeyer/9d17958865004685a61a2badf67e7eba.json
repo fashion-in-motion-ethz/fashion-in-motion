@@ -1,0 +1,88 @@
+{
+ "video_id": "9d17958865004685a61a2badf67e7eba",
+ "post_id": "3985251475289270085",
+ "row_index": 30418,
+ "source": "https://static.inditex.com/assets/public/9d17/9588/65004685a61a/2badf67e7eba/uniformdisplay_3985251475289270085_2026-09-13T10_40_30_0.mp4",
+ "username": "uniformdisplay",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:21:16",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 3,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  },
+  {
+   "id": 3,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "the purpose of the video is to show people's outfits but there is too many people in the video",
+ "notes": "too many people that can be considered as protagonists"
+}

@@ -1,0 +1,305 @@
+{
+ "clip_id": "b8d3a08599a04c13b1f10820b170f44f",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:56:35",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "COATS",
+  "DRESSES",
+  "GLASSES",
+  "JACKETS",
+  "JEWELRY",
+  "SCARVES & WRAPS",
+  "TRENCHES"
+ ],
+ "unsure": true,
+ "notes": "too many people",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "COATS",
+   "DRESSES",
+   "GLASSES",
+   "JACKETS",
+   "JEWELRY",
+   "SCARVES & WRAPS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:KNEE-LENGTH",
+     "TYPE:CAPE"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 90.0
+     },
+     {
+      "material": "FUR",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fur collar",
+      "The coat features a fur collar."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C19A6B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "high slit",
+      "The dress has a high slit on the leg."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TRENCHES",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "DETAILS:BUCKLE"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TRENCHES",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "DETAILS:EPAULETTES",
+     "NECKLINE:LAPEL"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "TYPE:NECK"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#DDA0DD",
+      "pct": 60.0
+     },
+     {
+      "hex": "#800080",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FRAME STYLE:OVAL",
+     "LENS COLOR:BLACK",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "GLASS",
+      "pct": 80.0
+     },
+     {
+      "material": "METALLIC",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFD700",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:CONTRAST PIPING",
+     "DETAILS:QUILTED",
+     "NECKLINE:COLLARED"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 95.0
+     },
+     {
+      "hex": "#0000FF",
+      "pct": 5.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:HOOP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

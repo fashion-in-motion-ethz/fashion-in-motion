@@ -1,0 +1,24 @@
+{
+ "video_id": "2e201e98f94b42bba269ae3700011543",
+ "post_id": "3998245852962421350",
+ "row_index": 22088,
+ "source": "https://static.inditex.com/assets/public/2e20/1e98/f94b42bba269/ae3700011543/burberry_3998245852962421350_2026-10-01T09_47_49_6.mp4",
+ "username": "burberry",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 3.52,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:22:49",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

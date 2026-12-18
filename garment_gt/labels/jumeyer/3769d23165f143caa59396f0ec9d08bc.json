@@ -1,0 +1,111 @@
+{
+ "clip_id": "3769d23165f143caa59396f0ec9d08bc",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:36:57",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "HEELS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "HEELS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "COLLAR TYPE:PETER PAN",
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrasting collar",
+      "The dress features a contrasting white collar."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BOX STRUCTURE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MINI",
+     "SHAPE:STRUCTURED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cage design",
+      "The bag features a geometric cage-like structure."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

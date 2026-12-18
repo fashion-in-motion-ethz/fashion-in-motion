@@ -1,0 +1,16 @@
+{
+ "clip_id": "3722bb851767458e8cf0fb0abc8a70a1",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:41:38",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "BAGS",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

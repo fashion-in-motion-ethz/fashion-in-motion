@@ -1,0 +1,29 @@
+{
+ "clip_id": "60d5bd0ea78a43f1890c79a7263db40a",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:46:03",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "garmetns on manequins, no person wearing them, could be shopping discovery",
+ "keyframes": [
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 30
+  }
+ ],
+ "n_frames_available": 4,
+ "sampling_fps": 2,
+ "notes": "Vogue skirt and scarf details, trend-like; speech/caption needed",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:07:14",
+ "check_note": "",
+ "changed": [
+  "category_unsure"
+ ]
+}

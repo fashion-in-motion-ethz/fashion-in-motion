@@ -1,0 +1,19 @@
+alias,source,approach,usd_per_1000,accuracy,on_front
+L12,this experiment,"Decisions API, 20 s at 0.1 frame/s, no audio, short question",0.03,0.64,True
+L11,this experiment,"Decisions API, 20 s at 0.25 frame/s, no audio, short question",0.04,0.64,False
+L8,this experiment,"Decisions API, 20 s at 0.1 frame/s, no audio, full question",0.07,0.7,True
+L10,this experiment,"Decisions API, first 10 s at 1 frame/s, no audio, short question",0.08,0.62,False
+L7,this experiment,"Decisions API, 20 s at 0.25 frame/s, no audio, full question",0.09,0.7,False
+L3,this experiment,"Decisions API, 20 s at 1 frame/s, no audio, short question",0.11,0.62,False
+L5,this experiment,"Decisions API, first 5 s at 1 frame/s, audio, full question",0.11,0.64,False
+L6,this experiment,"Decisions API, 20 s at 0.5 frame/s, no audio, full question",0.11,0.7,False
+L9,this experiment,"Decisions API, 20 s at 0.5 frame/s, audio, full question",0.13,0.7,False
+L4,this experiment,"Decisions API, first 10 s at 1 frame/s, audio, full question",0.14,0.68,False
+L2,this experiment,"Decisions API, 20 s at 1 frame/s, audio, short question",0.15,0.66,False
+L1,this experiment,"Decisions API, 20 s at 1 frame/s, no audio, full question",0.16,0.74,True
+D,this experiment,"Gemini Decision 1 (Decisions API), calibrated probabilities",0.19,0.72,False
+DG,2026-11-23_dev_baseline,"Gemini Decision 1 (Decisions API), calibrated probabilities",0.47,0.72,False
+B,2026-11-23_dev_baseline,"Gemini 3.8 Flash, static processing at 1 fps",2.25,0.72,False
+BG,2026-11-23_dev_baseline,"Gemini 3.8 Flash, static processing at 1 fps",3.16,0.72,False
+A,2026-11-23_dev_baseline,"Gemini 3.8 Flash, agentic processing",4.98,0.74,False
+AG,2026-11-23_dev_baseline,"Gemini 3.8 Flash, agentic processing",9.72,0.72,False

@@ -1,0 +1,58 @@
+{
+ "clip_id": "6fd5d412b7954d42972fe74c99ababcf",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:32:05",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  },
+  {
+   "frame_number": 11,
+   "timestamp_s": 5.0,
+   "source_frame_index": 150
+  },
+  {
+   "frame_number": 14,
+   "timestamp_s": 6.5,
+   "source_frame_index": 195
+  },
+  {
+   "frame_number": 15,
+   "timestamp_s": 7.0,
+   "source_frame_index": 210
+  },
+  {
+   "frame_number": 18,
+   "timestamp_s": 8.5,
+   "source_frame_index": 255
+  },
+  {
+   "frame_number": 31,
+   "timestamp_s": 15.0,
+   "source_frame_index": 450
+  }
+ ],
+ "n_frames_available": 36,
+ "sampling_fps": 2,
+ "notes": "runaway"
+}

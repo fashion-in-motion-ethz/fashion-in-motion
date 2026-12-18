@@ -1,0 +1,33 @@
+{
+ "clip_id": "3769d23165f143caa59396f0ec9d08bc",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:10",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  },
+  {
+   "frame_number": 14,
+   "timestamp_s": 6.5,
+   "source_frame_index": 195
+  },
+  {
+   "frame_number": 28,
+   "timestamp_s": 13.5,
+   "source_frame_index": 405
+  }
+ ],
+ "n_frames_available": 34,
+ "sampling_fps": 2,
+ "notes": "runway with no comments"
+}

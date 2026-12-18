@@ -1,0 +1,37 @@
+{
+ "clip_id": "bdee56e2a22f4adaa5f764bf5a6f0d85",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:29:12",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  },
+  {
+   "frame_number": 23,
+   "timestamp_s": 11.0,
+   "source_frame_index": 330
+  }
+ ],
+ "n_frames_available": 37,
+ "sampling_fps": 2,
+ "notes": "Vogue branded checklist of products and packing; could be styling",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:53:03",
+ "check_note": "",
+ "changed": []
+}

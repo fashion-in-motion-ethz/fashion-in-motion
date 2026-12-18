@@ -1,0 +1,20 @@
+{
+ "clip_id": "6ba330933be346279c58ec59df8587a8",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:54:38",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "DRESSES",
+  "GLASSES",
+  "HEAD ACCESSORIES",
+  "HEELS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

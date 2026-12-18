@@ -1,0 +1,17 @@
+{
+ "clip_id": "5f56f40f40684c16abc843d3af0bd7a6",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:33:00",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "bad quality of the video",
+ "keyframes": [],
+ "n_frames_available": 9,
+ "sampling_fps": 2,
+ "notes": ""
+}

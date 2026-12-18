@@ -1,0 +1,267 @@
+{
+ "clip_id": "48ee928c0d4b46188f595d5b5014cad1",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:49:34",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "FLATS & LOAFERS",
+  "GLASSES",
+  "JACKETS",
+  "JEANS",
+  "JEWELRY",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "bracelet was not extracted",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "FLATS & LOAFERS",
+   "GLASSES",
+   "JACKETS",
+   "JEANS",
+   "JEWELRY",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "red knit",
+      "The garment is made of a red knit fabric."
+     ],
+     [
+      "button-up front",
+      "The cardigan features a button-up front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2142A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:RIBBED CUFFS AND HEM",
+     "FIT:OVERSIZED",
+     "NECKLINE:ROUND",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "exposed seams",
+      "The sweater features exposed seams on the shoulders and sleeves."
+     ],
+     [
+      "camel colour",
+      "The sweater is a solid camel colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B8946B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "DETAILS:WASHED",
+     "FIT:OVERSIZED",
+     "LENGTH:ANKLE-LENGTH",
+     "RISE:HIGH WAIST",
+     "TYPE:BARREL"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "barrel leg shape",
+      "The jeans have a distinct curved, barrel leg shape."
+     ],
+     [
+      "raw hem",
+      "The jeans feature a raw, unfinished hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8CBED6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:SQUARE",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:THICK FRAME",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized frames",
+      "The sunglasses feature large, oversized frames."
+     ],
+     [
+      "gradient lenses",
+      "The lenses appear to have a slight gradient tint."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#222222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "SUBTYPE:LAYERED NECKLACE",
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold tone",
+      "The necklaces are gold-toned."
+     ],
+     [
+      "multiple chains",
+      "The jewelry consists of multiple layered chains."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ALMOND",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "suede finish",
+      "The shoes have a soft suede finish."
+     ],
+     [
+      "brown colour",
+      "The mules are a solid brown colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7A5230",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

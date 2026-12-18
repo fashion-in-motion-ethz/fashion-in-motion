@@ -1,0 +1,457 @@
+{
+ "clip_id": "e63840ea16a544269efc491a29290bb7",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:14:42",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "BLAZERS",
+  "BOOTS & ANKLE BOOTS",
+  "JEWELRY",
+  "PANTS",
+  "SHIRTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "BLAZERS",
+   "BOOTS & ANKLE BOOTS",
+   "JEWELRY",
+   "PANTS",
+   "SHIRTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:TAILORED",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:DOUBLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The blazer features prominent, structured shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "NECKLINE:MOCKNECK"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:CHOKER NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:FRINGE",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "shoulder fringe",
+      "The shirt features fringe detailing on the shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:LONG"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:CLASSIC"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:CHOKER NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:BOXY",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer overlay",
+      "The top acts as a sheer overlay over a camisole."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "NECKLINE:V-NECK",
+     "SLEEVES:STRAPS",
+     "TYPE:TANK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:UTILITY POCKETS",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "TYPE:CARGO"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:CHOKER NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "NECKLINE:MOCKNECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SLEEVES:STRAPLESS",
+     "TYPE:TUBE"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "furry texture",
+      "The top has a thick, furry texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "TOE SHAPE:POINTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

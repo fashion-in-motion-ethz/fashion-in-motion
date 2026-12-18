@@ -1,0 +1,46 @@
+{
+ "video_id": "a3208d333abc463496bda2650ca16470",
+ "post_id": "3992449206489660377",
+ "row_index": 45280,
+ "source": "https://static.inditex.com/assets/public/a320/8d33/3abc463496bd/a2650ca16470/yumi_nu_3992449206489660377_2026-09-23T09_50_55_7.mp4",
+ "username": "_yumi_nu",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 3.5,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:30:59",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "clothes not clearly visible",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": false,
+    "arms": false,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

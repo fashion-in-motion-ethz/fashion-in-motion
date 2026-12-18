@@ -1,0 +1,105 @@
+{
+ "note": "sha256 of every shared file; `verify` checks your copy against it.",
+ "files": {
+  "video_type/all.csv": {
+   "sha256": "e0d5712aa094ef60e1169d7c364d9dfa1848a21b48d5aa3836c10a1f6170d890",
+   "clips": 400,
+   "by_category": {
+    "FASHION_COMMENTARY": 12,
+    "HAUL": 8,
+    "NOT_FASHION": 198,
+    "OUTFIT_STYLING": 70,
+    "RUNWAYS_EVENTS": 94,
+    "SHOPPING_DISCOVERY": 18
+   }
+  },
+  "video_type/dev.csv": {
+   "sha256": "20ad80730bc6ad3c02481bfdc37a8aa6e8838f5114baf34883de43e0567f6444",
+   "clips": 100,
+   "by_category": {
+    "FASHION_COMMENTARY": 3,
+    "HAUL": 2,
+    "NOT_FASHION": 50,
+    "OUTFIT_STYLING": 17,
+    "RUNWAYS_EVENTS": 23,
+    "SHOPPING_DISCOVERY": 5
+   }
+  },
+  "video_type/test.csv": {
+   "sha256": "7dbe839a779892152d3498617be0439fcc3282442c0293861050fd47989a896c",
+   "clips": 300,
+   "by_category": {
+    "FASHION_COMMENTARY": 9,
+    "HAUL": 6,
+    "NOT_FASHION": 148,
+    "OUTFIT_STYLING": 53,
+    "RUNWAYS_EVENTS": 71,
+    "SHOPPING_DISCOVERY": 13
+   }
+  },
+  "video_type/balanced.csv": {
+   "sha256": "73d3787219ee974e4ff82e62d4ef421ea876d62a45d18317b97a0d3e880f5c24",
+   "clips": 125,
+   "by_category": {
+    "pending": 125
+   }
+  },
+  "garments/all.csv": {
+   "sha256": "f2fedf9a4a3b50c696edebb32bc825b45701b816ddf8650c66ad5ad00e36bec2",
+   "clips": 200,
+   "by_category": {
+    "FASHION_COMMENTARY": 12,
+    "HAUL": 8,
+    "NOT_FASHION": 15,
+    "OUTFIT_STYLING": 63,
+    "RUNWAYS_EVENTS": 91,
+    "SHOPPING_DISCOVERY": 11
+   }
+  },
+  "garments/dev.csv": {
+   "sha256": "868426bd7cae90e0c4c5c39f2d55cedcec2765d8acca603e4011844e1960424f",
+   "clips": 50,
+   "by_category": {
+    "FASHION_COMMENTARY": 3,
+    "HAUL": 2,
+    "NOT_FASHION": 4,
+    "OUTFIT_STYLING": 15,
+    "RUNWAYS_EVENTS": 22,
+    "SHOPPING_DISCOVERY": 4
+   }
+  },
+  "garments/test.csv": {
+   "sha256": "95425e880b7182db4f10507001da647320ab85e51f3745f65e012fdea58e6c4d",
+   "clips": 150,
+   "by_category": {
+    "FASHION_COMMENTARY": 9,
+    "HAUL": 6,
+    "NOT_FASHION": 11,
+    "OUTFIT_STYLING": 48,
+    "RUNWAYS_EVENTS": 69,
+    "SHOPPING_DISCOVERY": 7
+   }
+  }
+ },
+ "sources": {
+  "inditex_labels": {
+   "file": "video_labels_ground_truth.csv",
+   "sha256": "1b963e4b0825d670c4af4c80a399b4bfe92520518964300938ce824357a77dd4",
+   "what": "Henrique's reviewed labels for the 400 clips (etiqueta_revisada)"
+  },
+  "split": {
+   "file": "eval_data/sources/splits_v3.csv",
+   "sha256": "7879c70d5ae01c8cb15058e16b616a14cef4470499680dd2e4df896ea1ab680b",
+   "origin": "origin/vass/testing 444e32e labelling/splits_v3.csv (frozen, 2026-12-04)"
+  },
+  "garments": {
+   "file": "garment_gt/garments_gt.csv",
+   "sha256": "2cc4731b8fb3d6dae5726c75e8113a11e52c4c04954fe86e24e3f423dc64af85"
+  },
+  "pool": {
+   "file": "pool_mining/experiments/pool_hand_labels/comparison.csv",
+   "sha256": "3beb26e7d63249f9f8b53844a91d8d3df07b9f907bfc50d42873e646242ed3ea"
+  },
+  "balanced_inditex": "not received yet"
+ }
+}

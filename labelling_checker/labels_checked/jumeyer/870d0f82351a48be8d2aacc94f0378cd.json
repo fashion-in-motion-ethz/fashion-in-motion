@@ -1,0 +1,21 @@
+{
+ "clip_id": "870d0f82351a48be8d2aacc94f0378cd",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:39",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "the person is not wearing the outfit being showed",
+ "keyframes": [],
+ "n_frames_available": 6,
+ "sampling_fps": 2,
+ "notes": "person showing outfit but not wearing it",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:19:35",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,146 @@
+{
+ "clip_id": "ed0d325ce5e34be6a3ba17b5a2b7062f",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:15:11",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "HEAD ACCESSORIES",
+  "SHIRTS",
+  "SHORTS & BERMUDAS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "HEAD ACCESSORIES",
+   "SHIRTS",
+   "SHORTS & BERMUDAS"
+  ],
+  "items": [
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "branch-like structure",
+      "The headpiece resembles branches or coral."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A9A9A9",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:GODETS",
+     "DETAILS:PEPLUM",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bow details",
+      "The blazer has bow-like details on the sides."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ruffled cuffs",
+      "The shirt has large ruffled cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:BERMUDA",
+     "TYPE:BERMUDA"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tailored shorts",
+      "The shorts are tailored like suit trousers."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

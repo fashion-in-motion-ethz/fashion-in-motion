@@ -1,0 +1,17 @@
+{
+ "clip_id": "2715288eebce402a922bc97549ac3945",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:44:53",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 25,
+ "sampling_fps": 2,
+ "notes": "celebrity interview clip"
+}

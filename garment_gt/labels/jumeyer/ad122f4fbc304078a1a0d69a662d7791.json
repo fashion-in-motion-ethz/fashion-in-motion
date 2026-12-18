@@ -1,0 +1,56 @@
+{
+ "clip_id": "ad122f4fbc304078a1a0d69a662d7791",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:21:15",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:SQUARE",
+     "SLEEVES:STRAPS",
+     "TYPE:TANK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hair construction",
+      "The garment is uniquely constructed entirely from blonde hair."
+     ],
+     [
+      "scattered embellishments",
+      "Small, clear rhinestones are scattered throughout the hair material."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5C158",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

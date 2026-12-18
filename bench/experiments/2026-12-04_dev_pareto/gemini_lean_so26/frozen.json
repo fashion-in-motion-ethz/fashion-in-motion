@@ -1,0 +1,48 @@
+{
+ "sha256": "fc6fe58ca4119442d0a572aea97ccf7de1ccabd259a6e7f70d4e9cfd3a7b0e1e",
+ "frozen_at_utc": "2026-12-05T00:34:58.841+00:00",
+ "git": {
+  "commit": "ec2150ae3c1bf402156c716e8aebdb72b5a026a0",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.7.0",
+  "google-cloud-videointelligence": "2.21.0",
+  "google-cloud-storage": "3.17.3"
+ },
+ "frozen": {
+  "model": "gemini-3.8-flash",
+  "api_version": "v1beta1",
+  "task": "classify",
+  "prompt": "You classify a short Instagram video for a fashion retailer. Fill every field of the JSON schema.\n\nvideo_type: the MAIN INTENT of the video, not only what is visible. One of:\n- HAUL: What am I trying on / what have I bought? Videos whose main focus is people trying on multiple garments or showing clothing and fashion items they have bought or received. Important rule: videos of people trying on clothes in store fitting rooms also belong to HAUL (even though they haven't left the store yet, the action is a try-on haul). Examples: \"Zara haul\", try-on haul at home, fitting room try-on session, clothing unboxing, PR haul, \"everything I bought / tried on\".\n- SHOPPING_DISCOVERY: What is available inside the store? Any video filmed inside a physical store (or browsing an online store) whose focus is showing the products available on the floor: items on racks, shelves, tables, or mannequins, new arrivals, store walkthroughs, or in-store stylists/staff combining and presenting garments from the shop (without being a personal fitting-room try-on). Examples: \"Come shopping with me\", \"New in Zara\", store walkthrough showing racks and mannequins, staff/stylists pairing garments inside the store, new collection arrivals on display.\n- OUTFIT_STYLING: How is an outfit worn, posed, or styled? Videos whose main focus is showing, posing in, building, or inspiring looks and ways of wearing garments. This includes casual videos showing an outfit, people posing to showcase their look, brand/advertising campaigns where the clear goal is to display the outfit, outfit inspiration, and \"how to style\" combinations. Examples: \"Outfit of the day (OOTD)\", fit check, someone posing to show their look, \"how I style this jacket with...\", outfit inspo, clothing-focused GRWM, fashion brand campaign/editorial showcasing outfits.\n- RUNWAYS_EVENTS: What is being shown on runways, red carpets, or major events? Videos whose main visual content is fashion shows/runways or special high-profile events, without an external creator analyzing or reacting to them. This includes runway walks, backstage/presentation clips, red carpet arrivals, photo calls, and major galas or award shows. Examples: Runway show clips (with or without music), models walking the catwalk, Oscars / Met Gala / Cannes red carpet looks, celebrity arrivals and photo calls at special events.\n- FASHION_COMMENTARY: What is being said, analyzed, or predicted about fashion? Videos whose main value comes from talking about, analyzing, or commenting on fashion. This includes creators discussing upcoming trends (\"what will be in style\"), reacting to or critiquing runway shows, analyzing or rating other people's/celebrities' outfits, fashion reviews, fashion history, and industry news. Examples: \"Trends we will see everywhere this season\", creator commenting on a runway show, rating Met Gala outfits, analyzing 90s fashion, garment quality reviews, fashion news commentary.\n- NOT_FASHION: Fashion is not the subject (or is out-of-scope). Videos where dressed people appear, but fashion plays no relevant role in the purpose of the content. Scope exclusion: videos focused on wedding dresses / bridalwear or costumes / cosplay / fancy dress must also be classified as NOT_FASHION, as they are outside our trend-detection scope. Examples: Storytime while dressed, comedy, dance, workouts, travel, lifestyle, interviews about non-fashion topics, wedding dress shopping/try-ons, bridal shows, Halloween/carnival costumes.\nRules: Classification is based on the primary action and intent shown in the video. Raw footage or a montage of models walking a runway or celebrities posing at an event is RUNWAYS_EVENTS. A person talking to the camera (or via voiceover) giving their opinion, critique, or trend breakdown of that runway or red carpet is FASHION_COMMENTARY. Inside a store: filming shelves, racks, mannequins, or a stylist holding up/combining pieces on the shop floor is SHOPPING_DISCOVERY. Filming oneself wearing and testing different garments in the store's fitting room mirror is HAUL. Showing how to combine a garment, posing in a complete look, or a brand campaign highlighting an outfit is OUTFIT_STYLING. Unpacking bags or trying on several newly bought/selected pieces one after another to show what was picked up is HAUL. Videos focused on wedding dresses / bridalwear or on costumes / cosplay / fancy dress are NOT_FASHION, even when clothing is their subject.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "video_type": {
+     "type": "string",
+     "enum": [
+      "HAUL",
+      "SHOPPING_DISCOVERY",
+      "OUTFIT_STYLING",
+      "RUNWAYS_EVENTS",
+      "FASHION_COMMENTARY",
+      "NOT_FASHION"
+     ]
+    }
+   },
+   "required": [
+    "video_type"
+   ]
+  },
+  "media_processing": "STATIC",
+  "fps": 0.25,
+  "thinking": "LOW",
+  "media": {
+   "seconds": null,
+   "speed": 1,
+   "audio": false,
+   "height": null,
+   "crop": null
+  }
+ }
+}

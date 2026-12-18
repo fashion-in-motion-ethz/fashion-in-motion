@@ -1,0 +1,291 @@
+{
+ "clip_id": "afca108a08d149e591c6c91e8212f592",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:52:05",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "FLATS & LOAFERS",
+  "GLASSES",
+  "PANTS",
+  "SCARVES & WRAPS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "FLATS & LOAFERS",
+   "GLASSES",
+   "PANTS",
+   "SCARVES & WRAPS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "RIBBED",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ruched detail",
+      "The top is slightly ruched or gathered at the waist"
+     ],
+     [
+      "cropped length",
+      "The top sits slightly above the waistline"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [
+     {
+      "material": "RIBBED",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pinstripe effect",
+      "The ribbed texture creates a subtle vertical pinstripe effect"
+     ],
+     [
+      "form-fitting",
+      "The trousers are form-fitting through the thighs before flaring out"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#543D3D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:SHAWL"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "faux fur",
+      "The wrap appears to be made of a fluffy faux fur material"
+     ],
+     [
+      "shoulder drape",
+      "The accessory is draped over the shoulders"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#9E7C6B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:STATEMENT BUCKLE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "asymmetric styling",
+      "The belt is worn loosely and asymmetrically low on the hips"
+     ],
+     [
+      "wide strap",
+      "The belt features a relatively wide leather strap"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:SLOUCHY",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold hardware",
+      "The bag features gold-tone metal hardware details"
+     ],
+     [
+      "soft structure",
+      "The bag has a soft, unstructured design"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:SQUARE",
+     "LENS COLOR:AMBER",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized frames",
+      "The sunglasses feature large, oversized frames"
+     ],
+     [
+      "gradient lenses",
+      "The lenses appear to have a slight gradient tint"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C4033",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TOE SHAPE:ALMOND",
+     "TYPE:BALLET"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "minimalist design",
+      "The shoes have a simple, unadorned slip-on design"
+     ],
+     [
+      "low vamp",
+      "The shoes feature a low vamp typical of ballet flats"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

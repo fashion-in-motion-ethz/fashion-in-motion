@@ -1,0 +1,569 @@
+{
+ "clip_id": "793b6a5c19e14dba887557061236a53b",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:21:39",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "BLAZERS",
+  "COATS",
+  "DRESSES",
+  "JACKETS",
+  "SHIRTS",
+  "SHOES",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "runway, too many people",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "BLAZERS",
+   "COATS",
+   "DRESSES",
+   "JACKETS",
+   "SHIRTS",
+   "SHOES",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:PLEATED",
+     "FIT:FLARED",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "plaid pattern",
+      "The skirt features a multi-colored plaid pattern."
+     ],
+     [
+      "full skirt",
+      "The skirt has a full, flared silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5C158",
+      "pct": 40.0
+     },
+     {
+      "hex": "#5B8C5A",
+      "pct": 30.0
+     },
+     {
+      "hex": "#D96C4A",
+      "pct": 20.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "asymmetric closure",
+      "The jacket appears to have an asymmetric front closure."
+     ],
+     [
+      "structured shoulders",
+      "The jacket has structured, slightly oversized shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:BOXY",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bright color",
+      "The coat is a vibrant red color."
+     ],
+     [
+      "cape-like silhouette",
+      "The coat has a slightly flared, cape-like shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D92525",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "high slit",
+      "The dress features a high side slit."
+     ],
+     [
+      "gathered neckline",
+      "The neckline has slight gathering."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5C158",
+      "pct": 40.0
+     },
+     {
+      "hex": "#5B8C5A",
+      "pct": 30.0
+     },
+     {
+      "hex": "#D96C4A",
+      "pct": 20.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OVERSIZED",
+     "DETAILS:STUDS",
+     "TYPE:CORSET"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "multiple buckles",
+      "The belt features multiple buckle details."
+     ],
+     [
+      "wide fit",
+      "The belt is very wide, resembling a corset."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "RAFFIA",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven texture",
+      "The bag appears to be made of a woven material."
+     ],
+     [
+      "curved shape",
+      "The bag has a rounded, curved bottom."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D92525",
+      "pct": 40.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 30.0
+     },
+     {
+      "hex": "#D2B48C",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "SHOES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ALMOND",
+     "TYPE:OXFORD"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MASCULINE",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "patent finish",
+      "The shoes have a glossy, patent leather finish."
+     ],
+     [
+      "chunky sole",
+      "The shoes feature a slightly chunky sole."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "satin finish",
+      "The shirt has a shiny, satin-like finish."
+     ],
+     [
+      "contrast cuffs",
+      "The shirt features contrasting white cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#BADA55",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:BOWLING"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "LEOPARD",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The bag has a structured, bowling bag shape."
+     ],
+     [
+      "black handles",
+      "The bag features solid black top handles."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 60.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:OVERSIZED",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MASCULINE",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "strong shoulders",
+      "The blazer has pronounced, structured shoulders."
+     ],
+     [
+      "contrast cuffs",
+      "The blazer is styled with contrasting cuffs showing."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:BASKET"
+    ],
+    "material": [
+     {
+      "material": "RAFFIA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven construction",
+      "The bag is made of a woven, straw-like material."
+     ],
+     [
+      "leather details",
+      "The bag features leather handles and a closure strap."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "TIGER",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "all-over print",
+      "The dress features an all-over tiger stripe pattern."
+     ],
+     [
+      "simple silhouette",
+      "The dress has a simple, straight silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D29953",
+      "pct": 60.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:DOUBLE-BREASTED",
+     "FIT:BOXY",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide collar",
+      "The jacket features a wide, spread collar."
+     ],
+     [
+      "cropped length",
+      "The jacket has a slightly cropped, boxy fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A06535",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1008 @@
+{
+ "clip_id": "d90ad876757448ac80868c17a0486b35",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:13:20",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "HEAD ACCESSORIES",
+  "HEELS",
+  "JEWELRY",
+  "PANTS",
+  "SANDALS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway, too many people",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "HEAD ACCESSORIES",
+   "HEELS",
+   "JEWELRY",
+   "PANTS",
+   "SANDALS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "NECKLINE:STRAPLESS",
+     "SLEEVES:SLEEVELESS",
+     "LENGTH:MAXI",
+     "FIT:FLARED"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 20.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "voluminous skirt",
+      "The dress has a very voluminous, balloon-like skirt."
+     ],
+     [
+      "striped bodice",
+      "The top part of the dress features horizontal stripes."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#D22B2B",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:HAT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The headpiece has a rigid, geometric shape."
+     ],
+     [
+      "patterned detail",
+      "There is a patterned section on the headpiece."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 10.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "strappy design",
+      "The sandals feature multiple thin straps."
+     ],
+     [
+      "minimalist style",
+      "The sandals have a simple and elegant look."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "LENGTH:MINI",
+     "FIT:TAILORED",
+     "DETAILS:BELTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured skirt",
+      "The skirt part of the dress has a rigid, boxy shape."
+     ],
+     [
+      "feather details",
+      "There are feather-like embellishments hanging from the belt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 85.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 15.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:OPEN TOE",
+     "DETAILS:TIE-UP"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ankle tie",
+      "The sandals tie around the ankle."
+     ],
+     [
+      "strappy design",
+      "The sandals feature multiple thin straps."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "NECKLINE:STRAPLESS",
+     "SLEEVES:SLEEVELESS",
+     "LENGTH:CROPPED",
+     "FIT:SLIM FIT",
+     "TYPE:TUBE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "origami texture",
+      "The top is made of folded, geometric fabric pieces."
+     ],
+     [
+      "3D floral effect",
+      "The folded fabric creates a 3D floral or leaf-like texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "LENGTH:MINI",
+     "FIT:SLIM FIT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "origami texture",
+      "The skirt is made of folded, geometric fabric pieces matching the top."
+     ],
+     [
+      "3D effect",
+      "The folded fabric creates a textured surface."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:HEADBAND"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "spiky design",
+      "The headpiece features multiple spiky protrusions."
+     ],
+     [
+      "statement piece",
+      "The headpiece is large and eye-catching."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:EARRINGS",
+     "SUBTYPE:DROP EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "long earrings",
+      "The earrings are long and dangling."
+     ],
+     [
+      "statement jewelry",
+      "The earrings are large and prominent."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:OPEN TOE",
+     "DETAILS:ANKLE STRAP"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "minimalist design",
+      "The sandals have a very simple, thin strap design."
+     ],
+     [
+      "ankle strap",
+      "The sandals feature a strap around the ankle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:SLEEVELESS",
+     "LENGTH:MINI",
+     "FIT:FLARED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather collar",
+      "The dress features a large, red feather collar."
+     ],
+     [
+      "voluminous skirt",
+      "The skirt is very puffy and voluminous."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF0000",
+      "pct": 70.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:LONG"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The pants are made of a sheer, transparent material."
+     ],
+     [
+      "sparkly details",
+      "There are sparkly embellishments on the pants."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:PUMPS",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:POINTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic pumps",
+      "The shoes are classic pointed-toe pumps."
+     ],
+     [
+      "elegant style",
+      "The shoes have a sophisticated and elegant look."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "NECKLINE:SQUARE",
+     "SLEEVES:SHORT",
+     "LENGTH:MIDI",
+     "FIT:FLARED",
+     "DETAILS:FRINGE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fringe bodice",
+      "The entire bodice is covered in long fringe."
+     ],
+     [
+      "structured shoulders",
+      "The sleeves have a structured, rounded shape with red details."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:EARRINGS",
+     "SUBTYPE:DROP EARRINGS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large earrings",
+      "The earrings are large and dangling."
+     ],
+     [
+      "statement jewelry",
+      "The earrings are prominent and eye-catching."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:PUMPS",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:POINTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic pumps",
+      "The shoes are classic pointed-toe pumps."
+     ],
+     [
+      "elegant style",
+      "The shoes have a sophisticated and elegant look."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "NECKLINE:ROUND",
+     "SLEEVES:CAPE",
+     "LENGTH:CROPPED",
+     "FIT:OVERSIZED"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer capelet",
+      "The top is a sheer, cape-like garment."
+     ],
+     [
+      "flowing fabric",
+      "The material is light and airy."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:WIDE LEG",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "layered design",
+      "The pants have a layered, complex construction."
+     ],
+     [
+      "wide leg",
+      "The pants have a very wide, flowing leg."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:WIDE-BRIM HAT"
+    ],
+    "material": [
+     {
+      "material": "RAFFIA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "straw hat",
+      "The hat is made of woven straw or similar material."
+     ],
+     [
+      "wide brim",
+      "The hat has a very wide brim."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:PUMPS",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:POINTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic pumps",
+      "The shoes are classic pointed-toe pumps."
+     ],
+     [
+      "elegant style",
+      "The shoes have a sophisticated and elegant look."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG",
+     "LENGTH:MAXI",
+     "FIT:OVERSIZED"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer overlay",
+      "The dress acts as a sheer, voluminous overlay."
+     ],
+     [
+      "flowing fabric",
+      "The material is light and airy."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:WIDE LEG",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide leg pants",
+      "The pants have a very wide, flowing leg."
+     ],
+     [
+      "relaxed fit",
+      "The pants have a loose and comfortable fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:WIDE-BRIM HAT"
+    ],
+    "material": [
+     {
+      "material": "RAFFIA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "straw hat",
+      "The hat is made of woven straw with frayed edges."
+     ],
+     [
+      "wide brim",
+      "The hat has a very wide brim."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:PUMPS",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:POINTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic pumps",
+      "The shoes are classic pointed-toe pumps."
+     ],
+     [
+      "elegant style",
+      "The shoes have a sophisticated and elegant look."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "NECKLINE:V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "LENGTH:MIDI",
+     "FIT:FLARED",
+     "DETAILS:FRINGE",
+     "DETAILS:BELTED"
+    ],
+    "material": [
+     {
+      "material": "RAFFIA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven texture",
+      "The dress is made of a woven, mat-like material."
+     ],
+     [
+      "asymmetrical hem",
+      "The hemline is uneven and asymmetrical."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#BDB76B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:HEADBAND"
+    ],
+    "material": [
+     {
+      "material": "RAFFIA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "elaborate headpiece",
+      "The headpiece is large and intricately woven."
+     ],
+     [
+      "statement piece",
+      "The headpiece is prominent and eye-catching."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#BDB76B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "HEEL HEIGHT:HIGH",
+     "SOLE TYPE:PLATFORM"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "platform sandals",
+      "The sandals have a thick platform sole."
+     ],
+     [
+      "ankle ties",
+      "The sandals tie around the ankle and calf."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7CFC00",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

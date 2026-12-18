@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-04_test_prompt-fixes-test",
+ "split": "test",
+ "created_utc": "2026-12-04T19:50:34.398+00:00",
+ "note": "Prompt fixes on test, frozen from the dev run 2026-12-04_dev_prompt-fixes (same 6 questions, no tuning): honest check of F0-F5 and of the confidence bands",
+ "conclusion": "Frozen from dev, run once. Control (official text) 0.697. Official + fixes 1-5 (F2): 0.817 (0.87 on dev: the wording fixes were partly fitted to dev). Two-step by subject (F3 / F4): 0.877 / 0.883, 95% range 0.842-0.915, same as on dev; NOT_FASHION recall 0.52 -> 0.878, 3 fashion clips rejected, fixed 60 / broke 4 against the control. F4 by confidence: >= 0.9 153/155, 0.8-0.9 44/47, 0.6-0.8 48/58, < 0.6 20/40. Scored by bench/prompt_fixes.py --baseline self (prompt_fixes_*.csv)",
+ "created_by_git": {
+  "commit": "705f243f6a06f18fa58f6309d29946b3f69ce175",
+  "dirty": false
+ },
+ "commands": [
+  {
+   "utc": "2026-12-04T19:50:34.406+00:00",
+   "argv": "python -m bench.run score --exp prompt-fixes-test --split test --note Prompt fixes on test, frozen from the dev run 2026-12-04_dev_prompt-fixes (same 6 questions, no tuning): honest check of F0-F5 and of the confidence bands --config DF --runs 1",
+   "git": "705f243",
+   "configs": [
+    "gemini_decision_fixes"
+   ],
+   "clips": 300,
+   "clips_sha256": "92a5867c861ab1171a8995d4ef94068447b357a447c1bc359ce1f8610d19ceb2"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "clip_id": "eb929e607d9641a8a445e887ff4783cb",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:58:23",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 45
+  }
+ ],
+ "n_frames_available": 16,
+ "sampling_fps": 2,
+ "notes": "woman talking about her look",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:40:17",
+ "check_note": "",
+ "changed": []
+}

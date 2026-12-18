@@ -1,0 +1,16 @@
+{
+ "clip_id": "2ba4bd7479e04e6b81d8e3147029cb98",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:42:56",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "FLATS & LOAFERS",
+  "JEANS",
+  "SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

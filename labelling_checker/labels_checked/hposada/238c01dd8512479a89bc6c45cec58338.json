@@ -1,0 +1,21 @@
+{
+ "clip_id": "238c01dd8512479a89bc6c45cec58338",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:55:29",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 12,
+ "sampling_fps": 2,
+ "notes": "boat video",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:44:25",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,41 @@
+{
+ "experiment": "garments_step4_2026-12-08",
+ "question": "Step 4 (garment extraction step): what should the garment tagger see? Same tagger for every input (Inditex's tagging prompt + Juan Carlos's video note v2, exactly as used to draft the garment ground truth; Gemini 3.8 Flash, temperature 0, one call per video). Only the input changes: whole video, evenly spaced frames, the modular pipeline's YOLO keyframes, video + keyframes, or the human keyframes.",
+ "gt": {
+  "file": "ref/garment_gt/garments_gt.csv",
+  "labels_dir": "ref/garment_gt/labels/jumeyer",
+  "source": "origin/jcm-pool-mining acf41a2 (Juan Carlos, 3 Dec): Gemini 3.1 Pro draft from 20 s video + human keyframes, family level corrected by hand"
+ },
+ "splits_file": "../labels_github/secrets/splits_v2_full.csv",
+ "splits_note": "Clip membership (dev/test) comes from Vassili's frozen v3 split (origin/vass/threshold-front 444e32e, 4 Dec: 100 dev / 300 test, Henrique's reviewed 6-category labels). splits_v2_full.csv is only used for the human keyframe times and URLs. v2 dev (29 GT clips) is inside v3 dev; no test clip is used for tuning.",
+ "splits_v3_file": "ref/splits_v3/splits_v3.csv",
+ "inditex_labels_file": "ref/splits_v3/labels_v3.csv",
+ "clip_dirs": ["../garments_dev_2026-12-01/clips", "../labelling_v2/clips", "clips"],
+ "labels_v2_dir": "../labels_github/labelling/labels_v2",
+ "inditex_prompt": "../garments_dev_2026-12-01/prompts/inditex_image_prompt_production.json",
+ "taxonomy": "../itx_clothing_woman_taxonomy.csv",
+ "draft_py": "ref/garment_gt/draft.py",
+ "modular_dir": "ref/modular",
+ "image_max_edge_px": 1024,
+ "jpeg_quality": 92,
+ "model": "gemini-3.8-flash",
+ "workers": 4,
+ "inputs": {
+  "V":   {"source": "video",     "frames": null,      "what": "whole 20 s clip, Gemini default 1 frame/s + audio"},
+  "V2":  {"source": "video",     "frames": null,      "what": "repeat of V, identical request (measures run-to-run noise; not a candidate)"},
+  "U4":  {"source": "keyframes", "frames": "uniform", "n": 4, "what": "4 evenly spaced full-resolution frames"},
+  "U8":  {"source": "keyframes", "frames": "uniform", "n": 8, "what": "8 evenly spaced full-resolution frames"},
+  "P4":  {"source": "keyframes", "frames": "pipeline", "n": 4, "what": "up to 4 keyframes from the modular pipeline (YOLO pose, tracking, protagonist, coverage), picked as in bench/configs/_modular_common.py"},
+  "VP4": {"source": "both",      "frames": "pipeline", "n": 4, "what": "whole clip + the same pipeline keyframes"},
+  "H":   {"source": "keyframes", "frames": "human",   "what": "the human keyframes: union of every labeller's keyframes in the v2 labels, exact frames (as the GT draft used; ceiling for frame choice, not available in production)"}
+ },
+ "prices_note": "Same rules as bench/prices.py: Gemini 3.8 Flash global, per 1M tokens (input, cached input, output incl. thinking). Introductory price until 2026-12-31, list price from 2027-01-01. Gemini Decision 1: 0.10 per 1M input tokens.",
+ "prices": {
+  "gemini-3.8-flash": {"intro": [0.75, 0.075, 3.75], "list": [1.50, 0.15, 7.50]},
+  "gemini-3.5-flash-lite": {"intro": [0.30, 0.03, 2.50], "list": [0.30, 0.03, 2.50]},
+  "gemini-4-hydrogen": {"intro": [1.50, 0.075, 7.50], "list": [1.50, 0.075, 7.50]},
+  "gemini-decision-1": {"intro": [0.10, 0.10, 0.0], "list": [0.10, 0.10, 0.0]}
+ },
+ "estimate_note": "Dry-run token estimates only (no API call): prompt + preface from the 1 Dec logs (20,745 tokens with one 1,090-token image -> about 19,700 text); video 66 tokens/s of frames + 25 tokens/s of audio (garment_gt/explain_inputs.ipynb); a separate 1024 px image about 1,090 tokens; output + thinking 3,300 (1 Dec mean per image) to 6,000 per call.",
+ "estimate": {"text_tokens": 19700, "video_tokens_per_s": 91, "image_tokens": 1090, "output_tokens_low": 3300, "output_tokens_high": 6000}
+}

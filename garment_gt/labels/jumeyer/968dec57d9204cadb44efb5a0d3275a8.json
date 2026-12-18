@@ -1,0 +1,536 @@
+{
+ "clip_id": "968dec57d9204cadb44efb5a0d3275a8",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:44:50",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "FLATS & LOAFERS",
+  "GLASSES",
+  "JEWELRY",
+  "PANTS",
+  "SNEAKERS",
+  "SWEATSHIRTS"
+ ],
+ "unsure": false,
+ "notes": "first outfit is repeated as third outfit",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "FLATS & LOAFERS",
+   "GLASSES",
+   "JEWELRY",
+   "PANTS",
+   "SNEAKERS",
+   "SWEATSHIRTS"
+  ],
+  "items": [
+   {
+    "family": "SWEATSHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:OVERSIZED",
+     "LENGTH:REGULAR",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG",
+     "TYPE:ZIP-UP"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "half-zip",
+      "The sweatshirt features a half-zip closure at the front."
+     ],
+     [
+      "relaxed fit",
+      "The garment has a comfortable, relaxed fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EFEBE4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:FLOWY",
+     "LENGTH:LONG",
+     "RISE:MID",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "loungewear style",
+      "The pants have a relaxed, loungewear style."
+     ],
+     [
+      "comfortable fit",
+      "The trousers offer a loose and comfortable fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EFEBE4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "DETAILS:ZIP CLOSURE",
+     "SHAPE:MEDIUM",
+     "TYPE:BOWLING"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "suede texture",
+      "The bag is made of a soft suede material."
+     ],
+     [
+      "structured shape",
+      "The bag maintains a structured, bowling-style shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#965A38",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SNEAKERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:LOW-TOP"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "casual style",
+      "The sneakers have a casual, everyday look."
+     ],
+     [
+      "neutral tone",
+      "The shoes are in a versatile neutral tone."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2C3B3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATSHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:OVERSIZED",
+     "LENGTH:REGULAR",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG",
+     "TYPE:ZIP-UP"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "half-zip",
+      "The sweatshirt features a half-zip closure at the front."
+     ],
+     [
+      "relaxed fit",
+      "The garment has a comfortable, relaxed fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:ANKLE-LENGTH",
+     "RISE:MID",
+     "TYPE:JOGGER"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "relaxed fit",
+      "The pants have a comfortable, relaxed fit."
+     ],
+     [
+      "tapered leg",
+      "The trousers slightly taper towards the ankle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "smooth finish",
+      "The bag has a smooth leather finish."
+     ],
+     [
+      "spacious design",
+      "The tote offers a spacious interior for daily use."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:LOAFERS"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic design",
+      "The loafers feature a classic, slip-on design."
+     ],
+     [
+      "suede finish",
+      "The shoes have a soft suede finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATSHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:OVERSIZED",
+     "LENGTH:REGULAR",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG",
+     "TYPE:ZIP-UP"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "half-zip",
+      "The sweatshirt features a half-zip closure at the front."
+     ],
+     [
+      "relaxed fit",
+      "The garment has a comfortable, relaxed fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D3D3D3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:FLOWY",
+     "LENGTH:LONG",
+     "RISE:MID",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "loungewear style",
+      "The pants have a relaxed, loungewear style."
+     ],
+     [
+      "comfortable fit",
+      "The trousers offer a loose and comfortable fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D3D3D3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "DETAILS:ZIP CLOSURE",
+     "SHAPE:MEDIUM",
+     "TYPE:BOWLING"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "smooth finish",
+      "The bag has a smooth leather finish."
+     ],
+     [
+      "structured shape",
+      "The bag maintains a structured, bowling-style shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:RECTANGULAR",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dark lenses",
+      "The sunglasses have dark tinted lenses."
+     ],
+     [
+      "thick frame",
+      "The glasses feature a thick, prominent frame."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky chain",
+      "The necklace features a chunky chain design."
+     ],
+     [
+      "metallic finish",
+      "The jewelry has a shiny metallic finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

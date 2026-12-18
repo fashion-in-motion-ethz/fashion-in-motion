@@ -1,0 +1,212 @@
+{
+ "clip_id": "f7b0cfdc684c4555bf3fad7e35830671",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:17:27",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "GLASSES",
+  "JACKETS",
+  "JEANS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "GLASSES",
+   "JACKETS",
+   "JEANS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:UTILITY POCKETS",
+     "FIT:REGULAR",
+     "LENGTH:LONG",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:OVERSHIRT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "utility style",
+      "The jacket features a utility-inspired design with large pockets."
+     ],
+     [
+      "structured shoulders",
+      "The jacket has a structured shoulder design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4B5320",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "SLEEVES:STRAPLESS",
+     "TYPE:TUBE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "DETAILS:WASHED",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "flared hem",
+      "The jeans feature a wide, flared hemline."
+     ],
+     [
+      "faded wash",
+      "The denim has a faded wash effect on the thighs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8CBED6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:HOBO"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 80.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 20.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 80.0
+     },
+     {
+      "print": "STRIPES",
+      "pct": 20.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Gucci",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "web stripe",
+      "The bag features a signature red and green web stripe detail."
+     ],
+     [
+      "monogram pattern",
+      "The bag is covered in a repeating monogram pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A08060",
+      "pct": 70.0
+     },
+     {
+      "hex": "#8B0000",
+      "pct": 15.0
+     },
+     {
+      "hex": "#006400",
+      "pct": 15.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "LENS COLOR:GRADIENT MULTITONE",
+     "LENS TYPE:TINTED",
+     "TYPE:AVIATOR"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "clip_id": "d258286460ad48dc81742cc2cd87e2db",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:11:02",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "JACKETS",
+  "PANTS",
+  "SANDALS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "JACKETS",
+   "PANTS",
+   "SANDALS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:LIGHTWEIGHT",
+     "DETAILS:ZIP FRONT",
+     "FIT:BOXY",
+     "LENGTH:CROPPED",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:SHORT",
+     "TYPE:WIND BREAKER"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "ATHLEISURE",
+     "CASUAL"
+    ],
+    "brand": "Polo Ralph Lauren",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "half zip",
+      "The jacket has a half zip closure at the front"
+     ],
+     [
+      "drawstring hem",
+      "The jacket features a drawstring at the hem"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:TIE-FRONT",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "PREPPY"
+    ],
+    "brand": "Polo Ralph Lauren",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tied around waist",
+      "The sweater is styled tied around the waist"
+     ],
+     [
+      "striped pattern",
+      "The sweater features a striped pattern"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#0033CC",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:MID",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "LINEN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Polo Ralph Lauren",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide leg fit",
+      "The pants have a wide leg silhouette"
+     ],
+     [
+      "relaxed style",
+      "The pants have a relaxed and comfortable style"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STATEMENT BUCKLE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Polo Ralph Lauren",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "silver buckle",
+      "The belt features a silver-toned buckle"
+     ],
+     [
+      "western style buckle",
+      "The buckle has a western-inspired design"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:BUCKET",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Polo Ralph Lauren",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bucket shape",
+      "The bag has a bucket-like silhouette"
+     ],
+     [
+      "vibrant color",
+      "The bag is in a vibrant yellow color"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:ANKLE STRAP",
+     "DETAILS:STRAPS",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:KITTEN",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "strappy design",
+      "The sandals feature multiple thin straps"
+     ],
+     [
+      "minimalist style",
+      "The sandals have a minimalist and simple design"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

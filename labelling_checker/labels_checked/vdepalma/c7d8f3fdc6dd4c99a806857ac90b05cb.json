@@ -1,0 +1,27 @@
+{
+ "clip_id": "c7d8f3fdc6dd4c99a806857ac90b05cb",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:23:34",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 30
+  }
+ ],
+ "n_frames_available": 23,
+ "sampling_fps": 2,
+ "notes": "woman trying clothes in fitting room",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:47:15",
+ "check_note": "",
+ "changed": []
+}

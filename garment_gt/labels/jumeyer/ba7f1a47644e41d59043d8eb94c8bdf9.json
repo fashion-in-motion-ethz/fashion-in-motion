@@ -1,0 +1,205 @@
+{
+ "clip_id": "ba7f1a47644e41d59043d8eb94c8bdf9",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:57:17",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "BLAZERS",
+  "FLATS & LOAFERS",
+  "PANTS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "BLAZERS",
+   "FLATS & LOAFERS",
+   "PANTS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:FLAP POCKETS",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED",
+     "TYPE:SUIT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The blazer features structured, padded shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fine knit",
+      "The sweater appears to be made of a fine, lightweight knit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FADADD",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FRONT PLEATS",
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "creased legs",
+      "The pants have a sharp crease running down the front of each leg."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:MINI",
+     "TYPE:SHOULDER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bright color",
+      "The bag is a bright, contrasting color to the rest of the outfit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF69B4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:SLIM",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#808080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

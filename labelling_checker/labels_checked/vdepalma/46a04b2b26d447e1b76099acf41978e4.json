@@ -1,0 +1,59 @@
+{
+ "clip_id": "46a04b2b26d447e1b76099acf41978e4",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:31:44",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "many people all far away, one of the most difficult videos",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  },
+  {
+   "frame_number": 12,
+   "timestamp_s": 5.5,
+   "source_frame_index": 165
+  },
+  {
+   "frame_number": 17,
+   "timestamp_s": 8.0,
+   "source_frame_index": 240
+  },
+  {
+   "frame_number": 22,
+   "timestamp_s": 10.5,
+   "source_frame_index": 315
+  },
+  {
+   "frame_number": 27,
+   "timestamp_s": 13.0,
+   "source_frame_index": 390
+  },
+  {
+   "frame_number": 33,
+   "timestamp_s": 16.0,
+   "source_frame_index": 480
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "runway",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:17:30",
+ "check_note": "",
+ "changed": [
+  "keyframes"
+ ]
+}

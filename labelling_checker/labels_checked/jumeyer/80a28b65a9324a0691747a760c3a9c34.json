@@ -1,0 +1,27 @@
+{
+ "clip_id": "80a28b65a9324a0691747a760c3a9c34",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:53",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "hard to tell if we should get the accessories of the outfit",
+ "keyframes": [
+  {
+   "frame_number": 11,
+   "timestamp_s": 5.0,
+   "source_frame_index": 150
+  }
+ ],
+ "n_frames_available": 16,
+ "sampling_fps": 2,
+ "notes": "it only shows a woman posing with a lipstick, there is no sound, no comments or reviews, only showing a product in a store",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:18:03",
+ "check_note": "",
+ "changed": []
+}

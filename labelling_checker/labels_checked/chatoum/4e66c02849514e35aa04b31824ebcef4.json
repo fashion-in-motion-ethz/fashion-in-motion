@@ -1,0 +1,27 @@
+{
+ "clip_id": "4e66c02849514e35aa04b31824ebcef4",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:33:38",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 10,
+   "timestamp_s": 4.5,
+   "source_frame_index": 112
+  }
+ ],
+ "n_frames_available": 11,
+ "sampling_fps": 2,
+ "notes": "necklace and accessory close-ups, ad-like; could be styling",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:59:19",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,23 @@
+{
+ "clip_id": "d5a72fd4b6e74e66a2f38826470b2bd5",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:23:01",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "not wearing standard garments",
+ "keyframes": [
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  }
+ ],
+ "n_frames_available": 10,
+ "sampling_fps": 2,
+ "notes": "not wearing standard garments"
+}

@@ -1,0 +1,48 @@
+{
+ "sha256": "398aa5241474be03fd5c8ad92ad2e6b56378d090a19229837b52e85e1dd5e335",
+ "frozen_at_utc": "2026-12-05T00:50:22.024+00:00",
+ "git": {
+  "commit": "c5d7cda1bf7b6b1f4506b89acffea28aa567137d",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.7.0",
+  "google-cloud-videointelligence": "2.21.0",
+  "google-cloud-storage": "3.17.3"
+ },
+ "frozen": {
+  "model": "gemini-3.8-flash",
+  "api_version": "v1beta1",
+  "task": "short",
+  "prompt": "Classify this short Instagram video for a fashion retailer by its main intent. video_type is one of:\n- HAUL: What am I trying on / what have I bought?\n- SHOPPING_DISCOVERY: What is available inside the store?\n- OUTFIT_STYLING: How is an outfit worn, posed, or styled?\n- RUNWAYS_EVENTS: What is being shown on runways, red carpets, or major events?\n- FASHION_COMMENTARY: What is being said, analyzed, or predicted about fashion?\n- NOT_FASHION: Fashion is not the subject (or is out-of-scope).\nNOT_FASHION if clothes are only incidental, or if the video is about bridalwear or costumes.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "video_type": {
+     "type": "string",
+     "enum": [
+      "HAUL",
+      "SHOPPING_DISCOVERY",
+      "OUTFIT_STYLING",
+      "RUNWAYS_EVENTS",
+      "FASHION_COMMENTARY",
+      "NOT_FASHION"
+     ]
+    }
+   },
+   "required": [
+    "video_type"
+   ]
+  },
+  "media_processing": "STATIC",
+  "fps": 0.5,
+  "thinking": "LOW",
+  "media": {
+   "seconds": null,
+   "speed": 1,
+   "audio": false,
+   "height": null,
+   "crop": null
+  }
+ }
+}

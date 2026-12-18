@@ -1,0 +1,17 @@
+{
+ "alias": "E5",
+ "approach": "5 wordings + soft two-step",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "video_type",
+  "intent",
+  "retailer",
+  "contrastive",
+  "examples",
+  "is_fashion",
+  "fashion_type"
+ ],
+ "production_question_tokens": 2946,
+ "escalation": null
+}

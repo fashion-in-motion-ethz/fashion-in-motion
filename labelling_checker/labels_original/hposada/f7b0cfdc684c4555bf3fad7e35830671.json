@@ -1,0 +1,28 @@
+{
+ "clip_id": "f7b0cfdc684c4555bf3fad7e35830671",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:47:40",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  },
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  }
+ ],
+ "n_frames_available": 8,
+ "sampling_fps": 2,
+ "notes": ""
+}

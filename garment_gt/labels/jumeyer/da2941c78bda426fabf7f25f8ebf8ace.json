@@ -1,0 +1,155 @@
+{
+ "clip_id": "da2941c78bda426fabf7f25f8ebf8ace",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:21:23",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "DRESSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "DETAILS:SEQUINS",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "SLEEVES:STRAPS"
+    ],
+    "material": [
+     {
+      "material": "ACRYLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "disc construction",
+      "The garment is made of linked circular discs"
+     ],
+     [
+      "rainbow gradient",
+      "The colours form a rainbow gradient pattern"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF3366",
+      "pct": 30.0
+     },
+     {
+      "hex": "#FF6600",
+      "pct": 20.0
+     },
+     {
+      "hex": "#FFCC00",
+      "pct": 15.0
+     },
+     {
+      "hex": "#33CC33",
+      "pct": 15.0
+     },
+     {
+      "hex": "#3366FF",
+      "pct": 10.0
+     },
+     {
+      "hex": "#9933CC",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SUBTYPE:CUFF BRACELET",
+     "SUBTYPE:STATEMENT BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky design",
+      "The bracelet has a thick, chunky design"
+     ],
+     [
+      "smooth finish",
+      "The metal has a smooth, polished finish"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0E0E0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "SUBTYPE:STUD EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "minimalist design",
+      "The earrings have a simple, minimalist design"
+     ],
+     [
+      "small size",
+      "The earrings are small in size"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

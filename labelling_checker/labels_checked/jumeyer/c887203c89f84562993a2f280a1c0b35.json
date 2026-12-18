@@ -1,0 +1,42 @@
+{
+ "clip_id": "c887203c89f84562993a2f280a1c0b35",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 1,
+ "labeled_at": "2026-11-19T13:12:48",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "not every garment is visible",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  },
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  },
+  {
+   "frame_number": 12,
+   "timestamp_s": 5.5,
+   "source_frame_index": 165
+  }
+ ],
+ "n_frames_available": 12,
+ "sampling_fps": 2,
+ "notes": "people before a photoshoot",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:16:03",
+ "check_note": "in the end it is a photoshoot",
+ "changed": [
+  "category",
+  "category_unsure",
+  "difficult",
+  "keyframes"
+ ]
+}

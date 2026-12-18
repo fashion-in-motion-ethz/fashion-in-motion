@@ -1,0 +1,46 @@
+{
+ "video_id": "9eac9762bde54f41b6e53237f6a9485b",
+ "post_id": "4001380735369520520",
+ "row_index": 37625,
+ "source": "https://static.inditex.com/assets/public/9eac/9762/bde54f41b6e5/3237f6a9485b/unconditionalx_4001380735369520520_2026-10-05T17_42_17_0.mp4",
+ "username": "unconditionalx",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 18.63,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:22:13",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "male protagonist",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": false,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

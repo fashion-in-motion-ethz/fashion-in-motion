@@ -1,0 +1,178 @@
+{
+ "clip_id": "5f26235fa5b14726aaf67e5061c3b280",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:06:02",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:SHORT",
+     "TYPE:V-NECK"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "flutter sleeves",
+      "The dress has short flutter sleeves."
+     ],
+     [
+      "floral pattern",
+      "The dress features a prominent floral pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 60.0
+     },
+     {
+      "hex": "#4CAF50",
+      "pct": 25.0
+     },
+     {
+      "hex": "#F48FB1",
+      "pct": 15.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:HOOP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky hoops",
+      "The earrings are chunky gold hoops."
+     ],
+     [
+      "metallic finish",
+      "The earrings have a shiny metallic finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fine chain",
+      "The necklace is a very fine gold chain."
+     ],
+     [
+      "delicate jewelry",
+      "The necklace is a delicate piece of jewelry."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SUBTYPE:BAND RINGS",
+     "TYPE:RING"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "stacked rings",
+      "The person is wearing multiple stacked rings."
+     ],
+     [
+      "simple bands",
+      "The rings are simple gold bands."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

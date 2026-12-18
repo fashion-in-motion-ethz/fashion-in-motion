@@ -1,0 +1,22 @@
+{
+ "alias": "E8",
+ "approach": "mean of all (wordings, two-step, yes/no)",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "video_type",
+  "intent",
+  "retailer",
+  "contrastive",
+  "examples",
+  "is_fashion",
+  "fashion_type",
+  "is_haul",
+  "is_shopping_discovery",
+  "is_outfit_styling",
+  "is_fashion_commentary",
+  "is_not_fashion"
+ ],
+ "production_question_tokens": 3821,
+ "escalation": null
+}

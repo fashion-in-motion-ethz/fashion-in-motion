@@ -1,0 +1,7 @@
+variant,what,clips,accuracy,accuracy_low,accuracy_high,not_fashion_recall,fashion_clips_called_not,fashion_type_correct,fixed_vs_control,broke_vs_control,sign_test_p,close_calls_correct,confident_wrong_correct,recall_HAUL,recall_SHOPPING_DISCOVERY,recall_OUTFIT_STYLING,recall_RUNWAYS_EVENTS,recall_FASHION_COMMENTARY,recall_NOT_FASHION
+F0,official question (control),300,0.697,0.642,0.746,0.52,0,132/152,0,0,1.0,15/51,0/26,5/6,8/13,44/53,70/71,5/9,77/148
+F1,official + fixes 1-2,300,0.793,0.744,0.835,0.716,1,132/152,31,2,0.0,37/51,2/26,4/6,8/13,46/53,69/71,5/9,106/148
+F2,official + fixes 1-5,300,0.817,0.769,0.856,0.75,1,134/152,38,2,0.0,37/51,5/26,5/6,8/13,46/53,69/71,6/9,111/148
+F3,"subject, then official type question",300,0.877,0.835,0.909,0.878,4,133/152,57,3,0.0,43/51,14/26,5/6,9/13,44/53,70/71,5/9,130/148
+F4,"subject, then type question with fixes",300,0.883,0.842,0.915,0.878,3,135/152,60,4,0.0,44/51,14/26,5/6,9/13,45/53,69/71,7/9,130/148
+F5,official; fixes 1-5 decide when top two < 0.3 apart,300,0.77,0.719,0.814,0.655,1,134/152,23,1,0.0,37/51,0/26,5/6,8/13,46/53,70/71,5/9,97/148

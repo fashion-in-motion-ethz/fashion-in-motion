@@ -1,0 +1,50 @@
+{
+ "clip_id": "6dd82ad688d949fb87715e2ae8d817b5",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:31:10",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  },
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 30
+  },
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 120
+  },
+  {
+   "frame_number": 11,
+   "timestamp_s": 5.0,
+   "source_frame_index": 150
+  }
+ ],
+ "n_frames_available": 12,
+ "sampling_fps": 2,
+ "notes": "people in fashion event",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:00:03",
+ "check_note": "protagonists are in a runway event but they are not modeling but they are not recording themselves",
+ "changed": [
+  "category",
+  "category_unsure"
+ ]
+}

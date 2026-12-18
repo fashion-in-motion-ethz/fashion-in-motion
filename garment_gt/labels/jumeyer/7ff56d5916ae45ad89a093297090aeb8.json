@@ -1,0 +1,391 @@
+{
+ "clip_id": "7ff56d5916ae45ad89a093297090aeb8",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:28:07",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "BOOTS & ANKLE BOOTS",
+  "GLASSES",
+  "JACKETS",
+  "JEANS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "BOOTS & ANKLE BOOTS",
+   "GLASSES",
+   "JACKETS",
+   "JEANS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "BOUCLÉ",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured fabric",
+      "The jacket is made of a textured fabric"
+     ],
+     [
+      "gold buttons",
+      "The jacket features gold-tone buttons"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A6478",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:MOM"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#8BA3C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "DETAILS:CROSSBODY ADJUSTABLE STRAP",
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:HARDWARE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MINI",
+     "SHAPE:STRUCTURED",
+     "TYPE:CROSSBODY"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold hardware",
+      "The bag features gold-tone hardware"
+     ],
+     [
+      "turn-lock closure",
+      "The bag has a turn-lock closure mechanism"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#965A2B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:CAT-EYE",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "LENS TYPE:UV PROTECTION",
+     "TYPE:CAT-EYE",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "SHAFT SHAPE:MID-CALF",
+     "TOE SHAPE:ROUND",
+     "TYPE:SLOUCHY"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BOHO",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fringe detail",
+      "The boots have fringe detailing around the top"
+     ],
+     [
+      "slouchy fit",
+      "The boots have a relaxed, slouchy fit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C19A6B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SIDE POCKETS",
+     "DETAILS:ZIP FRONT",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:MOCKNECK",
+     "SLEEVES:LONG",
+     "TYPE:BIKER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "silver hardware",
+      "The jacket has silver zippers and hardware"
+     ],
+     [
+      "biker style",
+      "The jacket is designed in a classic biker style"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#222222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DENIM WASH:DARK WASH",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#3B5998",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "DETAILS:STATEMENT BUCKLE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Michael Kors",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "logo buckle",
+      "The belt features a prominent logo buckle"
+     ],
+     [
+      "gold hardware",
+      "The belt buckle is made of gold-tone hardware"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SHOULDER STRAP",
+     "DETAILS:SLOUCHY STRUCTURE",
+     "SHAPE:MEDIUM",
+     "SHAPE:SLOUCHY",
+     "TYPE:HOBO",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Michael Kors",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "slouchy shape",
+      "The bag has a relaxed, slouchy shape"
+     ],
+     [
+      "suede texture",
+      "The bag is made of a soft suede material"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

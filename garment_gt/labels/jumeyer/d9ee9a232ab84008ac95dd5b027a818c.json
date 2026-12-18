@@ -1,0 +1,254 @@
+{
+ "clip_id": "d9ee9a232ab84008ac95dd5b027a818c",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:13:39",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "GLASSES",
+  "JEWELRY",
+  "SHORTS & BERMUDAS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "GLASSES",
+   "JEWELRY",
+   "SHORTS & BERMUDAS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "LENS COLOR:AMBER",
+     "LENS TYPE:TINTED",
+     "TYPE:AVIATOR"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "ATHLEISURE"
+    ],
+    "brand": "Sunglass Hut",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tinted lenses",
+      "The glasses feature amber-tinted lenses."
+     ],
+     [
+      "aviator frame",
+      "The glasses have a classic aviator frame shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFBF00",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:SHORT",
+     "TYPE:POLO SHIRT"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "ATHLEISURE"
+    ],
+    "brand": "Aerie",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "polo collar",
+      "The top features a classic polo collar with buttons."
+     ],
+     [
+      "short sleeves",
+      "The top has short sleeves."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:DRAWSTRING",
+     "DETAILS:RUFFLES",
+     "FIT:REGULAR",
+     "LENGTH:MINI",
+     "RISE:MID"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "ATHLEISURE"
+    ],
+    "brand": "Aerie",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ruffled hem",
+      "The shorts feature a ruffled detail at the hem."
+     ],
+     [
+      "drawstring waist",
+      "The shorts have a drawstring at the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FAFAD2",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:MEDIUM",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "ATHLEISURE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The bag has a structured, minimalist design."
+     ],
+     [
+      "shoulder strap",
+      "The bag features a single shoulder strap."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:DOME",
+     "SUBTYPE:STUD EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Jenny Bird",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dome shape",
+      "The earrings are designed in a chunky dome shape."
+     ],
+     [
+      "gold tone",
+      "The earrings have a shiny gold-tone finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chain link",
+      "The bracelet features a classic chain link design."
+     ],
+     [
+      "silver tone",
+      "The bracelet has a silver-tone finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

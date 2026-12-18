@@ -1,0 +1,35 @@
+{
+ "id": "2026-11-30_dev_two-questions",
+ "split": "dev",
+ "created_utc": "2026-11-30T13:18:55.113+00:00",
+ "note": "jcm: Decisions API, two questions in one call (about fashion? + which of the 4 fashion types). D2 = full FASHION option, D2-lean = short FASHION option. Same questions as pool_mining/two_stage.py (294 clips).",
+ "conclusion": "",
+ "created_by_git": {
+  "commit": "926edd5",
+  "dirty": false,
+  "note": "run before the experiment folders existed; imported"
+ },
+ "commands": [
+  {
+   "utc": "2026-11-30T13:18:55.112+00:00",
+   "argv": "python -m bench.run score --split dev --config D2,D2-lean --runs 1",
+   "git": "926edd5",
+   "configs": [
+    "gemini_decision_two_questions"
+   ],
+   "clips": 50,
+   "clips_sha256": "72c6989f2f3a1fcc8e9012c28e222724352cb9de8c719d491b770814f97154d4"
+  },
+  {
+   "utc": "2026-11-30T13:19:53.438+00:00",
+   "argv": "python -m bench.run score --split dev --config D2,D2-lean --runs 1",
+   "git": "926edd5",
+   "configs": [
+    "gemini_decision_two_questions_lean"
+   ],
+   "clips": 50,
+   "clips_sha256": "72c6989f2f3a1fcc8e9012c28e222724352cb9de8c719d491b770814f97154d4"
+  }
+ ],
+ "imported_from": "jcm-decision-two-questions, bench/results_dev (Juan Carlos)"
+}

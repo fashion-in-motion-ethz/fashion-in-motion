@@ -1,0 +1,277 @@
+{
+ "clip_id": "ef77704dd9d04d87a09c741162003b50",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:23:01",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "COATS",
+  "DRESSES",
+  "OTHER ACCESSORIES",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "COATS",
+   "DRESSES",
+   "OTHER ACCESSORIES",
+   "PANTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "FIT:SLIM FIT",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "ANIMAL PRINT",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural shape",
+      "The dress has a rigid, sculptural 3D shape"
+     ],
+     [
+      "feather-like texture",
+      "The dress is covered in a texture resembling feathers"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFB6C1",
+      "pct": 40.0
+     },
+     {
+      "hex": "#111111",
+      "pct": 40.0
+     },
+     {
+      "hex": "#FFD700",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "3D floral appliques",
+      "Large, sculptural flowers are attached to the front of the dress"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 70.0
+     },
+     {
+      "hex": "#800080",
+      "pct": 15.0
+     },
+     {
+      "hex": "#FFD700",
+      "pct": 15.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:PADDED SHOULDER",
+     "FIT:TAILORED",
+     "LENGTH:LONG LINE",
+     "NECKLINE:COLLARLESS",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "curved neckline",
+      "The blazer has a unique, rigid curved cutout at the neckline"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B705C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#6B705C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "NECKLINE:ROUND"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#4169E1",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "NECKLINE:STAND COLLAR",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural collar",
+      "The coat has a high, rigid, sculptural stand collar"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "elongated shape",
+      "The bag has a distinctively long, cylindrical or bowling shape"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:GLOVES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#228B22",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

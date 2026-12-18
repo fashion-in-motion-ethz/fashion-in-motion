@@ -1,0 +1,57 @@
+{
+ "id": "2026-11-30_dev_modular",
+ "split": "dev",
+ "created_utc": "2026-11-30T19:56:08.547+00:00",
+ "note": "Modular pipeline keyframes (MD, MG) vs whole video",
+ "conclusion": "MD vs D (same day): 38/50 vs 35/50, not a clear difference; MD about 14% more expensive and slower (local compute not priced); keep D. MG 0.76 at $2.65 per 1,000 videos.",
+ "created_by_git": {
+  "commit": "5765ddfd6a4f30563fddb99e6b3b8d15807ebccc",
+  "dirty": false
+ },
+ "commands": [
+  {
+   "utc": "2026-11-30T19:56:08.568+00:00",
+   "argv": "python -m bench.run score --exp modular --split dev --note Modular pipeline keyframes (MD, MG) vs whole video --config MD,MG --limit 3",
+   "git": "5765ddf",
+   "configs": [
+    "modular_decision",
+    "modular_gemini"
+   ],
+   "clips": 3,
+   "clips_sha256": "e3244479cbb38e134c146307496c2d49675895f61efcb3119d68148420cfd319"
+  },
+  {
+   "utc": "2026-11-30T19:56:36.874+00:00",
+   "argv": "python -m bench.run score --exp modular --config MD,MG",
+   "git": "5765ddf",
+   "configs": [
+    "modular_decision",
+    "modular_gemini"
+   ],
+   "clips": 50,
+   "clips_sha256": "72c6989f2f3a1fcc8e9012c28e222724352cb9de8c719d491b770814f97154d4"
+  },
+  {
+   "utc": "2026-11-30T20:19:30.657+00:00",
+   "argv": "python -m bench.run score --exp modular --config D,B --runs 1",
+   "git": "5765ddf",
+   "configs": [
+    "gemini_decision",
+    "gemini_static"
+   ],
+   "clips": 50,
+   "clips_sha256": "72c6989f2f3a1fcc8e9012c28e222724352cb9de8c719d491b770814f97154d4"
+  },
+  {
+   "utc": "2026-11-30T20:30:28.014+00:00",
+   "argv": "python -m bench.run score --exp modular --config D,MD --runs 1",
+   "git": "5765ddf",
+   "configs": [
+    "gemini_decision",
+    "modular_decision"
+   ],
+   "clips": 50,
+   "clips_sha256": "72c6989f2f3a1fcc8e9012c28e222724352cb9de8c719d491b770814f97154d4"
+  }
+ ]
+}

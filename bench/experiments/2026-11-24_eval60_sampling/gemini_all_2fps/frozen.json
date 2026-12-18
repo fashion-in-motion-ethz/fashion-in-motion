@@ -1,0 +1,16 @@
+{
+ "model": "gemini-3.8-flash",
+ "setting": "all_2fps",
+ "frame_setting": {
+  "mode": "fps",
+  "fps": 2
+ },
+ "audio_attached": false,
+ "thinking_level": "LOW",
+ "image_resolution": null,
+ "prompt_file": "classify_v2.txt",
+ "prompt_sha256": null,
+ "questions": null,
+ "location": "global",
+ "saved_responses": 60
+}

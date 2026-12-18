@@ -1,0 +1,90 @@
+{
+ "clip_id": "94319309f21f4a6390b6f0f8be168fbb",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:42:14",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "SKIRTS",
+  "VESTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JACKETS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:OPEN FRONT",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARLESS",
+     "SLEEVES:CAPE",
+     "TYPE:CAPE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather texture",
+      "The garment is covered in black feathers."
+     ],
+     [
+      "bare midriff",
+      "The garment is styled to expose the midriff."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "RISE:LOW"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "low waist",
+      "The skirt sits low on the hips."
+     ],
+     [
+      "solid colour",
+      "The skirt is a solid black colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "video_id": "c7ea598253ee47c2a6e9cbaec5668330",
+ "post_id": "3982208545365814486",
+ "row_index": 39092,
+ "source": "https://static.inditex.com/assets/public/c7ea/5982/53ee47c2a6e9/cbaec5668330/vivianhoorn_3982208545365814486_2026-09-09T06_44_33_16.mp4",
+ "username": "vivianhoorn",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 3.73,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:46:04",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Woman jumping in a pool with a blue bikini",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

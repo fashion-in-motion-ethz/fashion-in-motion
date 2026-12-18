@@ -1,0 +1,211 @@
+{
+ "clip_id": "cb0212fcb0d6496894235bb11e8030b3",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:08:58",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "JEWELRY",
+  "PANTS",
+  "SANDALS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "JEWELRY",
+   "PANTS",
+   "SANDALS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "SLEEVES:STRAPLESS",
+     "TYPE:TUBE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bandeau style",
+      "The top consists of two horizontal bands"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OVERSIZED",
+     "TYPE:CORSET"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#8B5A2B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DARTS",
+     "FIT:TAILORED",
+     "LENGTH:ANKLE-LENGTH",
+     "RISE:HIGH WAIST",
+     "TYPE:CIGARETTE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "crease",
+      "The pants have a sharp front crease"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FF8C00",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "DETAILS:TOE POST",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky chain",
+      "The necklace features a thick, chunky chain"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

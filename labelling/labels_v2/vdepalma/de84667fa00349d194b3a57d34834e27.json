@@ -1,0 +1,17 @@
+{
+ "clip_id": "de84667fa00349d194b3a57d34834e27",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:34:02",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "big text over germents",
+ "keyframes": [],
+ "n_frames_available": 22,
+ "sampling_fps": 2,
+ "notes": ""
+}

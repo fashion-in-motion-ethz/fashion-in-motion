@@ -1,0 +1,17 @@
+{
+ "clip_id": "b71da3fe4a8747cf94d7f9e4385d27d1",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:15:15",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 13,
+ "sampling_fps": 2,
+ "notes": "travel scenery"
+}

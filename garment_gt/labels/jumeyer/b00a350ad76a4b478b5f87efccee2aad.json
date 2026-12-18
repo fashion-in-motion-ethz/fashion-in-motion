@@ -1,0 +1,233 @@
+{
+ "clip_id": "b00a350ad76a4b478b5f87efccee2aad",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:54:07",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "JACKETS",
+  "JEWELRY",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "JACKETS",
+   "JEWELRY",
+   "PANTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:BIKER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 70.0
+     },
+     {
+      "material": "SHEARLING",
+      "pct": 30.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "shearling collar",
+      "The jacket features a shearling collar and cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 70.0
+     },
+     {
+      "hex": "#B5A6C9",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 30,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 30,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "DETAILS:TOP HANDLE",
+     "DETAILS:ZIP CLOSURE",
+     "SHAPE:MEDIUM",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fringe detail",
+      "The bag is decorated with long fringe on the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky chain",
+      "The necklace features a chunky chain design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:STATEMENT RINGS",
+     "TYPE:RING"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "multiple rings",
+      "The person is wearing several statement rings."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:EAR CUFFS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ear cuffs",
+      "The person is wearing silver ear cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

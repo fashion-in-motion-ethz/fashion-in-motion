@@ -1,0 +1,106 @@
+{
+ "clip_id": "84dff7ec706f4a7f8f20c150830695e0",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:28:11",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "DRESSES",
+  "HEELS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "DRESSES",
+   "HEELS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:STRAPS",
+     "TYPE:A-LINE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Dior",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "scoop neckline",
+      "The dress features a deep scoop neckline."
+     ],
+     [
+      "structured fabric",
+      "The dress appears to be made of a structured, slightly textured fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7A7A7A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CHAIN DETAIL",
+     "TYPE:CHAIN"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Dior",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thin chain",
+      "The belt is composed of a very thin metal chain."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B0B0B0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

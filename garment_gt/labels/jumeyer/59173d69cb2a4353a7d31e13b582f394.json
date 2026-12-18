@@ -1,0 +1,428 @@
+{
+ "clip_id": "59173d69cb2a4353a7d31e13b582f394",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:02:14",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "HEAD ACCESSORIES",
+  "HEELS",
+  "JACKETS",
+  "JEWELRY",
+  "OTHER ACCESSORIES",
+  "PANTS",
+  "SHORTS & BERMUDAS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "HEAD ACCESSORIES",
+   "HEELS",
+   "JACKETS",
+   "JEWELRY",
+   "OTHER ACCESSORIES",
+   "PANTS",
+   "SHORTS & BERMUDAS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "ANIMAL PRINT",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The top features structured, pronounced shoulders."
+     ]
+    ],
+    "colour_hex": []
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MINI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "ANIMAL PRINT",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hot pants",
+      "The shorts are very short, resembling hot pants."
+     ]
+    ],
+    "colour_hex": []
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:BOWLING"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "ANIMAL PRINT",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching bag",
+      "The bag matches the print of the outfit."
+     ]
+    ],
+    "colour_hex": []
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "HEEL HEIGHT:MID",
+     "TOE SHAPE:POINTED",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "PATENT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#00A86B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:PEPLUM"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "ZEBRA",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The top features structured, pronounced shoulders."
+     ]
+    ],
+    "colour_hex": []
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "ZEBRA",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:HAT"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "ZEBRA",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural hat",
+      "The hat has a unique, sculptural shape."
+     ]
+    ],
+    "colour_hex": []
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:SLIM FIT",
+     "LENGTH:LONG",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FF6600",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FF6600",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:GLOVES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FF6600",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:SLIM FIT",
+     "LENGTH:LONG",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The jacket features structured, pronounced shoulders."
+     ],
+     [
+      "peplum detail",
+      "The jacket has a peplum detail at the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A0522D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MINI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#A0522D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:GLOVES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:STUD EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large studs",
+      "The earrings are large, round studs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

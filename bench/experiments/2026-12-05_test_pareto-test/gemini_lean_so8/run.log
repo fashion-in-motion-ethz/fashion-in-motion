@@ -1,0 +1,416 @@
+
+=== 2026-12-05T02:26:43.243+00:00 | score, 1 run(s), 300 clips | gemini_lean_so8 (SO8) | git 900e0d0 | /home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/bench/run.py score --exp pareto-test --config SO5,SO6,SO7,SO8 --runs 1
+    versions: {'google-genai': '3.7.0', 'google-cloud-videointelligence': '2.21.0', 'google-cloud-storage': '3.17.3'} | frozen sha256 bc57356de5ad
+2026-12-05T02:26:43.273+00:00 run 0 5421adac gt=FASHION_COMMENTARY pred=RUNWAYS_EVENTS     in  1,978 out   699 (think 683) $0.0041 (total $0.004)  
+2026-12-05T02:26:53.004+00:00 run 0 3722bb85 gt=HAUL               pred=HAUL               in  1,728 out   778 (think 769) $0.0042 (total $0.008)  
+2026-12-05T02:27:01.607+00:00 run 0 edf6c897 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,383 out   184 (think 171) $0.0017 (total $0.010)  
+2026-12-05T02:27:05.283+00:00 run 0 75c294b9 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,244 out    64 (think 48) $0.0012 (total $0.011)  
+2026-12-05T02:27:07.557+00:00 run 0 3819e745 gt=SHOPPING_DISCOVERY pred=SHOPPING_DISCOVERY in  1,851 out   264 (think 247) $0.0024 (total $0.014)  
+2026-12-05T02:27:13.583+00:00 run 0 66fa8ffa gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   141 (think 124) $0.0020 (total $0.016)  
+2026-12-05T02:27:16.985+00:00 run 0 39a2df6c gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   466 (think 455) $0.0032 (total $0.019)  
+2026-12-05T02:27:23.711+00:00 run 0 2e72c099 gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   318 (think 301) $0.0025 (total $0.021)  
+2026-12-05T02:27:28.300+00:00 run 0 c7ea5982 gt=NOT_FASHION        pred=NOT_FASHION        in  1,320 out   219 (think 208) $0.0018 (total $0.023)  
+2026-12-05T02:27:31.901+00:00 run 0 29e42375 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   120 (think 103) $0.0019 (total $0.025)  
+2026-12-05T02:27:35.926+00:00 run 0 dddf399e gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,383 out    61 (think 45) $0.0013 (total $0.026)  
+2026-12-05T02:27:39.273+00:00 run 0 bf7b5fb3 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   114 (think 97) $0.0019 (total $0.028)  
+2026-12-05T02:27:42.131+00:00 run 0 1b611eda gt=NOT_FASHION        pred=NOT_FASHION        in  1,383 out    95 (think 78) $0.0014 (total $0.030)  
+2026-12-05T02:27:44.533+00:00 run 0 0cc5b65b gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   636 (think 619) $0.0038 (total $0.033)  
+2026-12-05T02:27:52.461+00:00 run 0 32302d6b gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   122 (think 106) $0.0019 (total $0.035)  
+2026-12-05T02:27:55.440+00:00 run 0 55180962 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,383 out    89 (think 79) $0.0014 (total $0.037)  
+2026-12-05T02:27:57.999+00:00 run 0 9fc0fc8d gt=SHOPPING_DISCOVERY pred=SHOPPING_DISCOVERY in  1,572 out   236 (think 219) $0.0021 (total $0.039)  
+2026-12-05T02:28:01.255+00:00 run 0 e73c7b2c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   198 (think 182) $0.0022 (total $0.041)  
+2026-12-05T02:28:05.715+00:00 run 0 f860347f gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,320 out   297 (think 284) $0.0021 (total $0.043)  
+2026-12-05T02:28:10.619+00:00 run 0 0de30ff0 gt=SHOPPING_DISCOVERY pred=SHOPPING_DISCOVERY in  1,766 out   537 (think 520) $0.0033 (total $0.047)  
+2026-12-05T02:28:16.179+00:00 run 0 5f26235f gt=NOT_FASHION        pred=FASHION_COMMENTARY in  1,978 out   149 (think 131) $0.0020 (total $0.049)  
+2026-12-05T02:28:19.185+00:00 run 0 cb39bbd4 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,432 out   333 (think 323) $0.0023 (total $0.051)  
+2026-12-05T02:28:23.918+00:00 run 0 eb929e60 gt=FASHION_COMMENTARY pred=RUNWAYS_EVENTS     in  1,771 out   315 (think 299) $0.0025 (total $0.053)  
+2026-12-05T02:28:27.800+00:00 run 0 6ba33093 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   182 (think 166) $0.0022 (total $0.056)  
+2026-12-05T02:28:31.713+00:00 run 0 aa48c5c4 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,523 out   180 (think 164) $0.0018 (total $0.057)  
+2026-12-05T02:28:34.761+00:00 run 0 bd35bab9 gt=HAUL               pred=OUTFIT_STYLING     in  1,698 out   164 (think 145) $0.0019 (total $0.059)  
+2026-12-05T02:28:38.305+00:00 run 0 0b82f35c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out    96 (think 80) $0.0018 (total $0.061)  
+2026-12-05T02:28:42.398+00:00 run 0 456ce019 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,244 out   108 (think 92) $0.0013 (total $0.062)  
+2026-12-05T02:28:44.961+00:00 run 0 ef7c2682 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   208 (think 189) $0.0023 (total $0.065)  
+2026-12-05T02:28:49.037+00:00 run 0 a8695293 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   641 (think 624) $0.0039 (total $0.069)  
+2026-12-05T02:28:56.820+00:00 run 0 6dd82ad6 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,591 out   147 (think 131) $0.0017 (total $0.070)  
+2026-12-05T02:29:00.456+00:00 run 0 39697a5c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   220 (think 204) $0.0023 (total $0.073)  
+2026-12-05T02:29:04.719+00:00 run 0 6ce0cc03 gt=NOT_FASHION        pred=OUTFIT_STYLING     in  1,948 out   441 (think 422) $0.0031 (total $0.076)  
+2026-12-05T02:29:09.734+00:00 run 0 870d0f82 gt=SHOPPING_DISCOVERY pred=SHOPPING_DISCOVERY in  1,257 out   278 (think 266) $0.0020 (total $0.078)  
+2026-12-05T02:29:13.589+00:00 run 0 2715288e gt=NOT_FASHION        pred=NOT_FASHION        in  1,958 out    71 (think 54) $0.0017 (total $0.079)  
+2026-12-05T02:29:16.373+00:00 run 0 3487b26d gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,698 out   103 (think 84) $0.0017 (total $0.081)  
+2026-12-05T02:29:21.294+00:00 run 0 96489ce9 gt=NOT_FASHION        pred=NOT_FASHION        in  1,235 out   331 (think 314) $0.0022 (total $0.083)  
+2026-12-05T02:29:25.959+00:00 run 0 30fe8e4d gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,572 out   342 (think 323) $0.0025 (total $0.086)  
+2026-12-05T02:29:38.963+00:00 run 0 b5eda5c0 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  1,948 out   338 (think 320) $0.0027 (total $0.088)  
+2026-12-05T02:29:43.597+00:00 run 0 89352736 gt=NOT_FASHION        pred=NOT_FASHION        in  1,194 out    65 (think 53) $0.0011 (total $0.090)  
+2026-12-05T02:29:46.205+00:00 run 0 cd45392a gt=HAUL               pred=HAUL               in  1,635 out   305 (think 291) $0.0024 (total $0.092)  
+2026-12-05T02:29:50.569+00:00 run 0 48ee928c gt=HAUL               pred=HAUL               in  1,978 out   120 (think 111) $0.0019 (total $0.094)  
+2026-12-05T02:29:54.726+00:00 run 0 238c01dd gt=NOT_FASHION        pred=NOT_FASHION        in  1,595 out   198 (think 181) $0.0019 (total $0.096)  
+2026-12-05T02:29:58.503+00:00 run 0 e261420d gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   199 (think 182) $0.0022 (total $0.098)  
+2026-12-05T02:30:01.839+00:00 run 0 7d41a55f gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   257 (think 246) $0.0024 (total $0.101)  
+2026-12-05T02:30:06.166+00:00 run 0 f463782d gt=NOT_FASHION        pred=NOT_FASHION        in  1,194 out   140 (think 123) $0.0014 (total $0.102)  
+2026-12-05T02:30:09.481+00:00 run 0 43a7bba6 gt=NOT_FASHION        pred=NOT_FASHION        in  1,572 out   164 (think 147) $0.0018 (total $0.104)  
+2026-12-05T02:30:13.053+00:00 run 0 fbf8e4e3 gt=FASHION_COMMENTARY pred=RUNWAYS_EVENTS     in  1,978 out   440 (think 424) $0.0031 (total $0.107)  
+2026-12-05T02:30:18.740+00:00 run 0 a3208d33 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,320 out   277 (think 267) $0.0020 (total $0.109)  
+2026-12-05T02:30:22.929+00:00 run 0 15a03652 gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out    58 (think 41) $0.0015 (total $0.110)  
+2026-12-05T02:30:25.857+00:00 run 0 95d6a9c7 gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   129 (think 112) $0.0018 (total $0.112)  
+2026-12-05T02:30:28.491+00:00 run 0 736135eb gt=NOT_FASHION        pred=NOT_FASHION        in  1,332 out    85 (think 73) $0.0013 (total $0.113)  
+2026-12-05T02:30:31.180+00:00 run 0 f8efb150 gt=FASHION_COMMENTARY pred=OUTFIT_STYLING     in  1,635 out   656 (think 637) $0.0037 (total $0.117)  
+2026-12-05T02:30:37.785+00:00 run 0 a1d57b94 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   117 (think 100) $0.0019 (total $0.119)  
+2026-12-05T02:30:41.236+00:00 run 0 a0be500a gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,420 out   133 (think 123) $0.0016 (total $0.121)  
+2026-12-05T02:30:45.051+00:00 run 0 cff0bcb3 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,948 out   180 (think 161) $0.0021 (total $0.123)  
+2026-12-05T02:30:48.429+00:00 run 0 35ea3477 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out   149 (think 133) $0.0020 (total $0.125)  
+2026-12-05T02:30:51.548+00:00 run 0 2c39c01f gt=NOT_FASHION        pred=SHOPPING_DISCOVERY in  1,257 out   370 (think 358) $0.0023 (total $0.127)  
+2026-12-05T02:30:56.433+00:00 run 0 08921a12 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   115 (think 96) $0.0019 (total $0.129)  
+2026-12-05T02:30:59.984+00:00 run 0 b220c18b gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   121 (think 104) $0.0019 (total $0.131)  
+2026-12-05T02:31:03.725+00:00 run 0 5d58d8c4 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,614 out   262 (think 252) $0.0022 (total $0.133)  
+2026-12-05T02:31:07.881+00:00 run 0 f750e711 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   240 (think 224) $0.0024 (total $0.136)  
+2026-12-05T02:31:11.774+00:00 run 0 527a6e3f gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   221 (think 202) $0.0023 (total $0.138)  
+2026-12-05T02:31:16.023+00:00 run 0 31516651 gt=NOT_FASHION        pred=NOT_FASHION        in  1,420 out    71 (think 59) $0.0013 (total $0.139)  
+2026-12-05T02:31:19.116+00:00 run 0 7ff56d59 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,851 out   239 (think 220) $0.0023 (total $0.141)  
+2026-12-05T02:31:22.956+00:00 run 0 e27a0504 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   128 (think 116) $0.0019 (total $0.143)  
+2026-12-05T02:31:26.169+00:00 run 0 3cbf8665 gt=NOT_FASHION        pred=NOT_FASHION        in  1,674 out   113 (think 96) $0.0017 (total $0.145)  
+2026-12-05T02:31:29.035+00:00 run 0 afca108a gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,885 out   174 (think 155) $0.0021 (total $0.147)  
+2026-12-05T02:31:33.193+00:00 run 0 4e727945 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out    86 (think 69) $0.0018 (total $0.149)  
+2026-12-05T02:31:36.523+00:00 run 0 e0d24ab9 gt=NOT_FASHION        pred=NOT_FASHION        in  1,383 out    79 (think 62) $0.0013 (total $0.150)  
+2026-12-05T02:31:38.966+00:00 run 0 e73a2891 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   324 (think 307) $0.0027 (total $0.153)  
+2026-12-05T02:31:44.973+00:00 run 0 da84408c gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   151 (think 139) $0.0018 (total $0.155)  
+2026-12-05T02:31:49.828+00:00 run 0 580c6923 gt=OUTFIT_STYLING     pred=RUNWAYS_EVENTS     in  1,332 out    75 (think 59) $0.0013 (total $0.156)  
+2026-12-05T02:31:52.173+00:00 run 0 5be20eb9 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   324 (think 308) $0.0027 (total $0.159)  
+2026-12-05T02:31:57.521+00:00 run 0 67fd368e gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   101 (think 84) $0.0019 (total $0.161)  
+2026-12-05T02:32:00.954+00:00 run 0 57e2ddce gt=NOT_FASHION        pred=NOT_FASHION        in  1,509 out    70 (think 53) $0.0014 (total $0.162)  
+2026-12-05T02:32:03.226+00:00 run 0 81be42ce gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,885 out    83 (think 67) $0.0017 (total $0.164)  
+2026-12-05T02:32:06.127+00:00 run 0 bc5f7e1d gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  1,978 out   192 (think 174) $0.0022 (total $0.166)  
+2026-12-05T02:32:09.703+00:00 run 0 4b3c693d gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,508 out   123 (think 107) $0.0016 (total $0.168)  
+2026-12-05T02:32:13.309+00:00 run 0 f8219d61 gt=OUTFIT_STYLING     pred=RUNWAYS_EVENTS     in  1,978 out   315 (think 299) $0.0027 (total $0.170)  
+2026-12-05T02:32:17.723+00:00 run 0 bdee56e2 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,948 out   476 (think 457) $0.0032 (total $0.173)  
+2026-12-05T02:32:23.613+00:00 run 0 ad122f4f gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,320 out   277 (think 258) $0.0020 (total $0.176)  
+2026-12-05T02:32:27.717+00:00 run 0 31a22cab gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   146 (think 129) $0.0020 (total $0.178)  
+2026-12-05T02:32:30.754+00:00 run 0 aa8959fd gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   158 (think 141) $0.0019 (total $0.179)  
+2026-12-05T02:32:33.626+00:00 run 0 a60434a4 gt=NOT_FASHION        pred=OUTFIT_STYLING     in  1,420 out   594 (think 575) $0.0033 (total $0.183)  
+2026-12-05T02:32:39.658+00:00 run 0 70e6b60c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,698 out   103 (think 87) $0.0017 (total $0.184)  
+2026-12-05T02:32:43.801+00:00 run 0 978f4fdd gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   103 (think 92) $0.0017 (total $0.186)  
+2026-12-05T02:32:46.690+00:00 run 0 bec3c4a2 gt=NOT_FASHION        pred=NOT_FASHION        in  1,320 out   388 (think 377) $0.0024 (total $0.188)  
+2026-12-05T02:32:52.109+00:00 run 0 96568967 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,698 out   198 (think 182) $0.0020 (total $0.190)  
+2026-12-05T02:32:56.209+00:00 run 0 24e5115c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out    99 (think 83) $0.0019 (total $0.192)  
+2026-12-05T02:33:00.130+00:00 run 0 7216dd41 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,446 out   237 (think 221) $0.0020 (total $0.194)  
+2026-12-05T02:33:03.905+00:00 run 0 c494b946 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out    96 (think 77) $0.0018 (total $0.196)  
+2026-12-05T02:33:07.385+00:00 run 0 4fca7da5 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,728 out   135 (think 125) $0.0018 (total $0.198)  
+2026-12-05T02:33:10.774+00:00 run 0 b6b260a0 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,501 out   142 (think 126) $0.0017 (total $0.200)  
+2026-12-05T02:33:13.701+00:00 run 0 ef77704d gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out    74 (think 58) $0.0017 (total $0.201)  
+2026-12-05T02:33:17.142+00:00 run 0 40ea8c7e gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out    96 (think 79) $0.0018 (total $0.203)  
+2026-12-05T02:33:20.152+00:00 run 0 bae553d0 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,503 out   137 (think 121) $0.0016 (total $0.205)  
+2026-12-05T02:33:23.929+00:00 run 0 b6b19aa1 gt=NOT_FASHION        pred=NOT_FASHION        in  1,860 out 1,260 (think 1,243) $0.0061 (total $0.211)  
+2026-12-05T02:33:36.434+00:00 run 0 fbc73bdf gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   243 (think 230) $0.0024 (total $0.213)  
+2026-12-05T02:33:40.732+00:00 run 0 e83f923f gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,502 out   235 (think 216) $0.0020 (total $0.215)  
+2026-12-05T02:33:44.121+00:00 run 0 1350b8aa gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   183 (think 166) $0.0020 (total $0.217)  
+2026-12-05T02:33:47.469+00:00 run 0 478e2636 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out    77 (think 61) $0.0017 (total $0.219)  
+2026-12-05T02:33:51.697+00:00 run 0 ff663fe2 gt=NOT_FASHION        pred=NOT_FASHION        in  1,413 out    79 (think 62) $0.0014 (total $0.220)  
+2026-12-05T02:33:54.429+00:00 run 0 12c17def gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   133 (think 116) $0.0020 (total $0.222)  
+2026-12-05T02:33:58.029+00:00 run 0 ebd71f8d gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out    80 (think 63) $0.0018 (total $0.224)  
+2026-12-05T02:34:02.341+00:00 run 0 54ed1237 gt=NOT_FASHION        pred=NOT_FASHION        in  1,509 out   156 (think 145) $0.0017 (total $0.226)  
+2026-12-05T02:34:05.619+00:00 run 0 d4845551 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,698 out   271 (think 252) $0.0023 (total $0.228)  
+2026-12-05T02:34:10.075+00:00 run 0 58568ce7 gt=OUTFIT_STYLING     pred=HAUL               in  1,978 out   712 (think 698) $0.0042 (total $0.232)  
+2026-12-05T02:34:17.868+00:00 run 0 1caee535 gt=SHOPPING_DISCOVERY pred=SHOPPING_DISCOVERY in  1,508 out   256 (think 239) $0.0021 (total $0.234)  
+2026-12-05T02:34:21.640+00:00 run 0 9af04689 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out   177 (think 161) $0.0021 (total $0.237)  
+2026-12-05T02:34:25.385+00:00 run 0 ae67753c gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   459 (think 442) $0.0032 (total $0.240)  
+2026-12-05T02:34:31.730+00:00 run 0 ce59601d gt=NOT_FASHION        pred=NOT_FASHION        in  1,412 out   199 (think 187) $0.0018 (total $0.242)  
+2026-12-05T02:34:34.956+00:00 run 0 c7d8f3fd gt=HAUL               pred=HAUL               in  1,698 out   258 (think 244) $0.0022 (total $0.244)  
+2026-12-05T02:34:38.930+00:00 run 0 40d6c560 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out    88 (think 71) $0.0018 (total $0.246)  
+2026-12-05T02:34:41.587+00:00 run 0 c17d11d9 gt=NOT_FASHION        pred=NOT_FASHION        in  1,420 out   144 (think 127) $0.0016 (total $0.247)  
+2026-12-05T02:34:45.571+00:00 run 0 f3ca0b8f gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   250 (think 233) $0.0022 (total $0.249)  
+2026-12-05T02:34:49.957+00:00 run 0 7efe7177 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   133 (think 117) $0.0020 (total $0.251)  
+2026-12-05T02:34:54.905+00:00 run 0 c871f1de gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,257 out   244 (think 225) $0.0019 (total $0.253)  
+2026-12-05T02:34:59.123+00:00 run 0 f0b7d162 gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   245 (think 228) $0.0022 (total $0.255)  
+2026-12-05T02:35:02.966+00:00 run 0 230a2e50 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   253 (think 237) $0.0024 (total $0.258)  
+2026-12-05T02:35:07.419+00:00 run 0 4c1005e3 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,499 out    71 (think 55) $0.0014 (total $0.259)  
+2026-12-05T02:35:09.725+00:00 run 0 7a4df105 gt=NOT_FASHION        pred=NOT_FASHION        in  1,790 out   224 (think 207) $0.0022 (total $0.261)  
+2026-12-05T02:35:13.560+00:00 run 0 5493bfac gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out    99 (think 82) $0.0018 (total $0.263)  
+2026-12-05T02:35:16.322+00:00 run 0 a461f907 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,446 out   230 (think 214) $0.0019 (total $0.265)  
+2026-12-05T02:35:19.815+00:00 run 0 bc4de4ef gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,884 out   108 (think 92) $0.0018 (total $0.267)  
+2026-12-05T02:35:22.859+00:00 run 0 e42d0320 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,698 out   262 (think 243) $0.0023 (total $0.269)  
+2026-12-05T02:35:26.781+00:00 run 0 b7317a75 gt=NOT_FASHION        pred=FASHION_COMMENTARY in  1,508 out   396 (think 378) $0.0026 (total $0.272)  
+2026-12-05T02:35:31.618+00:00 run 0 aabf61bf gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   260 (think 249) $0.0022 (total $0.274)  
+2026-12-05T02:35:36.719+00:00 run 0 bd61d4c7 gt=SHOPPING_DISCOVERY pred=OUTFIT_STYLING     in  1,698 out   480 (think 461) $0.0031 (total $0.277)  
+2026-12-05T02:35:43.697+00:00 run 0 6e352004 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,320 out   296 (think 277) $0.0021 (total $0.279)  
+2026-12-05T02:35:48.495+00:00 run 0 9140175f gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,772 out   167 (think 151) $0.0020 (total $0.281)  
+2026-12-05T02:35:51.564+00:00 run 0 4dbc027f gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   190 (think 173) $0.0022 (total $0.283)  
+2026-12-05T02:35:55.067+00:00 run 0 2f8cb05c gt=OUTFIT_STYLING     pred=RUNWAYS_EVENTS     in  1,420 out   409 (think 393) $0.0026 (total $0.286)  
+2026-12-05T02:36:00.507+00:00 run 0 ca764794 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   146 (think 134) $0.0020 (total $0.288)  
+2026-12-05T02:36:03.785+00:00 run 0 9f7c9918 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   143 (think 132) $0.0020 (total $0.290)  
+2026-12-05T02:36:07.132+00:00 run 0 28a9f9f1 gt=NOT_FASHION        pred=NOT_FASHION        in  1,383 out   534 (think 517) $0.0030 (total $0.293)  
+2026-12-05T02:36:12.997+00:00 run 0 f2abdb1d gt=NOT_FASHION        pred=NOT_FASHION        in  1,855 out   362 (think 345) $0.0027 (total $0.296)  
+2026-12-05T02:36:17.881+00:00 run 0 1014a44b gt=NOT_FASHION        pred=FASHION_COMMENTARY in  1,948 out   506 (think 488) $0.0034 (total $0.299)  
+2026-12-05T02:36:23.170+00:00 run 0 353d34c1 gt=NOT_FASHION        pred=NOT_FASHION        in  1,507 out    94 (think 77) $0.0015 (total $0.301)  
+2026-12-05T02:36:26.026+00:00 run 0 493d580d gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,877 out   101 (think 82) $0.0018 (total $0.303)  
+2026-12-05T02:36:28.928+00:00 run 0 cbecff83 gt=SHOPPING_DISCOVERY pred=RUNWAYS_EVENTS     in  1,698 out   335 (think 319) $0.0025 (total $0.305)  
+2026-12-05T02:36:33.759+00:00 run 0 40b3dad7 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,257 out   269 (think 256) $0.0020 (total $0.307)  
+2026-12-05T02:36:37.682+00:00 run 0 fd315460 gt=NOT_FASHION        pred=NOT_FASHION        in  1,572 out    84 (think 67) $0.0015 (total $0.308)  
+2026-12-05T02:36:40.550+00:00 run 0 ddb22926 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  1,978 out   104 (think 86) $0.0019 (total $0.310)  
+2026-12-05T02:36:43.735+00:00 run 0 8a9856c5 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,674 out    61 (think 45) $0.0015 (total $0.312)  
+2026-12-05T02:36:46.407+00:00 run 0 da2941c7 gt=NOT_FASHION        pred=OUTFIT_STYLING     in  1,698 out   238 (think 219) $0.0022 (total $0.314)  
+2026-12-05T02:36:51.431+00:00 run 0 1378ac98 gt=RUNWAYS_EVENTS     pred=FASHION_COMMENTARY in  1,978 out   980 (think 962) $0.0052 (total $0.319)  
+2026-12-05T02:37:01.611+00:00 run 0 7e40c791 gt=NOT_FASHION        pred=NOT_FASHION        in  1,244 out    52 (think 35) $0.0011 (total $0.320)  
+2026-12-05T02:37:04.007+00:00 run 0 b554d808 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out   110 (think 94) $0.0019 (total $0.322)  
+2026-12-05T02:37:08.720+00:00 run 0 c5ea5662 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   112 (think 95) $0.0019 (total $0.324)  
+2026-12-05T02:37:12.679+00:00 run 0 b6e690c4 gt=NOT_FASHION        pred=NOT_FASHION        in  1,509 out   146 (think 134) $0.0017 (total $0.326)  
+2026-12-05T02:37:19.731+00:00 run 0 d688f190 gt=NOT_FASHION        pred=OUTFIT_STYLING     in  1,948 out   737 (think 718) $0.0042 (total $0.330)  
+2026-12-05T02:37:27.098+00:00 run 0 5c74ec3f gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,948 out   233 (think 214) $0.0023 (total $0.332)  
+2026-12-05T02:37:31.571+00:00 run 0 f8802973 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,503 out   205 (think 189) $0.0019 (total $0.334)  
+2026-12-05T02:37:34.880+00:00 run 0 01e1f81b gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out    86 (think 74) $0.0018 (total $0.336)  
+2026-12-05T02:37:38.266+00:00 run 0 ee6e9efd gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,698 out   142 (think 132) $0.0018 (total $0.338)  
+2026-12-05T02:37:41.535+00:00 run 0 3803d4df gt=NOT_FASHION        pred=NOT_FASHION        in  1,320 out   202 (think 191) $0.0017 (total $0.340)  
+2026-12-05T02:37:44.407+00:00 run 0 de50c57f gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out    81 (think 64) $0.0016 (total $0.341)  
+2026-12-05T02:37:47.773+00:00 run 0 656af346 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   185 (think 168) $0.0022 (total $0.343)  
+2026-12-05T02:37:53.039+00:00 run 0 7860f8bd gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,584 out   128 (think 112) $0.0017 (total $0.345)  
+2026-12-05T02:37:56.639+00:00 run 0 5032c38a gt=NOT_FASHION        pred=NOT_FASHION        in  1,635 out    84 (think 67) $0.0015 (total $0.347)  
+2026-12-05T02:37:59.028+00:00 run 0 7105793c gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out    96 (think 79) $0.0018 (total $0.348)  
+2026-12-05T02:38:02.098+00:00 run 0 b9a29671 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,684 out   211 (think 195) $0.0021 (total $0.350)  
+2026-12-05T02:38:05.906+00:00 run 0 82df28ae gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   171 (think 152) $0.0021 (total $0.353)  
+2026-12-05T02:38:09.979+00:00 run 0 a0f2b21f gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   221 (think 204) $0.0023 (total $0.355)  
+2026-12-05T02:38:14.281+00:00 run 0 0229d9bc gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,596 out   145 (think 126) $0.0017 (total $0.357)  
+2026-12-05T02:38:17.239+00:00 run 0 abeda9e0 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out   114 (think 98) $0.0019 (total $0.358)  
+2026-12-05T02:38:20.935+00:00 run 0 b8d3a085 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   231 (think 212) $0.0023 (total $0.361)  
+2026-12-05T02:38:25.739+00:00 run 0 a0b0b596 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,446 out   200 (think 184) $0.0018 (total $0.363)  
+2026-12-05T02:38:29.150+00:00 run 0 85eaf4ff gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   192 (think 173) $0.0022 (total $0.365)  
+2026-12-05T02:38:33.391+00:00 run 0 bd45519f gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   181 (think 164) $0.0021 (total $0.367)  
+2026-12-05T02:38:37.343+00:00 run 0 f86a15e4 gt=NOT_FASHION        pred=OUTFIT_STYLING     in  1,266 out   243 (think 230) $0.0019 (total $0.369)  
+2026-12-05T02:38:41.391+00:00 run 0 57a53bb6 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,978 out   403 (think 387) $0.0030 (total $0.372)  
+2026-12-05T02:38:46.249+00:00 run 0 e348edd6 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   126 (think 107) $0.0020 (total $0.374)  
+2026-12-05T02:38:49.878+00:00 run 0 47dc57e6 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,257 out   184 (think 171) $0.0016 (total $0.375)  
+2026-12-05T02:38:53.622+00:00 run 0 f5cbb7a0 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,635 out   168 (think 149) $0.0019 (total $0.377)  
+2026-12-05T02:38:57.123+00:00 run 0 f2bf4cc8 gt=HAUL               pred=OUTFIT_STYLING     in  1,978 out   264 (think 245) $0.0025 (total $0.380)  
+2026-12-05T02:39:02.059+00:00 run 0 6beb0dc9 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,320 out   274 (think 255) $0.0020 (total $0.382)  
+2026-12-05T02:39:05.164+00:00 run 0 d0e510be gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out    69 (think 52) $0.0017 (total $0.384)  
+2026-12-05T02:39:07.578+00:00 run 0 4a034868 gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   133 (think 116) $0.0018 (total $0.385)  
+2026-12-05T02:39:10.666+00:00 run 0 291d57e2 gt=NOT_FASHION        pred=NOT_FASHION        in  1,509 out    91 (think 74) $0.0015 (total $0.387)  
+2026-12-05T02:39:13.527+00:00 run 0 a172a3ba gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   321 (think 309) $0.0027 (total $0.389)  
+2026-12-05T02:39:17.923+00:00 run 0 36e0b143 gt=NOT_FASHION        pred=FASHION_COMMENTARY in  1,948 out   605 (think 587) $0.0037 (total $0.393)  
+2026-12-05T02:39:23.878+00:00 run 0 7ac27b82 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,414 out   134 (think 118) $0.0016 (total $0.395)  
+2026-12-05T02:39:26.503+00:00 run 0 d6c5ceca gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out    65 (think 49) $0.0017 (total $0.396)  
+2026-12-05T02:39:30.399+00:00 run 0 09e366f6 gt=NOT_FASHION        pred=FASHION_COMMENTARY in  1,978 out   170 (think 152) $0.0021 (total $0.399)  
+2026-12-05T02:39:34.249+00:00 run 0 94319309 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,383 out    81 (think 67) $0.0013 (total $0.400)  
+2026-12-05T02:39:36.995+00:00 run 0 c17714ec gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   259 (think 242) $0.0024 (total $0.402)  
+2026-12-05T02:39:41.501+00:00 run 0 bea77840 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,698 out   129 (think 110) $0.0018 (total $0.404)  
+2026-12-05T02:39:44.479+00:00 run 0 0866dcaf gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,614 out   226 (think 215) $0.0021 (total $0.406)  
+2026-12-05T02:39:48.107+00:00 run 0 47c644eb gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,976 out   196 (think 180) $0.0022 (total $0.408)  
+2026-12-05T02:39:52.109+00:00 run 0 931517c1 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   148 (think 131) $0.0020 (total $0.410)  
+2026-12-05T02:39:56.427+00:00 run 0 591643b2 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,446 out   347 (think 334) $0.0024 (total $0.413)  
+2026-12-05T02:40:01.362+00:00 run 0 88074b61 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,887 out   234 (think 218) $0.0023 (total $0.415)  
+2026-12-05T02:40:05.285+00:00 run 0 1506631b gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   128 (think 111) $0.0020 (total $0.417)  
+2026-12-05T02:40:08.994+00:00 run 0 4e66c028 gt=OUTFIT_STYLING     pred=RUNWAYS_EVENTS     in  1,508 out   299 (think 283) $0.0023 (total $0.419)  
+2026-12-05T02:40:13.603+00:00 run 0 484917ce gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   279 (think 260) $0.0025 (total $0.422)  
+2026-12-05T02:40:18.892+00:00 run 0 1b81b951 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   151 (think 134) $0.0020 (total $0.424)  
+2026-12-05T02:40:22.413+00:00 run 0 89e4fe10 gt=NOT_FASHION        pred=NOT_FASHION        in  1,383 out   116 (think 105) $0.0015 (total $0.425)  
+2026-12-05T02:40:25.247+00:00 run 0 fa0b2fe8 gt=NOT_FASHION        pred=OUTFIT_STYLING     in  1,572 out   335 (think 316) $0.0024 (total $0.428)  
+2026-12-05T02:40:29.577+00:00 run 0 19cfb17b gt=SHOPPING_DISCOVERY pred=RUNWAYS_EVENTS     in  1,978 out   269 (think 253) $0.0025 (total $0.430)  
+2026-12-05T02:40:33.846+00:00 run 0 ccd74509 gt=NOT_FASHION        pred=NOT_FASHION        in  1,509 out    70 (think 53) $0.0014 (total $0.432)  
+2026-12-05T02:40:36.421+00:00 run 0 62fecfc0 gt=NOT_FASHION        pred=NOT_FASHION        in  1,635 out   126 (think 114) $0.0017 (total $0.433)  
+2026-12-05T02:40:39.311+00:00 run 0 3769d231 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out   110 (think 100) $0.0019 (total $0.435)  
+2026-12-05T02:40:42.043+00:00 run 0 b03f68eb gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,523 out   662 (think 643) $0.0036 (total $0.439)  
+2026-12-05T02:40:49.810+00:00 run 0 ed0d325c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,763 out   198 (think 187) $0.0021 (total $0.441)  
+2026-12-05T02:40:53.812+00:00 run 0 585cdf7c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out    98 (think 82) $0.0019 (total $0.443)  
+2026-12-05T02:40:56.433+00:00 run 0 59173d69 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,678 out   139 (think 123) $0.0018 (total $0.445)  
+2026-12-05T02:40:59.990+00:00 run 0 da868042 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   108 (think 91) $0.0019 (total $0.446)  
+2026-12-05T02:41:03.926+00:00 run 0 6975983f gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   236 (think 219) $0.0024 (total $0.449)  
+2026-12-05T02:41:08.069+00:00 run 0 42190966 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,705 out   100 (think 81) $0.0017 (total $0.450)  
+2026-12-05T02:41:11.356+00:00 run 0 ca9c0e39 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   140 (think 124) $0.0020 (total $0.452)  
+2026-12-05T02:41:14.346+00:00 run 0 91d33ab2 gt=NOT_FASHION        pred=FASHION_COMMENTARY in  1,948 out   500 (think 482) $0.0033 (total $0.456)  
+2026-12-05T02:41:19.287+00:00 run 0 88d3e650 gt=NOT_FASHION        pred=NOT_FASHION        in  1,446 out    95 (think 78) $0.0014 (total $0.457)  
+2026-12-05T02:41:22.309+00:00 run 0 c229ef3d gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   123 (think 106) $0.0019 (total $0.459)  
+2026-12-05T02:41:24.919+00:00 run 0 c226f2c6 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   178 (think 162) $0.0022 (total $0.461)  
+2026-12-05T02:41:29.090+00:00 run 0 ee8bd34f gt=NOT_FASHION        pred=NOT_FASHION        in  1,509 out    91 (think 80) $0.0015 (total $0.463)  
+2026-12-05T02:41:32.231+00:00 run 0 051607f9 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   194 (think 175) $0.0022 (total $0.465)  
+2026-12-05T02:41:35.879+00:00 run 0 35470756 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   115 (think 98) $0.0019 (total $0.467)  
+2026-12-05T02:41:39.260+00:00 run 0 2e201e98 gt=NOT_FASHION        pred=NOT_FASHION        in  1,409 out    88 (think 76) $0.0014 (total $0.468)  
+2026-12-05T02:41:41.948+00:00 run 0 793b6a5c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   262 (think 252) $0.0025 (total $0.471)  
+2026-12-05T02:41:46.675+00:00 run 0 138d256d gt=NOT_FASHION        pred=NOT_FASHION        in  1,509 out   125 (think 108) $0.0016 (total $0.472)  
+2026-12-05T02:41:49.850+00:00 run 0 9e3a7813 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out   109 (think 99) $0.0019 (total $0.474)  
+2026-12-05T02:41:52.919+00:00 run 0 0947ca16 gt=NOT_FASHION        pred=NOT_FASHION        in  1,236 out   273 (think 262) $0.0020 (total $0.476)  
+2026-12-05T02:41:56.459+00:00 run 0 7d93aecb gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out    79 (think 63) $0.0018 (total $0.478)  
+2026-12-05T02:41:59.203+00:00 run 0 c887203c gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,446 out   511 (think 495) $0.0030 (total $0.481)  
+2026-12-05T02:42:04.877+00:00 run 0 7bccaa70 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,978 out   288 (think 272) $0.0026 (total $0.484)  
+2026-12-05T02:42:09.311+00:00 run 0 2634b352 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,412 out   511 (think 495) $0.0030 (total $0.487)  
+2026-12-05T02:42:15.415+00:00 run 0 0fa0dd08 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out    90 (think 74) $0.0018 (total $0.488)  
+2026-12-05T02:42:19.359+00:00 run 0 3d3d9caa gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,509 out   219 (think 208) $0.0020 (total $0.490)  
+2026-12-05T02:42:22.796+00:00 run 0 37ce2063 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   154 (think 137) $0.0021 (total $0.492)  
+2026-12-05T02:42:26.639+00:00 run 0 539c61b8 gt=NOT_FASHION        pred=NOT_FASHION        in  1,383 out   104 (think 87) $0.0014 (total $0.494)  
+2026-12-05T02:42:29.476+00:00 run 0 d963feb2 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out   115 (think 99) $0.0019 (total $0.496)  
+2026-12-05T02:42:32.896+00:00 run 0 3f2df304 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,674 out   237 (think 221) $0.0021 (total $0.498)  
+2026-12-05T02:42:36.775+00:00 run 0 d5153542 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   100 (think 83) $0.0019 (total $0.500)  
+2026-12-05T02:42:39.735+00:00 run 0 6517d2c1 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,704 out   203 (think 187) $0.0020 (total $0.502)  
+2026-12-05T02:42:43.407+00:00 run 0 12df270e gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out   107 (think 90) $0.0017 (total $0.503)  
+2026-12-05T02:42:47.013+00:00 run 0 d5a72fd4 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,501 out    78 (think 62) $0.0014 (total $0.505)  
+2026-12-05T02:42:50.167+00:00 run 0 4dec30ba gt=SHOPPING_DISCOVERY pred=SHOPPING_DISCOVERY in  1,978 out   233 (think 216) $0.0024 (total $0.507)  
+2026-12-05T02:42:54.431+00:00 run 0 6df1a113 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,508 out    97 (think 81) $0.0015 (total $0.509)  
+2026-12-05T02:42:56.962+00:00 run 0 b6dc5ba8 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   153 (think 134) $0.0021 (total $0.511)  
+2026-12-05T02:43:00.174+00:00 run 0 60d5bd0e gt=SHOPPING_DISCOVERY pred=SHOPPING_DISCOVERY in  1,194 out   271 (think 259) $0.0019 (total $0.513)  
+2026-12-05T02:43:03.587+00:00 run 0 3bbb4833 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   104 (think 87) $0.0019 (total $0.514)  
+2026-12-05T02:43:06.611+00:00 run 0 59ed2d55 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,420 out    57 (think 41) $0.0013 (total $0.516)  
+2026-12-05T02:43:09.033+00:00 run 0 c803a069 gt=NOT_FASHION        pred=NOT_FASHION        in  1,918 out    97 (think 85) $0.0018 (total $0.518)  
+2026-12-05T02:43:12.360+00:00 run 0 75a291aa gt=NOT_FASHION        pred=NOT_FASHION        in  1,383 out   207 (think 190) $0.0018 (total $0.519)  
+2026-12-05T02:43:15.965+00:00 run 0 59558129 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:17.206+00:00 run 0 dd8037ac gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:17.796+00:00 run 0 9668c5f9 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:18.555+00:00 run 0 871f036e gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:18.950+00:00 run 0 340abb38 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:19.819+00:00 run 0 1b500526 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:20.270+00:00 run 0 1c6f8fdd gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:20.967+00:00 run 0 d2582864 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:21.679+00:00 run 0 986ffd3d gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:22.353+00:00 run 0 84dff7ec gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:23.092+00:00 run 0 9d179588 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:24.406+00:00 run 0 99b51afc gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:24.744+00:00 run 0 afbe0322 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:25.178+00:00 run 0 0fa01d59 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:25.811+00:00 run 0 22439b31 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:26.352+00:00 run 0 1365d7d3 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:27.898+00:00 run 0 aa8ba9d7 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:28.336+00:00 run 0 943ed3c8 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:28.671+00:00 run 0 314dd0b7 gt=FASHION_COMMENTARY pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:29.326+00:00 run 0 7efb6e11 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:29.743+00:00 run 0 683d20b1 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:30.498+00:00 run 0 6de51b2d gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:31.330+00:00 run 0 d4309d0f gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:32.078+00:00 run 0 211b6c99 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:32.815+00:00 run 0 83739b6f gt=SHOPPING_DISCOVERY pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:33.598+00:00 run 0 46a04b2b gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:34.273+00:00 run 0 63311369 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:35.010+00:00 run 0 9eac9762 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:36.287+00:00 run 0 5a4cbe6d gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:36.701+00:00 run 0 0e1889ea gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:37.448+00:00 run 0 b6e06b31 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:38.176+00:00 run 0 c4ce8ae8 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:38.931+00:00 run 0 23f77487 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:39.894+00:00 run 0 0d1c9b4f gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:40.391+00:00 run 0 d90ad876 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.519)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:43:41.386+00:00 run 0 0c43a4c7 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out    69 (think 52) $0.0017 (total $0.521)  
+2026-12-05T02:43:44.795+00:00 run 0 59dcbe72 gt=SHOPPING_DISCOVERY pred=None               no usage $0.0000 (total $0.521)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/59dcbe728fe0459c9b6a610aeea0778b.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/59dcbe728fe0459c9b6a610aeea0778b.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:43:56.717+00:00 run 0 968dec57 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.521)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/968dec57d9204cadb44efb5a0d3275a8.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/968dec57d9204cadb44efb5a0d3275a8.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:44:13.630+00:00 run 0 875dd52a gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.521)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/875dd52a72144681a60db9910723889a.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/875dd52a72144681a60db9910723889a.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:44:22.788+00:00 run 0 a4e40d4d gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.521)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/a4e40d4dff204bf69133728f9f6cc730.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/a4e40d4dff204bf69133728f9f6cc730.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:44:33.571+00:00 run 0 be06332b gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.521)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/be06332b27ba405089d124c093b19a34.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/be06332b27ba405089d124c093b19a34.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:44:45.400+00:00 run 0 c0055dd1 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.521)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/c0055dd1426041ceb454f25232d4749c.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/c0055dd1426041ceb454f25232d4749c.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:44:58.008+00:00 run 0 7269d2e7 gt=FASHION_COMMENTARY pred=None               no usage $0.0000 (total $0.521)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/7269d2e75e894753aebe0f2508be8438.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/7269d2e75e894753aebe0f2508be8438.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:45:05.734+00:00 run 0 c1ae319f gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.521)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/c1ae319f52744c549f394e71f3eac826.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/c1ae319f52744c549f394e71f3eac826.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:45:18.589+00:00 run 0 188390db gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   210 (think 194) $0.0023 (total $0.523)  
+2026-12-05T02:45:34.231+00:00 run 0 801119d4 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.523)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/801119d42d68494aa65b671d11eee68e.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/801119d42d68494aa65b671d11eee68e.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:45:46.016+00:00 run 0 e2d374dd gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.523)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/e2d374ddac424c7fa917ec8f965ec23d.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/e2d374ddac424c7fa917ec8f965ec23d.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:46:01.070+00:00 run 0 52ee74c9 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.523)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/52ee74c92da849059be48233bd359d46.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/52ee74c92da849059be48233bd359d46.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:46:12.814+00:00 run 0 cb397ffc gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.523)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/cb397ffc445640e8930cdd2effd9b85f.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/cb397ffc445640e8930cdd2effd9b85f.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:46:27.520+00:00 run 0 b340b902 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.523)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/b340b9028c844f9db543b85a1e47fd01.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/b340b9028c844f9db543b85a1e47fd01.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:46:41.689+00:00 run 0 e4e9ffa6 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.523)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/e4e9ffa619664085963c16414c3eafb4.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/e4e9ffa619664085963c16414c3eafb4.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:46:48.839+00:00 run 0 91a001b4 gt=SHOPPING_DISCOVERY pred=None               no usage $0.0000 (total $0.523)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'start_offset is at or after the end of the media.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T02:46:58.843+00:00 run 0 d03d40c1 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.523)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/d03d40c16b394c2f853b380902c963fe.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/d03d40c16b394c2f853b380902c963fe.tmp.mp4']' returned non-zero exit status 254.
+2026-12-05T02:47:07.898+00:00 run 0 63854bde gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.523)  CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-t', '10', '-i', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips/63854bdea33c4f9ab7825b897c45b188.mp4', '-c:a', 'aac', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', '/home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/secrets/clips_media/t10_x1_audio/63854bdea33c4f9ab7825b897c45b188.tmp.mp4']' returned non-zero exit status 254.
+
+=== 2026-12-05T03:32:13.291+00:00 | score, 1 run(s), 300 clips | gemini_lean_so8 (SO8) | git 900e0d0+dirty(a2b1c9ad) | /home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/bench/run.py score --exp pareto-test --config L4,L6,L9,R4,R6,T9,SO8,SF8,SF11 --runs 1
+    dirty files: bench/configs/_decision_common.py, bench/pareto_plot.py
+    versions: {'google-genai': '3.7.0', 'google-cloud-videointelligence': '2.21.0', 'google-cloud-storage': '3.17.3'} | frozen sha256 bc57356de5ad
+2026-12-05T03:32:13.295+00:00 run 0 59558129 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:15.165+00:00 run 0 dd8037ac gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:15.452+00:00 run 0 9668c5f9 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:15.973+00:00 run 0 871f036e gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:16.253+00:00 run 0 340abb38 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:16.918+00:00 run 0 1b500526 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:17.230+00:00 run 0 1c6f8fdd gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:17.889+00:00 run 0 d2582864 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:18.375+00:00 run 0 986ffd3d gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:18.955+00:00 run 0 84dff7ec gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:19.484+00:00 run 0 9d179588 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:20.348+00:00 run 0 99b51afc gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:20.597+00:00 run 0 afbe0322 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:20.895+00:00 run 0 0fa01d59 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:21.384+00:00 run 0 22439b31 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:21.826+00:00 run 0 1365d7d3 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:22.694+00:00 run 0 aa8ba9d7 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:23.069+00:00 run 0 943ed3c8 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:23.380+00:00 run 0 314dd0b7 gt=FASHION_COMMENTARY pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:23.872+00:00 run 0 7efb6e11 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:24.073+00:00 run 0 683d20b1 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:24.662+00:00 run 0 6de51b2d gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:25.241+00:00 run 0 d4309d0f gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:25.706+00:00 run 0 211b6c99 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:26.327+00:00 run 0 83739b6f gt=SHOPPING_DISCOVERY pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:26.908+00:00 run 0 46a04b2b gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:27.485+00:00 run 0 63311369 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:27.856+00:00 run 0 9eac9762 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:28.549+00:00 run 0 5a4cbe6d gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:28.874+00:00 run 0 0e1889ea gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:29.299+00:00 run 0 b6e06b31 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:29.846+00:00 run 0 c4ce8ae8 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:30.496+00:00 run 0 23f77487 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:31.072+00:00 run 0 0d1c9b4f gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:31.387+00:00 run 0 d90ad876 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:32.066+00:00 run 0 59dcbe72 gt=SHOPPING_DISCOVERY pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:32.446+00:00 run 0 968dec57 gt=OUTFIT_STYLING     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:33.036+00:00 run 0 875dd52a gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:33.562+00:00 run 0 a4e40d4d gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:34.183+00:00 run 0 be06332b gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:34.634+00:00 run 0 c0055dd1 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:35.292+00:00 run 0 7269d2e7 gt=FASHION_COMMENTARY pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:35.865+00:00 run 0 c1ae319f gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:36.523+00:00 run 0 801119d4 gt=RUNWAYS_EVENTS     pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:37.104+00:00 run 0 e2d374dd gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:37.498+00:00 run 0 52ee74c9 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:37.825+00:00 run 0 cb397ffc gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:38.280+00:00 run 0 b340b902 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:39.005+00:00 run 0 e4e9ffa6 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The provided file is malformed or corrupted and could not be decoded.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:39.344+00:00 run 0 91a001b4 gt=SHOPPING_DISCOVERY pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:39.895+00:00 run 0 d03d40c1 gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+2026-12-05T03:32:40.346+00:00 run 0 63854bde gt=NOT_FASHION        pred=None               no usage $0.0000 (total $0.000)  ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+
+=== 2026-12-05T05:08:49.642+00:00 | score, 1 run(s), 300 clips | gemini_lean_so8 (SO8) | git 900e0d0+dirty(a2b1c9ad) | /home/claude/work/inditex/.claude/worktrees/bridge-cse_017219hCGru5DrgoTmBPfkqC/bench/run.py score --exp pareto-test --config L4,L6,L9,R4,R6,R9,T6,T9,SO8,SF8 --runs 1
+    dirty files: bench/configs/_decision_common.py, bench/pareto_plot.py
+    versions: {'google-genai': '3.7.0', 'google-cloud-videointelligence': '2.21.0', 'google-cloud-storage': '3.17.3'} | frozen sha256 bc57356de5ad
+2026-12-05T05:08:49.645+00:00 run 0 59558129 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   152 (think 136) $0.0021 (total $0.002)  
+2026-12-05T05:08:55.006+00:00 run 0 dd8037ac gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   187 (think 170) $0.0022 (total $0.004)  
+2026-12-05T05:08:59.272+00:00 run 0 9668c5f9 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   253 (think 237) $0.0024 (total $0.007)  
+2026-12-05T05:09:03.454+00:00 run 0 871f036e gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   205 (think 188) $0.0023 (total $0.009)  
+2026-12-05T05:09:07.360+00:00 run 0 340abb38 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   155 (think 138) $0.0021 (total $0.011)  
+2026-12-05T05:09:11.962+00:00 run 0 1b500526 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out    90 (think 73) $0.0018 (total $0.013)  
+2026-12-05T05:09:15.875+00:00 run 0 1c6f8fdd gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,948 out   313 (think 294) $0.0026 (total $0.015)  
+2026-12-05T05:09:20.571+00:00 run 0 d2582864 gt=OUTFIT_STYLING     pred=RUNWAYS_EVENTS     in  1,978 out 1,703 (think 1,687) $0.0079 (total $0.023)  
+2026-12-05T05:09:35.725+00:00 run 0 986ffd3d gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,948 out   183 (think 164) $0.0021 (total $0.025)  
+2026-12-05T05:09:39.144+00:00 run 0 84dff7ec gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   241 (think 224) $0.0024 (total $0.028)  
+2026-12-05T05:09:42.726+00:00 run 0 9d179588 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   299 (think 280) $0.0026 (total $0.030)  
+2026-12-05T05:09:47.721+00:00 run 0 99b51afc gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   116 (think 99) $0.0019 (total $0.032)  
+2026-12-05T05:09:50.569+00:00 run 0 afbe0322 gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out    82 (think 65) $0.0016 (total $0.034)  
+2026-12-05T05:09:53.773+00:00 run 0 0fa01d59 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out    62 (think 46) $0.0017 (total $0.036)  
+2026-12-05T05:09:56.632+00:00 run 0 22439b31 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   165 (think 148) $0.0021 (total $0.038)  
+2026-12-05T05:10:00.175+00:00 run 0 1365d7d3 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out    79 (think 62) $0.0018 (total $0.040)  
+2026-12-05T05:10:03.358+00:00 run 0 aa8ba9d7 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,948 out   150 (think 136) $0.0020 (total $0.042)  
+2026-12-05T05:10:07.215+00:00 run 0 943ed3c8 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   118 (think 101) $0.0019 (total $0.043)  
+2026-12-05T05:10:09.888+00:00 run 0 314dd0b7 gt=FASHION_COMMENTARY pred=OUTFIT_STYLING     in  1,948 out   240 (think 221) $0.0024 (total $0.046)  
+2026-12-05T05:10:14.298+00:00 run 0 7efb6e11 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   101 (think 84) $0.0018 (total $0.048)  
+2026-12-05T05:10:18.769+00:00 run 0 683d20b1 gt=NOT_FASHION        pred=OUTFIT_STYLING     in  1,948 out   250 (think 231) $0.0024 (total $0.050)  
+2026-12-05T05:10:22.578+00:00 run 0 6de51b2d gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,698 out    50 (think 34) $0.0015 (total $0.051)  
+2026-12-05T05:10:25.293+00:00 run 0 d4309d0f gt=OUTFIT_STYLING     pred=NOT_FASHION        in  1,978 out   122 (think 105) $0.0019 (total $0.053)  
+2026-12-05T05:10:28.582+00:00 run 0 211b6c99 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   225 (think 206) $0.0023 (total $0.056)  
+2026-12-05T05:10:32.737+00:00 run 0 83739b6f gt=SHOPPING_DISCOVERY pred=RUNWAYS_EVENTS     in  1,978 out   220 (think 204) $0.0023 (total $0.058)  
+2026-12-05T05:10:36.063+00:00 run 0 46a04b2b gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,698 out   150 (think 134) $0.0018 (total $0.060)  
+2026-12-05T05:10:39.415+00:00 run 0 63311369 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   132 (think 116) $0.0020 (total $0.062)  
+2026-12-05T05:10:42.969+00:00 run 0 9eac9762 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,978 out   254 (think 238) $0.0024 (total $0.064)  
+2026-12-05T05:10:47.107+00:00 run 0 5a4cbe6d gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out    80 (think 63) $0.0016 (total $0.066)  
+2026-12-05T05:10:49.260+00:00 run 0 0e1889ea gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out    99 (think 80) $0.0019 (total $0.068)  
+2026-12-05T05:10:53.002+00:00 run 0 b6e06b31 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   125 (think 108) $0.0020 (total $0.070)  
+2026-12-05T05:10:55.969+00:00 run 0 c4ce8ae8 gt=NOT_FASHION        pred=NOT_FASHION        in  1,698 out    75 (think 64) $0.0016 (total $0.071)  
+2026-12-05T05:10:58.502+00:00 run 0 23f77487 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   232 (think 215) $0.0023 (total $0.074)  
+2026-12-05T05:11:02.830+00:00 run 0 0d1c9b4f gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,698 out   218 (think 199) $0.0021 (total $0.076)  
+2026-12-05T05:11:06.535+00:00 run 0 d90ad876 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,978 out   154 (think 138) $0.0021 (total $0.078)  
+2026-12-05T05:11:10.074+00:00 run 0 0c43a4c7 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out    54 (think 37) $0.0017 (total $0.079)  
+2026-12-05T05:11:12.965+00:00 run 0 59dcbe72 gt=SHOPPING_DISCOVERY pred=RUNWAYS_EVENTS     in  1,978 out   292 (think 276) $0.0026 (total $0.082)  
+2026-12-05T05:11:17.424+00:00 run 0 968dec57 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     in  1,978 out   219 (think 200) $0.0023 (total $0.084)  
+2026-12-05T05:11:21.880+00:00 run 0 875dd52a gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   918 (think 901) $0.0049 (total $0.089)  
+2026-12-05T05:11:30.244+00:00 run 0 a4e40d4d gt=NOT_FASHION        pred=FASHION_COMMENTARY in  1,978 out    98 (think 80) $0.0019 (total $0.091)  
+2026-12-05T05:11:33.238+00:00 run 0 be06332b gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   109 (think 92) $0.0019 (total $0.093)  
+2026-12-05T05:11:36.226+00:00 run 0 c0055dd1 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   133 (think 116) $0.0020 (total $0.095)  
+2026-12-05T05:11:39.584+00:00 run 0 7269d2e7 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY in  1,978 out   205 (think 187) $0.0023 (total $0.097)  
+2026-12-05T05:11:42.993+00:00 run 0 c1ae319f gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,978 out   598 (think 582) $0.0037 (total $0.101)  
+2026-12-05T05:11:49.640+00:00 run 0 801119d4 gt=RUNWAYS_EVENTS     pred=RUNWAYS_EVENTS     in  1,948 out   205 (think 189) $0.0022 (total $0.103)  
+2026-12-05T05:11:52.637+00:00 run 0 e2d374dd gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out    74 (think 57) $0.0018 (total $0.105)  
+2026-12-05T05:11:55.689+00:00 run 0 52ee74c9 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,948 out   275 (think 259) $0.0025 (total $0.107)  
+2026-12-05T05:11:59.538+00:00 run 0 cb397ffc gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out    88 (think 71) $0.0018 (total $0.109)  
+2026-12-05T05:12:03.463+00:00 run 0 b340b902 gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,978 out   974 (think 958) $0.0051 (total $0.114)  
+2026-12-05T05:12:12.297+00:00 run 0 e4e9ffa6 gt=NOT_FASHION        pred=NOT_FASHION        in  1,948 out   112 (think 95) $0.0019 (total $0.116)  
+2026-12-05T05:12:15.277+00:00 run 0 91a001b4 gt=SHOPPING_DISCOVERY pred=RUNWAYS_EVENTS     in  1,698 out   475 (think 459) $0.0031 (total $0.119)  
+2026-12-05T05:12:20.863+00:00 run 0 d03d40c1 gt=NOT_FASHION        pred=NOT_FASHION        in  1,978 out   112 (think 95) $0.0019 (total $0.121)  
+2026-12-05T05:12:23.237+00:00 run 0 63854bde gt=NOT_FASHION        pred=RUNWAYS_EVENTS     in  1,978 out   220 (think 204) $0.0023 (total $0.123)  

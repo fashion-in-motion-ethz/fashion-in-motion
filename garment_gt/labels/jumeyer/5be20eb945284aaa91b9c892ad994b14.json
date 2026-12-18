@@ -1,0 +1,274 @@
+{
+ "clip_id": "5be20eb945284aaa91b9c892ad994b14",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:04:37",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "HEELS",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "HEELS",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:DRAPED FRONT",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "VELVET",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "flower appliqué",
+      "The dress features large flower appliqués on the side."
+     ],
+     [
+      "draped detail",
+      "The dress has draped detailing around the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A30000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "DETAILS:QUILTED",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "Dior",
+    "model": "Lady Dior",
+    "candidate_tags": [
+     [
+      "cannage stitching",
+      "The bag features a quilted cannage pattern."
+     ],
+     [
+      "logo charms",
+      "The bag has metallic logo charms hanging from the handle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:KITTEN",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "VELVET",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bow detail",
+      "The shoes have a bow detail on the front strap."
+     ],
+     [
+      "velvet finish",
+      "The footwear has a soft velvet finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A30000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:CHOKER NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "crystal choker",
+      "The necklace is a choker style adorned with crystals."
+     ],
+     [
+      "statement piece",
+      "The necklace serves as a prominent statement piece."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:TENNIS BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "delicate chain",
+      "A delicate, thin bracelet worn on the wrist."
+     ],
+     [
+      "crystal embellishments",
+      "The bracelet is adorned with small crystals."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:STATEMENT RINGS",
+     "TYPE:RING"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large stone",
+      "A prominent ring featuring a large central stone or cluster."
+     ],
+     [
+      "sparkling finish",
+      "The ring has a sparkling, reflective finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

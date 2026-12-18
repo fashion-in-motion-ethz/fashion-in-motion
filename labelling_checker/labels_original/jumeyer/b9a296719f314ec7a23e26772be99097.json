@@ -1,0 +1,17 @@
+{
+ "clip_id": "b9a296719f314ec7a23e26772be99097",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T13:12:43",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "many people",
+ "keyframes": [],
+ "n_frames_available": 15,
+ "sampling_fps": 2,
+ "notes": "protagonists are barely visible and the main intent is not to show their outfits"
+}

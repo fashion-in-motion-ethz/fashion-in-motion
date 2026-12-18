@@ -1,0 +1,17 @@
+{
+ "clip_id": "736135eb7cca44f2855e65e63e0c2a44",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:42:29",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 7,
+ "sampling_fps": 2,
+ "notes": "dog and food text"
+}

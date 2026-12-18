@@ -1,0 +1,21 @@
+{
+ "clip_id": "943ed3c8a17340d9942bde59bbd65829",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:42:22",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 33,
+ "sampling_fps": 2,
+ "notes": "Vogue Portugal TV and film news",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:04:51",
+ "check_note": "",
+ "changed": []
+}

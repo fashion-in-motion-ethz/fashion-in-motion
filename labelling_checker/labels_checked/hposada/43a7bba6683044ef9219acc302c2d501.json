@@ -1,0 +1,21 @@
+{
+ "clip_id": "43a7bba6683044ef9219acc302c2d501",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:33:16",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "we dont knwo what kind of event this is, also knowing the garemtns to track is complicated",
+ "keyframes": [],
+ "n_frames_available": 16,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:33:16",
+ "check_note": "",
+ "changed": []
+}

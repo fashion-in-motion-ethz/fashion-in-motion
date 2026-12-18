@@ -1,0 +1,48 @@
+{
+ "clip_id": "7fca1e12381a4b359dfbf97ea67e8ad6",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:46:24",
+ "category": "HAUL",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  },
+  {
+   "frame_number": 17,
+   "timestamp_s": 8.0,
+   "source_frame_index": 240
+  },
+  {
+   "frame_number": 23,
+   "timestamp_s": 11.0,
+   "source_frame_index": 330
+  },
+  {
+   "frame_number": 35,
+   "timestamp_s": 17.0,
+   "source_frame_index": 510
+  },
+  {
+   "frame_number": 36,
+   "timestamp_s": 17.5,
+   "source_frame_index": 525
+  },
+  {
+   "frame_number": 41,
+   "timestamp_s": 20.0,
+   "source_frame_index": 600
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": ""
+}

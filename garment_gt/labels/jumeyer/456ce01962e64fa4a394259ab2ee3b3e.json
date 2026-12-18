@@ -1,0 +1,218 @@
+{
+ "clip_id": "456ce01962e64fa4a394259ab2ee3b3e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:46:31",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "HEELS",
+  "SHORTS & BERMUDAS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "HEELS",
+   "SHORTS & BERMUDAS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "OMBRÉ",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "spiked texture",
+      "The top has a 3D spiked or popcorn texture all over."
+     ],
+     [
+      "semi-sheer",
+      "The fabric appears slightly sheer."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E8F01A",
+      "pct": 60.0
+     },
+     {
+      "hex": "#F5A97F",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "LENGTH:BERMUDA",
+     "RISE:LOW",
+     "TYPE:BERMUDA"
+    ],
+    "material": [
+     {
+      "material": "ELASTANE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LEOPARD",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "biker shorts style",
+      "The shorts are fitted and reach just above the knee, resembling biker shorts."
+     ],
+     [
+      "neon colors",
+      "The print features bright, neon-like orange and pink colors."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF4500",
+      "pct": 60.0
+     },
+     {
+      "hex": "#FF1493",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CHAIN DETAIL",
+     "TYPE:CHAIN"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "low slung",
+      "The belt is worn loosely around the hips."
+     ],
+     [
+      "gold tone",
+      "The belt has a gold metallic finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "SHAPE:MINI",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The bag has a shiny, metallic appearance."
+     ],
+     [
+      "rigid structure",
+      "The bag appears to have a hard, rigid shell."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "DETAILS:STRAPPY UPPER",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#B22222",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

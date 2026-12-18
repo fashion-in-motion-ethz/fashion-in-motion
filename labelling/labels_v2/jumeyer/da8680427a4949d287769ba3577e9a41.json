@@ -1,0 +1,17 @@
+{
+ "clip_id": "da8680427a4949d287769ba3577e9a41",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:01",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 29,
+ "sampling_fps": 2,
+ "notes": "woman talking, comedy"
+}

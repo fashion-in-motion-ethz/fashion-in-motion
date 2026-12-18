@@ -1,0 +1,17 @@
+{
+ "clip_id": "01e1f81b956b4dbba7f183c0bb09cd48",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:08",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 21,
+ "sampling_fps": 2,
+ "notes": "woman walking towards camera"
+}

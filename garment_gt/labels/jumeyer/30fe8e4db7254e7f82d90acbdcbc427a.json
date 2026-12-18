@@ -1,0 +1,153 @@
+{
+ "clip_id": "30fe8e4db7254e7f82d90acbdcbc427a",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:32:49",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "GLASSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "GLASSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "DETAILS:DRAPED FRONT",
+     "DETAILS:SLITS",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gathered waist",
+      "The dress features gathered fabric around the waist and hip area."
+     ],
+     [
+      "side cut-out",
+      "There is a cut-out detail on the side of the dress."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#00BFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:RECTANGULAR",
+     "LENS COLOR:SMOKE",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#222222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "SUBTYPE:CUFF BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky design",
+      "The bracelet has a thick, chunky design."
+     ],
+     [
+      "sculptural shape",
+      "The bracelet features an irregular, sculptural shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "SHAPE:MINI",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#CC0000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

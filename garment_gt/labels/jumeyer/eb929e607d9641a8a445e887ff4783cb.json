@@ -1,0 +1,110 @@
+{
+ "clip_id": "eb929e607d9641a8a445e887ff4783cb",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:15:03",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "JACKETS",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JACKETS",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:LIGHTWEIGHT",
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:SHORT",
+     "TYPE:WIND BREAKER"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "ATHLEISURE"
+    ],
+    "brand": "MARNI",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "drawstring collar",
+      "The jacket features a collar with drawstrings."
+     ],
+     [
+      "elasticated cuffs",
+      "The short sleeves have elasticated cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5D71B",
+      "pct": 70.0
+     },
+     {
+      "hex": "#111111",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:STATEMENT EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "rectangular shape",
+      "The earrings are large and rectangular."
+     ],
+     [
+      "textured surface",
+      "The earrings have a textured, sparkly surface."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#CCCCCC",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

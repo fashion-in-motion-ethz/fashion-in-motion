@@ -1,0 +1,210 @@
+{
+ "clip_id": "4d56e3b9a344416286ad33af2f68b067",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:55:26",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "HEELS",
+  "JACKETS",
+  "JEWELRY",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "HEELS",
+   "JACKETS",
+   "JEWELRY",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:CUFFED",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:MOCKNECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "JACQUARD",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "waist tie",
+      "The jacket features a matching tie belt at the waist."
+     ],
+     [
+      "cuff straps",
+      "The sleeves have straps at the cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6A1B2A",
+      "pct": 80.0
+     },
+     {
+      "hex": "#4B3D60",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "RISE:HIGH WAIST",
+     "TYPE:BALLOON"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "draped silhouette",
+      "The skirt has a voluminous, draped balloon shape."
+     ],
+     [
+      "front slit",
+      "There is a slit visible in the front of the skirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MINI",
+     "SHAPE:STRUCTURED",
+     "TYPE:CLUTCH"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metal handle",
+      "The bag features a metallic top handle."
+     ],
+     [
+      "rectangular shape",
+      "The bag has a structured, rectangular silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A24",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:SLIM",
+     "TOE SHAPE:POINTED",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SUBTYPE:DROP EARRINGS",
+     "SUBTYPE:STATEMENT EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "geometric shapes",
+      "The earrings feature cylindrical and spherical elements."
+     ],
+     [
+      "dangling design",
+      "The earrings have a long, dangling structure."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#2A2A2A",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

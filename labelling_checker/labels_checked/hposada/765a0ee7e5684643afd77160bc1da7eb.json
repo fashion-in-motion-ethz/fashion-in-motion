@@ -1,0 +1,37 @@
+{
+ "clip_id": "765a0ee7e5684643afd77160bc1da7eb",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:26:52",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 30
+  },
+  {
+   "frame_number": 6,
+   "timestamp_s": 2.5,
+   "source_frame_index": 75
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:30:44",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,523 @@
+{
+ "clip_id": "478e26369c6a446da98b8382c22bbe73",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:48:24",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "COATS",
+  "DRESSES",
+  "PANTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "COATS",
+   "DRESSES",
+   "PANTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:STRAPLESS",
+     "SLEEVES:STRAPLESS",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "voluminous shape",
+      "The item has a large, voluminous shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C41E3A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:PUFF SLEEVE",
+     "TYPE:ASYMMETRIC",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "voluminous shape",
+      "The item has a large, voluminous shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C41E3A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "NECKLINE:OFF-SHOULDER",
+     "SLEEVES:SHORT",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "voluminous shape",
+      "The item has a large, voluminous shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#9E2A6B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "DETAILS:RUFFLES",
+     "DETAILS:SLITS",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:ASYMMETRIC",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "voluminous shape",
+      "The item has a large, voluminous shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B589B5",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:HIGH LOW",
+     "LENGTH:MINI",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 50.0
+     },
+     {
+      "material": "ORGANZA",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "sheer fabric",
+      "The garment incorporates sheer fabric elements."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0B0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:HIGH LOW",
+     "LENGTH:MINI",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [
+     {
+      "material": "ORGANZA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "sheer fabric",
+      "The garment incorporates sheer fabric elements."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B589B5",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "DETAILS:RUFFLES",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:SHORT",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [
+     {
+      "material": "ORGANZA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "sheer fabric",
+      "The garment incorporates sheer fabric elements."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#85A34D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "RISE:HIGH WAIST",
+     "TYPE:WRAP"
+    ],
+    "material": [
+     {
+      "material": "ORGANZA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The garment incorporates sheer fabric elements."
+     ],
+     [
+      "flowing silhouette",
+      "The skirt has a flowing, draped silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#85A34D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "FIT:REGULAR",
+     "LENGTH:SHORT",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:SHORT",
+     "TYPE:ASYMMETRIC",
+     "TYPE:PEPLUM"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "structured shape",
+      "The top has a structured, architectural shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B9E99",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:CIGARETTE"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tailored fit",
+      "The trousers have a sharp, tailored fit."
+     ],
+     [
+      "matching set",
+      "The pants are part of a matching set."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B9E99",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE",
+     "TYPE:CAPE"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "voluminous shape",
+      "The item has a large, voluminous shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A8B036",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "DETAILS:TIERED",
+     "FIT:FLARED",
+     "LENGTH:MINI",
+     "TYPE:BALLOON"
+    ],
+    "material": [
+     {
+      "material": "ORGANZA",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dramatic ruffles",
+      "The garment features large, dramatic ruffle details."
+     ],
+     [
+      "sheer fabric",
+      "The garment incorporates sheer fabric elements."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0A6B1",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

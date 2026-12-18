@@ -1,0 +1,281 @@
+{
+ "clip_id": "a9ac9573c0ea4169bfb7377e015cbac5",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:50:18",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "DRESSES",
+  "HEELS",
+  "SHIRTS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "DRESSES",
+   "HEELS",
+   "SHIRTS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "DETAILS:SEQUINS",
+     "DETAILS:SLITS",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:STRAPS",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "Coach",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "black sash",
+      "The dress features a long black sash detail falling from the waist."
+     ],
+     [
+      "bustier bodice",
+      "The top of the dress has a structured, black bustier-style bodice peeking out."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:ANKLE STRAP",
+     "DETAILS:STRAPPY UPPER",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "minimalist design",
+      "The sandals have a very minimal, barely-there design."
+     ],
+     [
+      "black satin",
+      "The straps appear to be made of a smooth black material like satin."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SEQUINS",
+     "DETAILS:SHOULDER STRAP",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MINI",
+     "TYPE:SHOULDER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "silver tone",
+      "The bag is entirely silver in colour."
+     ],
+     [
+      "rectangular shape",
+      "The bag has a distinct rectangular silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:PADDED SHOULDER",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:ROLLED-UP",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "grey tones",
+      "The check pattern is composed of various shades of grey."
+     ],
+     [
+      "menswear inspired",
+      "The blazer has a classic menswear-inspired tailoring."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#808080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:A-LINE",
+     "LENGTH:MIDI"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "smooth texture",
+      "The skirt has a smooth, slightly shiny texture."
+     ],
+     [
+      "high waisted",
+      "The skirt sits high on the natural waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "Coach",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold logo",
+      "There is a prominent gold logo on the front strap."
+     ],
+     [
+      "black leather",
+      "The shoes appear to be crafted from black leather."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 90.0
+     },
+     {
+      "hex": "#FFD700",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 30,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

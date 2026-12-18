@@ -1,0 +1,24 @@
+{
+ "video_id": "f0b7d16270ff45f6be634d01f37069a6",
+ "post_id": "3991191378474089123",
+ "row_index": 42407,
+ "source": "https://static.inditex.com/assets/public/f0b7/d162/70ff45f6be63/4d01f37069a6/purplefashionmagazine_3991191378474089123_2026-09-21T16_11_50_0.mp4",
+ "username": "purplefashionmagazine",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 12.0,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:39:08",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

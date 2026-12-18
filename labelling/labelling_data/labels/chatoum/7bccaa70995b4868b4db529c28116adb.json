@@ -1,0 +1,46 @@
+{
+ "video_id": "7bccaa70995b4868b4db529c28116adb",
+ "post_id": "3997444857588669260",
+ "row_index": 8675,
+ "source": "https://static.inditex.com/assets/public/7bcc/aa70/995b4868b4db/529c28116adb/spurmagazine_3997444857588669260_2026-09-30T07_18_14_0.mp4",
+ "username": "spurmagazine",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:36:55",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "man in suit",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

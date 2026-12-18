@@ -1,0 +1,46 @@
+{
+ "video_id": "4d56e3b9a344416286ad33af2f68b067",
+ "post_id": "3995366372798443357",
+ "row_index": 31657,
+ "source": "https://static.inditex.com/assets/public/4d56/e3b9/a344416286ad/33af2f68b067/harpersbazaarjapan_3995366372798443357_2026-09-27T10_28_30_0.mp4",
+ "username": "harpersbazaarjapan",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:28:02",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in red jacket",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

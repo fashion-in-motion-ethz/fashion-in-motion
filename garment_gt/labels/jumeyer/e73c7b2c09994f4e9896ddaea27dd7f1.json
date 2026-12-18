@@ -1,0 +1,523 @@
+{
+ "clip_id": "e73c7b2c09994f4e9896ddaea27dd7f1",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:14:44",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "BOOTS & ANKLE BOOTS",
+  "COATS",
+  "DRESSES",
+  "PANTS",
+  "SHORTS & BERMUDAS",
+  "SKIRTS",
+  "SWEATERS",
+  "TOPS",
+  "TRENCHES"
+ ],
+ "unsure": false,
+ "notes": "runway",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "BOOTS & ANKLE BOOTS",
+   "COATS",
+   "DRESSES",
+   "PANTS",
+   "SHORTS & BERMUDAS",
+   "SKIRTS",
+   "SWEATERS",
+   "TOPS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "COATS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured fabric",
+      "The coat has a highly textured, fluffy appearance."
+     ],
+     [
+      "shearling look",
+      "The material resembles shearling or thick faux fur."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "minimalist design",
+      "The dress features a clean, minimalist design."
+     ],
+     [
+      "column silhouette",
+      "The dress falls straight down in a column shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:TAILORED",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "draped style",
+      "The coat is worn draped over the shoulders."
+     ],
+     [
+      "cape-like",
+      "The coat is worn in a way that resembles a cape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C19A6B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "flowy silhouette",
+      "The dress has a loose, flowy silhouette."
+     ],
+     [
+      "draped fabric",
+      "The fabric of the dress drapes softly."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "LENGTH:MAXI",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:SLIP"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:WIDE LEG",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sash detail",
+      "The pants feature a sash tied at the waist."
+     ],
+     [
+      "fluid fabric",
+      "The pants are made of a fluid, draping fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "NECKLINE:BOAT",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#ADD8E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:REGULAR",
+     "LENGTH:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:BERMUDA",
+     "TYPE:BERMUDA"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:KNEE-LENGTH",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MINI"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TRENCHES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "LENGTH:LONG",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wrap style",
+      "The trench coat is wrapped and tied at the waist."
+     ],
+     [
+      "sleek finish",
+      "The leather material gives the coat a sleek finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "HEEL HEIGHT:HIGH",
+     "SHAFT SHAPE:KNEE-HIGH",
+     "TOE SHAPE:POINTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "slouchy fit",
+      "The sweater has a relaxed, slouchy fit."
+     ],
+     [
+      "cowl neck",
+      "The turtleneck is loose and resembles a cowl neck."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

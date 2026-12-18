@@ -1,0 +1,24 @@
+{
+ "clip_id": "9eac9762bde54f41b6e53237f6a9485b",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:29:53",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 38,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:32:33",
+ "check_note": "the protagonist is reacting to the building not clothing",
+ "changed": [
+  "category",
+  "keyframes"
+ ]
+}

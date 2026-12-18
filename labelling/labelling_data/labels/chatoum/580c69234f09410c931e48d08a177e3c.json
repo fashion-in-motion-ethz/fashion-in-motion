@@ -1,0 +1,46 @@
+{
+ "video_id": "580c69234f09410c931e48d08a177e3c",
+ "post_id": "4001234270413343061",
+ "row_index": 36544,
+ "source": "https://static.inditex.com/assets/public/580c/6923/4f09410c931e/48d08a177e3c/harpersbazaarus_4001234270413343061_2026-10-05T12_45_16_10.mp4",
+ "username": "harpersbazaarus",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 3.17,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:25:53",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

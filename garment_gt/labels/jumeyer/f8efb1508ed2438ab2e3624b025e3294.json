@@ -1,0 +1,19 @@
+{
+ "clip_id": "f8efb1508ed2438ab2e3624b025e3294",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:18:05",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "FLATS & LOAFERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [],
+  "items": []
+ }
+}

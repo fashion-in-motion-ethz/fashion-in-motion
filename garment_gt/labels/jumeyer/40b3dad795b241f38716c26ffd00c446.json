@@ -1,0 +1,184 @@
+{
+ "clip_id": "40b3dad795b241f38716c26ffd00c446",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:19:26",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "GLASSES",
+  "OTHER ACCESSORIES",
+  "SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "GLASSES",
+   "OTHER ACCESSORIES",
+   "SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MASCULINE",
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "worn over shoulders",
+      "The blazer is draped over the shoulders rather than worn with arms in the sleeves."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:CUFFED",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "MASCULINE",
+     "OFFICE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "TYPE:TIE"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "MASCULINE",
+     "OFFICE",
+     "PREPPY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#4A3C31",
+      "pct": 60.0
+     },
+     {
+      "hex": "#A9A9A9",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:AVIATOR",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 45,
+    "list_of_tags": [
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:HARDWARE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "turnlock closure",
+      "The bag features a turnlock closure mechanism."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#2F2F2F",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

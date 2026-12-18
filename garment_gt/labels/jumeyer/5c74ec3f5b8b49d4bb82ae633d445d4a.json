@@ -1,0 +1,185 @@
+{
+ "clip_id": "5c74ec3f5b8b49d4bb82ae633d445d4a",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:05:32",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "JACKETS",
+  "JEWELRY",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JACKETS",
+   "JEWELRY",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:BUTTONS",
+     "DETAILS:EMBROIDERY",
+     "FIT:OVERSIZED",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:BOMBER"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 60.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 40.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "NIKKIE",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "varsity style",
+      "The jacket has a classic varsity or letterman style with patches and contrasting sleeves."
+     ],
+     [
+      "striped trims",
+      "The collar, cuffs, and hem feature striped ribbed knit details."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3728",
+      "pct": 80.0
+     },
+     {
+      "hex": "#E8E5D9",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 30,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SUBTYPE:HOOP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky hoops",
+      "The earrings are thick, chunky gold hoops."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:BANGLE BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "stacked bracelets",
+      "The person is wearing multiple stacked bangle bracelets."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:STATEMENT RINGS",
+     "TYPE:RING"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large ring",
+      "The person is wearing a large, prominent ring."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

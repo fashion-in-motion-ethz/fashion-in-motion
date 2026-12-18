@@ -1,0 +1,46 @@
+{
+ "video_id": "cb0212fcb0d6496894235bb11e8030b3",
+ "post_id": "4000075390029807423",
+ "row_index": 61379,
+ "source": "https://static.inditex.com/assets/public/cb02/12fc/b0d649689423/5bb11e8030b3/voguetaiwan_4000075390029807423_2026-10-03T22_22_47_14.mp4",
+ "username": "voguetaiwan",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 4.8,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:40:30",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "model",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

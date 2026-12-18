@@ -1,0 +1,194 @@
+{
+ "clip_id": "f5cbb7a0bd944f82b84b02e3058da67f",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:16:31",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "JEANS",
+  "SHOES",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "JEANS",
+   "SHOES",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "DETAILS:HARDWARE",
+     "DETAILS:STUDS",
+     "SHAPE:LARGE",
+     "SHAPE:STRUCTURED",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "strap details",
+      "The bag has multiple strap details on the front"
+     ],
+     [
+      "metal rings",
+      "The bag features metal rings as decoration"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:LONG",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "CROCHET",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "open weave",
+      "The sweater has an open weave or crochet pattern"
+     ],
+     [
+      "textured fabric",
+      "The fabric of the sweater has a textured appearance"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3728",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "DETAILS:WASHED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "faded wash",
+      "The jeans have a faded wash down the legs"
+     ],
+     [
+      "baggy fit",
+      "The jeans have a loose, baggy fit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B82A3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHOES",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:CLOGS"
+    ],
+    "material": [
+     {
+      "material": "RUBBER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "ANIMAL PRINT",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "perforated top",
+      "The shoes have holes on the top like classic clogs"
+     ],
+     [
+      "chunky silhouette",
+      "The shoes have a chunky, rounded silhouette"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4D18C",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

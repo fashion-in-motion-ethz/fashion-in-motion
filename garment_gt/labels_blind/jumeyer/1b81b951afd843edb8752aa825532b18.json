@@ -1,0 +1,17 @@
+{
+ "clip_id": "1b81b951afd843edb8752aa825532b18",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:44:38",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "BAGS",
+  "JEWELRY",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

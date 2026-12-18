@@ -1,0 +1,48 @@
+{
+ "clip_id": "8546bc01544b499e94353e97362abf34",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T17:01:56",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 45
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  },
+  {
+   "frame_number": 13,
+   "timestamp_s": 6.0,
+   "source_frame_index": 180
+  },
+  {
+   "frame_number": 16,
+   "timestamp_s": 7.5,
+   "source_frame_index": 225
+  },
+  {
+   "frame_number": 18,
+   "timestamp_s": 8.5,
+   "source_frame_index": 255
+  },
+  {
+   "frame_number": 19,
+   "timestamp_s": 9.0,
+   "source_frame_index": 270
+  }
+ ],
+ "n_frames_available": 20,
+ "sampling_fps": 2,
+ "notes": ""
+}

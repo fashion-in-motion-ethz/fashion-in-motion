@@ -1,0 +1,67 @@
+{
+ "video_id": "340abb38e1a84e57bef6aab711c6d59e",
+ "post_id": "3970761542324565556",
+ "row_index": 80293,
+ "source": "https://static.inditex.com/assets/public/340a/bb38/e1a84e57bef6/aab711c6d59e/claudiadionigi_3970761542324565556_2026-08-24T11_42_58_0.mp4",
+ "username": "claudiadionigi",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:38:44",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 2,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "man",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

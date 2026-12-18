@@ -1,0 +1,22 @@
+{
+ "experiment": "transcript_categories",
+ "what": "category from the transcript alone (Gemini on Vertex)",
+ "script": "python audio_routing/classify_transcripts.py --n 10",
+ "data": {
+  "clips": 10,
+  "selection": "clips with speech (audio group speech_music / speech_only)",
+  "gold": "reviewed labels (labelling_checker/labels_checked)",
+  "clip_ids_sha256": "156932e5272444cb90dbef64ffb200391bcc06bea912804253fdb114ae55ab29"
+ },
+ "results": {
+  "exact": "5/10",
+  "cannot_tell": 1,
+  "fashion_vs_not_when_decided": "8/9",
+  "tokens": {
+   "input_tokens": 4577,
+   "output_tokens": 439,
+   "thinking_tokens": 3364
+  }
+ },
+ "raw_answers": "audio_routing/out/transcript_categories.jsonl (local only)"
+}

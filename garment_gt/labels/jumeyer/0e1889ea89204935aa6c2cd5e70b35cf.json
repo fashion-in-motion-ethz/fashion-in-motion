@@ -1,0 +1,312 @@
+{
+ "clip_id": "0e1889ea89204935aa6c2cd5e70b35cf",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:11:52",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "GLASSES",
+  "JEWELRY",
+  "PAJAMAS & LOUNGEWEAR",
+  "PANTS",
+  "SHOES",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "GLASSES",
+   "JEWELRY",
+   "PAJAMAS & LOUNGEWEAR",
+   "PANTS",
+   "SHOES",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "PAJAMAS & LOUNGEWEAR",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:PAJAMA SET"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tie front",
+      "The pajama top features tie closures at the front."
+     ],
+     [
+      "vertical stripes",
+      "The set has a vertical striped pattern throughout."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 50.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SHOES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:CLOGS"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 90.0
+     },
+     {
+      "material": "RUBBER",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Simple",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "white sole",
+      "The clogs feature a contrasting white rubber sole."
+     ],
+     [
+      "suede upper",
+      "The upper part of the shoe is crafted from suede."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C19A6B",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TIE-FRONT",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG",
+     "TYPE:WRAP"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "ATHLEISURE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wrap design",
+      "The top has a wrap-around construction."
+     ],
+     [
+      "waist ties",
+      "The top secures with long ties that wrap around the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E6D5C3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:ANKLE-LENGTH",
+     "RISE:HIGH WAIST",
+     "TYPE:LEGGINGS"
+    ],
+    "material": [
+     {
+      "material": "ELASTANE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "ACTIVE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "seamless",
+      "The leggings appear to have a seamless front construction."
+     ],
+     [
+      "form-fitting",
+      "The pants are tightly fitted to the legs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1C2841",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:EMBROIDERY",
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:BUCKET",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 80.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "drawstring closure",
+      "The bag closes at the top with a drawstring mechanism."
+     ],
+     [
+      "floral embroidery",
+      "The bag features brown floral embroidery patterns."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 70.0
+     },
+     {
+      "hex": "#654321",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:OVAL",
+     "LENS COLOR:BLACK",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dark lenses",
+      "The sunglasses feature dark tinted lenses."
+     ],
+     [
+      "oval frames",
+      "The frames of the sunglasses have an oval shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thin chain",
+      "The necklace features a very thin and delicate chain."
+     ],
+     [
+      "subtle",
+      "The jewelry piece is subtle and understated."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

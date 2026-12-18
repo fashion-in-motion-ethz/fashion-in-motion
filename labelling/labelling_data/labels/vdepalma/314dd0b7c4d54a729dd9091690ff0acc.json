@@ -1,0 +1,46 @@
+{
+ "video_id": "314dd0b7c4d54a729dd9091690ff0acc",
+ "post_id": "3972455497115043667",
+ "row_index": 28622,
+ "source": "https://static.inditex.com/assets/public/314d/d0b7/c4d54a729dd9/091690ff0acc/harpersbazaares_3972455497115043667_2026-08-26T19_46_59_1.mp4",
+ "username": "harpersbazaares",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.08,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:58:25",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Zoom of face and clothes of a Woman. Short part with woman siting with grey suit",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

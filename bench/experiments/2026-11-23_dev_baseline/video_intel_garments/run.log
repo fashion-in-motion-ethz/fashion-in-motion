@@ -1,0 +1,13 @@
+
+=== 2026-11-23T17:33:44.878+00:00 | score, 1 run(s), 10 clips | video_intel_garments (CG) | git acaab09 | /home/vass/docs/Workdir/inditex/video_garment_tagging/bench/run.py score --split dev --config C,CG --limit 10
+    versions: {'google-genai': '3.6.1', 'google-cloud-videointelligence': '2.21.0', 'google-cloud-storage': '3.17.1'} | frozen sha256 de67865a6625
+2026-11-23T17:33:44.880+00:00 run 0 58022e93 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY 0.31 min x 2 feat $0.2000 (total $0.200) ['DRESSES'] 
+2026-11-23T17:34:08.807+00:00 run 0 2ba4bd74 gt=HAUL               pred=OUTFIT_STYLING     0.33 min x 2 feat $0.2000 (total $0.400) ['HEAD ACCESSORIES', 'JEANS', 'PANTS', 'SHOES', 'SHORTS & BERMUDAS'] 
+2026-11-23T17:34:26.913+00:00 run 0 f7b0cfdc gt=OUTFIT_STYLING     pred=SHOPPING_DISCOVERY 0.07 min x 2 feat $0.2000 (total $0.600) ['BLAZERS', 'COATS', 'GLASSES', 'JACKETS', 'JEANS', 'PANTS', 'SHOES', 'TOPS'] 
+2026-11-23T17:34:37.645+00:00 run 0 80a28b65 gt=SHOPPING_DISCOVERY pred=NOT_FASHION        0.13 min x 2 feat $0.2000 (total $0.800)  
+2026-11-23T17:34:52.634+00:00 run 0 59999c7d gt=NOT_FASHION        pred=NOT_FASHION        0.07 min x 2 feat $0.2000 (total $1.000)  
+2026-11-23T17:35:02.124+00:00 run 0 f50d047a gt=NOT_FASHION        pred=OUTFIT_STYLING     0.33 min x 2 feat $0.2000 (total $1.200) ['BRAS', 'SHIRTS', 'SHORTS & BERMUDAS'] 
+2026-11-23T17:35:31.782+00:00 run 0 424ded85 gt=NOT_FASHION        pred=OUTFIT_STYLING     0.33 min x 2 feat $0.2000 (total $1.400) ['DRESSES', 'GLASSES', 'JACKETS', 'SHIRTS', 'SHOES', 'T-SHIRTS', 'TOPS'] 
+2026-11-23T17:35:48.857+00:00 run 0 3116743e gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY 0.21 min x 2 feat $0.2000 (total $1.600) ['DRESSES', 'GLASSES', 'JACKETS', 'SHIRTS', 'TOPS'] 
+2026-11-23T17:36:31.332+00:00 run 0 ba7f1a47 gt=FASHION_COMMENTARY pred=OUTFIT_STYLING     0.07 min x 2 feat $0.2000 (total $1.800) ['BLAZERS', 'DRESSES', 'JACKETS'] 
+2026-11-23T17:36:44.936+00:00 run 0 eb5fe282 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     0.15 min x 2 feat $0.2000 (total $2.000) ['JEANS', 'OTHER ACCESSORIES', 'PANTS', 'SHOES', 'SHORTS & BERMUDAS', 'TOPS'] 

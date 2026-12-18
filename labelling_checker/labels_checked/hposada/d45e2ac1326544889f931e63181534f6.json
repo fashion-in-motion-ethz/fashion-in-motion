@@ -1,0 +1,82 @@
+{
+ "clip_id": "d45e2ac1326544889f931e63181534f6",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:16:09",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "video changes frames too quickly which will not allow 2fps to capture all frames poroperly",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  },
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 12
+  },
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 25
+  },
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 38
+  },
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 50
+  },
+  {
+   "frame_number": 6,
+   "timestamp_s": 2.5,
+   "source_frame_index": 62
+  },
+  {
+   "frame_number": 7,
+   "timestamp_s": 3.0,
+   "source_frame_index": 75
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 88
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 100
+  },
+  {
+   "frame_number": 11,
+   "timestamp_s": 5.0,
+   "source_frame_index": 125
+  },
+  {
+   "frame_number": 14,
+   "timestamp_s": 6.5,
+   "source_frame_index": 162
+  },
+  {
+   "frame_number": 23,
+   "timestamp_s": 11.0,
+   "source_frame_index": 275
+  }
+ ],
+ "n_frames_available": 33,
+ "sampling_fps": 2,
+ "notes": "photoshoot",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:53:29",
+ "check_note": "",
+ "changed": []
+}

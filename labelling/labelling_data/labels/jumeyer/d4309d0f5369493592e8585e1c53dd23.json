@@ -1,0 +1,46 @@
+{
+ "video_id": "d4309d0f5369493592e8585e1c53dd23",
+ "post_id": "3967212264123159260",
+ "row_index": 3478,
+ "source": "https://static.inditex.com/assets/public/d430/9d0f/5369493592e8/585e1c53dd23/chiaraferragni_3967212264123159260_2026-08-19T14_12_04_0.mp4",
+ "username": "chiaraferragni",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:28:49",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in brown dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "in different frames we see different garments"
+}

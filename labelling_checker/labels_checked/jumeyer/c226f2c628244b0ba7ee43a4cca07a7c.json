@@ -1,0 +1,112 @@
+{
+ "clip_id": "c226f2c628244b0ba7ee43a4cca07a7c",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:00",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  },
+  {
+   "frame_number": 6,
+   "timestamp_s": 2.5,
+   "source_frame_index": 75
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 120
+  },
+  {
+   "frame_number": 12,
+   "timestamp_s": 5.5,
+   "source_frame_index": 165
+  },
+  {
+   "frame_number": 14,
+   "timestamp_s": 6.5,
+   "source_frame_index": 195
+  },
+  {
+   "frame_number": 16,
+   "timestamp_s": 7.5,
+   "source_frame_index": 225
+  },
+  {
+   "frame_number": 19,
+   "timestamp_s": 9.0,
+   "source_frame_index": 270
+  },
+  {
+   "frame_number": 20,
+   "timestamp_s": 9.5,
+   "source_frame_index": 285
+  },
+  {
+   "frame_number": 21,
+   "timestamp_s": 10.0,
+   "source_frame_index": 300
+  },
+  {
+   "frame_number": 25,
+   "timestamp_s": 12.0,
+   "source_frame_index": 360
+  },
+  {
+   "frame_number": 28,
+   "timestamp_s": 13.5,
+   "source_frame_index": 405
+  },
+  {
+   "frame_number": 30,
+   "timestamp_s": 14.5,
+   "source_frame_index": 435
+  },
+  {
+   "frame_number": 32,
+   "timestamp_s": 15.5,
+   "source_frame_index": 465
+  },
+  {
+   "frame_number": 34,
+   "timestamp_s": 16.5,
+   "source_frame_index": 495
+  },
+  {
+   "frame_number": 38,
+   "timestamp_s": 18.5,
+   "source_frame_index": 555
+  },
+  {
+   "frame_number": 39,
+   "timestamp_s": 19.0,
+   "source_frame_index": 570
+  },
+  {
+   "frame_number": 41,
+   "timestamp_s": 20.0,
+   "source_frame_index": 600
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "runway with no comments",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:18:12",
+ "check_note": "",
+ "changed": []
+}

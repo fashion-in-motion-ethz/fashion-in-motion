@@ -1,0 +1,186 @@
+{
+ "clip_id": "ee251a3aabe54837ad140ca284b98a1d",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:15:20",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "GLASSES",
+  "SHIRTS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "GLASSES",
+   "SHIRTS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "SHIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "COLLAR TYPE:MANDARIN COLLAR",
+     "FIT:REGULAR",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metal closures",
+      "The shirt features unique metal clasp closures down the front."
+     ],
+     [
+      "front placket",
+      "The shirt has a covered front placket."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:SEQUINS",
+     "FIT:PENCIL",
+     "LENGTH:MIDI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "SPARKLE",
+      "pct": 90.0
+     },
+     {
+      "material": "ELASTANE",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide waistband",
+      "The skirt has a wide, contrasting black waistband."
+     ],
+     [
+      "metallic finish",
+      "The sequins give the skirt a metallic, shiny finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B7500",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:OVAL",
+     "LENS COLOR:BLACK",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thick frame",
+      "The sunglasses have a relatively thick frame."
+     ],
+     [
+      "dark lenses",
+      "The lenses are very dark and opaque."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MEDIUM",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The bag has a structured, slightly flared shape."
+     ],
+     [
+      "minimalist design",
+      "The bag features a clean, minimalist design without visible hardware."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A4D44",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "clip_id": "75c294b9f85445039b97a4695d32c765",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:19:40",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "HEELS",
+  "JACKETS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "HEELS",
+   "JACKETS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:EYELETS",
+     "DETAILS:LIGHTWEIGHT",
+     "FIT:OVERSIZED",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "voluminous silhouette",
+      "The jacket features a very voluminous and oversized shape."
+     ],
+     [
+      "hardware details",
+      "There are small metal hardware details visible on the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F2F0E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:EYELETS",
+     "FIT:REGULAR",
+     "LENGTH:MINI"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "eyelet hem",
+      "The skirt features metal eyelets along the bottom hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F2F0E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SLOUCHY STRUCTURE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:LARGE",
+     "SHAPE:SLOUCHY",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fabric bag",
+      "The bag appears to be made of a soft, unstructured fabric material."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F2F0E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:BLOCK",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "peep toe",
+      "The shoes have a peep toe design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

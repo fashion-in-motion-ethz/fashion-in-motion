@@ -1,0 +1,196 @@
+{
+ "clip_id": "e348edd662ba436e9b9c83954897e3ec",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:14:29",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "JEANS",
+  "SANDALS",
+  "SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "JEANS",
+   "SANDALS",
+   "SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "SHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:PATCH POCKETS",
+     "FIT:OVERSIZED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "SLEEVES:ROLLED-UP"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "MINIMAL"
+    ],
+    "brand": "Dior",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chest pocket",
+      "The shirt has a pocket on the left chest"
+     ],
+     [
+      "dropped shoulders",
+      "The shirt has dropped shoulders"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F4F4F4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "DETAILS:WASHED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "MINIMAL"
+    ],
+    "brand": "The Row",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "faded wash",
+      "The jeans have a faded wash down the front"
+     ],
+     [
+      "frayed hem",
+      "The jeans have a slightly frayed hem at the bottom"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C7A99",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "DETAILS:TOE POST",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:FLIP FLOPS"
+    ],
+    "material": [
+     {
+      "material": "RUBBER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Teva",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "platform sole",
+      "The sandals have a slightly thick platform sole"
+     ],
+     [
+      "thong strap",
+      "The sandals feature a classic thong strap design"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "SHAPE:MEDIUM",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Dior",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "monogram pattern",
+      "The bag features an all-over monogram pattern"
+     ],
+     [
+      "flat shape",
+      "The bag has a flat, envelope-like shape"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#808080",
+      "pct": 60.0
+     },
+     {
+      "hex": "#1A1A24",
+      "pct": 40.0
+     }
+    ]
+   }
+  ]
+ }
+}

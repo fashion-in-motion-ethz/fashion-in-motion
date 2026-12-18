@@ -1,0 +1,563 @@
+{
+ "clip_id": "59558129a27f4a72962bdb42f2a45900",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:03:06",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "DRESSES",
+  "JACKETS",
+  "PANTS",
+  "SHIRTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway, too many outfits",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "DRESSES",
+   "JACKETS",
+   "PANTS",
+   "SHIRTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ruffled cuffs",
+      "The blazer features white ruffled cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "LENGTH:CROPPED",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "open front",
+      "The blazer is styled open with no shirt underneath."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "LENGTH:MIDI",
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:STRAPS",
+     "TYPE:SLIP"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "corset details",
+      "The dress features visible corset-like boning."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:TIE-FRONT",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The shirt is made of a sheer lace material."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SEQUINS",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "LENGTH:MAXI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "LENGTH:MIDI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:FRINGE",
+     "DETAILS:SEQUINS",
+     "LENGTH:MAXI",
+     "NECKLINE:STRAPLESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral applique",
+      "The top is decorated with red floral appliques."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral applique",
+      "The skirt is decorated with red floral appliques."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "DETAILS:OPEN BACK",
+     "LENGTH:MAXI",
+     "NECKLINE:BOAT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "draped fabric",
+      "The dress features draped and gathered fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF0000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "DETAILS:FRINGE",
+     "LENGTH:MAXI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "NECKLINE:OFF-SHOULDER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FF0000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "NECKLINE:HALTER",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured fabric",
+      "The top is made of a textured, possibly metallic fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Georges Hobeika",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured fabric",
+      "The skirt is made of a textured, possibly metallic fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

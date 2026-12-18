@@ -1,0 +1,324 @@
+{
+ "clip_id": "8d21995121224fb8bcf9d18f99040244",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:41:00",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "HEELS",
+  "JACKETS",
+  "OTHER ACCESSORIES",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "HEELS",
+   "JACKETS",
+   "OTHER ACCESSORIES",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CONTRAST PIPING",
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 90.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather trim",
+      "The jacket features leather-like trim along the edges and zipper."
+     ],
+     [
+      "chunky knit",
+      "The jacket is made of a chunky knit material."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B7355",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "GIRLIE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "graphic pattern",
+      "The top has a subtle graphic pattern on the front."
+     ],
+     [
+      "ribbon bow",
+      "The top features a light blue ribbon tied into a bow at the neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 70.0
+     },
+     {
+      "hex": "#ADD8E6",
+      "pct": 15.0
+     },
+     {
+      "hex": "#F0E68C",
+      "pct": 15.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "FIT:REGULAR"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 90.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front zipper",
+      "The skirt features a zipper down the front panel."
+     ],
+     [
+      "leather panel",
+      "The skirt has a leather-like panel down the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B7355",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED",
+     "TYPE:BOWLING"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The bag has a firm, structured shape."
+     ],
+     [
+      "gold hardware",
+      "The bag features gold-tone hardware."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A0522D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:A-LINE"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 50.0
+     },
+     {
+      "material": "POLYESTER",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "TREND"
+    ],
+    "brand": "Onitsuka Tiger",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer overlay",
+      "The dress features a sheer overlay with ruffled details at the hem."
+     ],
+     [
+      "logo detail",
+      "There is a small logo detail on the chest."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:HOSIERY"
+    ],
+    "material": [
+     {
+      "material": "POLYAMIDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "Onitsuka Tiger",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer finish",
+      "The tights have a sheer finish."
+     ],
+     [
+      "seamless",
+      "The tights appear to be seamless."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUCKLE",
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "PATENT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "TREND"
+    ],
+    "brand": "Onitsuka Tiger",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "buckle strap",
+      "The shoes have a strap with a buckle across the instep."
+     ],
+     [
+      "glossy finish",
+      "The shoes have a glossy patent finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

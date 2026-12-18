@@ -1,0 +1,89 @@
+{
+ "clip_id": "c7d8f3fdc6dd4c99a806857ac90b05cb",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:08:27",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "DRESSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "racerback front",
+      "The dress has a racerback style front armhole cut"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FDF5E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cord necklace",
+      "The necklace is made of a cord"
+     ],
+     [
+      "shell pendant",
+      "The necklace has a shell pendant"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   }
+  ]
+ }
+}

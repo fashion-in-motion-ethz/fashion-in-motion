@@ -1,0 +1,237 @@
+{
+ "clip_id": "224f30c3262c4ee59b16f03599096866",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:28:48",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "BOOTS & ANKLE BOOTS",
+  "JACKETS",
+  "JEANS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "BOOTS & ANKLE BOOTS",
+   "JACKETS",
+   "JEANS",
+   "T-SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARLESS",
+     "SLEEVES:LONG",
+     "TYPE:BOMBER"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "brown jacket",
+      "The jacket is brown"
+     ],
+     [
+      "suede texture",
+      "The jacket has a suede-like texture"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B4226",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "blue cardigan",
+      "The cardigan is blue"
+     ],
+     [
+      "button-up",
+      "The cardigan has buttons down the front"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#007BFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 10,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:MID",
+     "TYPE:BOOTCUT"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "blue jeans",
+      "The jeans are blue"
+     ],
+     [
+      "denim fabric",
+      "The jeans are made of denim"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A7097",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STATEMENT BUCKLE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "black belt",
+      "The belt is black"
+     ],
+     [
+      "large buckle",
+      "The belt has a large, prominent buckle"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:BLOCK",
+     "SHAFT SHAPE:ANKLE",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:SQUARE",
+     "TYPE:ANKLE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "brown boots",
+      "The boots are brown"
+     ],
+     [
+      "block heel",
+      "The boots have a block heel"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A2F1D",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

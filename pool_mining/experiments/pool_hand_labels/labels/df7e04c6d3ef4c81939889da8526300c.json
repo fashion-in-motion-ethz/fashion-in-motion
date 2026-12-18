@@ -1,0 +1,33 @@
+{
+ "clip_id": "df7e04c6d3ef4c81939889da8526300c",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:46:42",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  },
+  {
+   "frame_number": 16,
+   "timestamp_s": 7.5,
+   "source_frame_index": 180
+  },
+  {
+   "frame_number": 30,
+   "timestamp_s": 14.5,
+   "source_frame_index": 348
+  }
+ ],
+ "n_frames_available": 36,
+ "sampling_fps": 2,
+ "notes": "grey are with outfit styling"
+}

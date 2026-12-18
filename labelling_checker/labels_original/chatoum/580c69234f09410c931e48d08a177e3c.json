@@ -1,0 +1,23 @@
+{
+ "clip_id": "580c69234f09410c931e48d08a177e3c",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:28:53",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 45
+  }
+ ],
+ "n_frames_available": 7,
+ "sampling_fps": 2,
+ "notes": "runaway"
+}

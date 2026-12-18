@@ -1,0 +1,270 @@
+{
+ "clip_id": "1378ac98585f4f86a0718af62f645ffb",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:26:19",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "COATS",
+  "DRESSES",
+  "HEELS",
+  "JACKETS",
+  "JEWELRY",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "bad lighting",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "COATS",
+   "DRESSES",
+   "HEELS",
+   "JACKETS",
+   "JEWELRY",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:DOUBLE-BREASTED",
+     "FIT:OVERSIZED",
+     "SLEEVES:LONG",
+     "TYPE:DOUBLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lapel collar",
+      "The blazer features a classic lapel collar."
+     ],
+     [
+      "structured shoulders",
+      "The garment has structured, padded shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:STATEMENT EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large size",
+      "The earrings are large and prominent."
+     ],
+     [
+      "floral design",
+      "The earrings appear to have a floral or clustered design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The jacket has a highly reflective metallic finish."
+     ],
+     [
+      "structured fit",
+      "The jacket has a structured, tailored fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The skirt has a highly reflective metallic finish."
+     ],
+     [
+      "straight cut",
+      "The skirt falls in a straight cut to the knee."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "LENGTH:MAXI",
+     "NECKLINE:OFF-SHOULDER",
+     "SLEEVES:STRAPLESS"
+    ],
+    "material": [
+     {
+      "material": "TULLE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "voluminous silhouette",
+      "The dress features a very voluminous, puffy shape."
+     ],
+     [
+      "sheer fabric",
+      "The dress is made of a sheer, lightweight fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The coat has structured, padded shoulders."
+     ],
+     [
+      "tailored fit",
+      "The coat has a sharp, tailored silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLINGBACK STRAP",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural heel",
+      "The shoes feature a unique, sculptural heel design."
+     ],
+     [
+      "sleek design",
+      "The shoes have a sleek and elegant profile."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

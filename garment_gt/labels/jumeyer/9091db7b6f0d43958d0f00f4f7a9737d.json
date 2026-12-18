@@ -1,0 +1,303 @@
+{
+ "clip_id": "9091db7b6f0d43958d0f00f4f7a9737d",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:20:00",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "BELTS",
+  "BLAZERS",
+  "COATS",
+  "DRESSES",
+  "GLASSES",
+  "JACKETS",
+  "JEANS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "BLAZERS",
+   "COATS",
+   "DRESSES",
+   "GLASSES",
+   "JACKETS",
+   "JEANS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "Donna Karan",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metal ring detail",
+      "The dress has a metal ring detail on the strap."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A81C31",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "DETAILS:UTILITY POCKETS",
+     "FIT:OVERSIZED",
+     "TYPE:BAGGY",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#7A93B2",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SOFT TOUCH",
+     "FIT:REGULAR",
+     "LENGTH:LONG LINE",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "VINTAGE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#3B2A22",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "NECKLINE:MOCKNECK"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#A0A0A0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "FIT:STRAIGHT"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#6B88A8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STATEMENT BUCKLE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#D4AF37",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GEOMETRIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "PREPPY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "argyle pattern",
+      "The cardigan features an argyle pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8A8D82",
+      "pct": 60.0
+     },
+     {
+      "hex": "#D3D1C4",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FRAME STYLE:OVAL",
+     "LENS COLOR:BLACK",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "YSL",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

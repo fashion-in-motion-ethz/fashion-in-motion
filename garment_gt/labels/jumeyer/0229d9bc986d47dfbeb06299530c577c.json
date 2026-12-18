@@ -1,0 +1,110 @@
+{
+ "clip_id": "0229d9bc986d47dfbeb06299530c577c",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T15:56:13",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BLAZERS",
+  "BOOTS & ANKLE BOOTS",
+  "PANTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "BOOTS & ANKLE BOOTS",
+   "PANTS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:FLAP POCKETS",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED",
+     "TYPE:SUIT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "black suit jacket",
+      "The blazer is part of a black suit."
+     ],
+     [
+      "structured shoulders",
+      "The blazer has structured shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "black suit pants",
+      "The pants are part of a black suit."
+     ],
+     [
+      "puddle hem",
+      "The pants have a long puddle hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 10,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,217 @@
+alias,family,source,clips,tau,kept,accuracy,usd_per_1000,cost,settings,on_front,on_front_with_tau
+L12,DO,2026-12-05_test_pareto-test,300,,1.0,0.81,0.0332,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, short question",True,True
+L12,DO,2026-12-05_test_pareto-test,300,0.5,0.853,0.8477,0.0389,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, short question",,True
+L12,DO,2026-12-05_test_pareto-test,300,0.6,0.747,0.8795,0.0445,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, short question",,True
+L11,DO,2026-12-05_test_pareto-test,300,,1.0,0.8067,0.0464,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short question",False,False
+L12,DO,2026-12-05_test_pareto-test,300,0.7,0.633,0.9053,0.0524,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, short question",,True
+L11,DO,2026-12-05_test_pareto-test,300,0.5,0.877,0.8327,0.0529,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short question",,False
+L11,DO,2026-12-05_test_pareto-test,300,0.6,0.793,0.8529,0.0585,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short question",,False
+RS7,DT,2026-12-05_test_pareto-test,300,,1.0,0.8533,0.0607,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short two-step prompt",True,False
+L12,DO,2026-12-05_test_pareto-test,300,0.8,0.513,0.9545,0.0647,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, short question",,True
+RS7,DT,2026-12-05_test_pareto-test,300,0.5,0.877,0.8973,0.0692,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short two-step prompt",,False
+L11,DO,2026-12-05_test_pareto-test,300,0.7,0.653,0.9082,0.071,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short question",,False
+RS7,DT,2026-12-05_test_pareto-test,300,0.6,0.757,0.9251,0.0802,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short two-step prompt",,False
+L10,DO,2026-12-05_test_pareto-test,300,,1.0,0.79,0.0824,measured,"Decisions API, first 10 s at 1 frame/s, no audio, short question",False,False
+L11,DO,2026-12-05_test_pareto-test,300,0.8,0.543,0.9387,0.0854,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short question",,False
+L10,DO,2026-12-05_test_pareto-test,300,0.5,0.897,0.8327,0.0919,measured,"Decisions API, first 10 s at 1 frame/s, no audio, short question",,False
+RS7,DT,2026-12-05_test_pareto-test,300,0.7,0.613,0.9565,0.099,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short two-step prompt",,True
+L12,DO,2026-12-05_test_pareto-test,300,0.9,0.33,0.9899,0.1006,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, short question",,True
+L10,DO,2026-12-05_test_pareto-test,300,0.6,0.81,0.8519,0.1017,measured,"Decisions API, first 10 s at 1 frame/s, no audio, short question",,False
+L8,DO,2026-12-05_test_pareto-test,300,,1.0,0.64,0.1127,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, full question",False,False
+L3,DO,2026-12-05_test_pareto-test,300,,1.0,0.7933,0.1164,measured,"Decisions API, 20 s at 1 frame/s, no audio, short question",False,False
+L10,DO,2026-12-05_test_pareto-test,300,0.7,0.68,0.8971,0.1212,measured,"Decisions API, first 10 s at 1 frame/s, no audio, short question",,False
+RS7,DT,2026-12-05_test_pareto-test,300,0.8,0.497,0.9799,0.1222,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short two-step prompt",,False
+L11,DO,2026-12-05_test_pareto-test,300,0.9,0.37,0.991,0.1254,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short question",,True
+L7,DO,2026-12-05_test_pareto-test,300,,1.0,0.68,0.1259,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, full question",False,False
+L3,DO,2026-12-05_test_pareto-test,300,0.5,0.897,0.829,0.1298,measured,"Decisions API, 20 s at 1 frame/s, no audio, short question",,False
+L8,DO,2026-12-05_test_pareto-test,300,0.5,0.857,0.716,0.1316,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, full question",,False
+T8,DT,2026-12-05_test_pareto-test,300,,1.0,0.85,0.1389,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt (subject, then type)",False,False
+L3,DO,2026-12-05_test_pareto-test,300,0.6,0.817,0.8571,0.1425,measured,"Decisions API, 20 s at 1 frame/s, no audio, short question",,False
+L7,DO,2026-12-05_test_pareto-test,300,0.5,0.87,0.7433,0.1447,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, full question",,False
+R8,DT,2026-12-05_test_pareto-test,300,,1.0,0.87,0.1467,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt, revised step 1",True,False
+L8,DO,2026-12-05_test_pareto-test,300,0.6,0.767,0.7478,0.147,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, full question",,False
+L5,DO,2026-12-05_test_pareto-test,300,,1.0,0.7,0.1474,measured,"Decisions API, first 5 s at 1 frame/s, audio, full question",False,False
+L6,DO,2026-12-05_test_pareto-test,300,,1.0,0.6933,0.1491,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, full question",False,False
+L2,DO,2026-12-05_test_pareto-test,300,,1.0,0.8033,0.1493,measured,"Decisions API, 20 s at 1 frame/s, audio, short question",False,False
+L10,DO,2026-12-05_test_pareto-test,300,0.8,0.55,0.9273,0.1498,measured,"Decisions API, first 10 s at 1 frame/s, no audio, short question",,False
+T7,DT,2026-12-05_test_pareto-test,300,,1.0,0.8767,0.1521,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt (subject, then type)",True,False
+T8,DT,2026-12-05_test_pareto-test,300,0.5,0.887,0.8947,0.1567,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt (subject, then type)",,False
+R8,DT,2026-12-05_test_pareto-test,300,0.5,0.93,0.914,0.1577,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt, revised step 1",,False
+R7,DT,2026-12-05_test_pareto-test,300,,1.0,0.8967,0.1599,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt, revised step 1",True,False
+L7,DO,2026-12-05_test_pareto-test,300,0.6,0.77,0.7965,0.1635,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, full question",,False
+L9,DO,2026-12-05_test_pareto-test,300,,1.0,0.7267,0.1656,measured,"Decisions API, 20 s at 0.5 frame/s, audio, full question",False,False
+L6,DO,2026-12-05_test_pareto-test,300,0.5,0.897,0.7546,0.1663,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, full question",,False
+L5,DO,2026-12-05_test_pareto-test,300,0.5,0.88,0.75,0.1675,measured,"Decisions API, first 5 s at 1 frame/s, audio, full question",,False
+T7,DT,2026-12-05_test_pareto-test,300,0.5,0.903,0.9004,0.1684,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt (subject, then type)",,False
+L2,DO,2026-12-05_test_pareto-test,300,0.5,0.88,0.8485,0.1697,measured,"Decisions API, 20 s at 1 frame/s, audio, short question",,False
+T8,DT,2026-12-05_test_pareto-test,300,0.6,0.81,0.93,0.1715,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt (subject, then type)",,False
+T5,DT,2026-12-05_test_pareto-test,300,,1.0,0.8567,0.1736,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt (subject, then type)",False,False
+R7,DT,2026-12-05_test_pareto-test,300,0.5,0.917,0.9273,0.1744,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt, revised step 1",,False
+L3,DO,2026-12-05_test_pareto-test,300,0.7,0.667,0.9,0.1746,measured,"Decisions API, 20 s at 1 frame/s, no audio, short question",,False
+T6,DT,2026-12-05_test_pareto-test,300,,1.0,0.8733,0.1753,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt (subject, then type)",False,False
+RS7,DT,2026-12-05_test_pareto-test,300,0.9,0.343,1.0,0.1768,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, short two-step prompt",,True
+R8,DT,2026-12-05_test_pareto-test,300,0.6,0.827,0.9355,0.1775,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt, revised step 1",,False
+L9,DO,2026-12-05_test_pareto-test,300,0.5,0.92,0.7717,0.18,measured,"Decisions API, 20 s at 0.5 frame/s, audio, full question",,False
+R5,DT,2026-12-05_test_pareto-test,300,,1.0,0.8733,0.1814,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt, revised step 1",False,False
+L4,DO,2026-12-05_test_pareto-test,300,,1.0,0.7067,0.182,measured,"Decisions API, first 10 s at 1 frame/s, audio, full question",False,False
+R6,DT,2026-12-05_test_pareto-test,300,,1.0,0.8933,0.1831,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt, revised step 1",False,False
+L6,DO,2026-12-05_test_pareto-test,300,0.6,0.81,0.786,0.1841,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, full question",,False
+T7,DT,2026-12-05_test_pareto-test,300,0.6,0.823,0.9312,0.1847,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt (subject, then type)",,False
+L7,DO,2026-12-05_test_pareto-test,300,0.7,0.673,0.8267,0.187,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, full question",,False
+L2,DO,2026-12-05_test_pareto-test,300,0.6,0.797,0.8828,0.1874,measured,"Decisions API, 20 s at 1 frame/s, audio, short question",,False
+L8,DO,2026-12-05_test_pareto-test,300,0.7,0.597,0.8156,0.1889,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, full question",,False
+T6,DT,2026-12-05_test_pareto-test,300,0.5,0.923,0.9097,0.1899,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt (subject, then type)",,False
+T5,DT,2026-12-05_test_pareto-test,300,0.5,0.913,0.8942,0.1901,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+R7,DT,2026-12-05_test_pareto-test,300,0.6,0.837,0.9442,0.1911,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt, revised step 1",,False
+T8,DT,2026-12-05_test_pareto-test,300,0.7,0.727,0.9495,0.1911,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt (subject, then type)",,False
+L5,DO,2026-12-05_test_pareto-test,300,0.6,0.77,0.7922,0.1914,measured,"Decisions API, first 5 s at 1 frame/s, audio, full question",,False
+T9,DT,2026-12-05_test_pareto-test,300,,1.0,0.89,0.1918,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt (subject, then type)",False,False
+R5,DT,2026-12-05_test_pareto-test,300,0.5,0.933,0.9,0.1944,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+R6,DT,2026-12-05_test_pareto-test,300,0.5,0.94,0.9184,0.1948,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt, revised step 1",,False
+L1,DO,2026-12-05_test_pareto-test,300,,1.0,0.69,0.1959,measured,"Decisions API, 20 s at 1 frame/s, no audio, full question",False,False
+R8,DT,2026-12-05_test_pareto-test,300,0.7,0.737,0.9593,0.1991,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt, revised step 1",,False
+R9,DT,2026-12-05_test_pareto-test,300,,1.0,0.8933,0.1996,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt, revised step 1",False,False
+T9,DT,2026-12-05_test_pareto-test,300,0.5,0.943,0.9046,0.2033,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt (subject, then type)",,False
+L4,DO,2026-12-05_test_pareto-test,300,0.5,0.893,0.7687,0.2037,measured,"Decisions API, first 10 s at 1 frame/s, audio, full question",,False
+L9,DO,2026-12-05_test_pareto-test,300,0.6,0.81,0.8107,0.2044,measured,"Decisions API, 20 s at 0.5 frame/s, audio, full question",,False
+T7,DT,2026-12-05_test_pareto-test,300,0.7,0.743,0.9596,0.2046,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt (subject, then type)",,False
+R7,DT,2026-12-05_test_pareto-test,300,0.7,0.78,0.9658,0.205,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt, revised step 1",,False
+L3,DO,2026-12-05_test_pareto-test,300,0.8,0.563,0.9112,0.2066,measured,"Decisions API, 20 s at 1 frame/s, no audio, short question",,False
+T6,DT,2026-12-05_test_pareto-test,300,0.6,0.847,0.9409,0.207,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt (subject, then type)",,False
+T4,DT,2026-12-05_test_pareto-test,300,,1.0,0.8667,0.2082,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt (subject, then type)",False,False
+R6,DT,2026-12-05_test_pareto-test,300,0.6,0.877,0.9506,0.2089,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt, revised step 1",,False
+T5,DT,2026-12-05_test_pareto-test,300,0.6,0.823,0.9271,0.2109,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+R9,DT,2026-12-05_test_pareto-test,300,0.5,0.94,0.9113,0.2123,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt, revised step 1",,False
+R5,DT,2026-12-05_test_pareto-test,300,0.6,0.85,0.9294,0.2134,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+R4,DT,2026-12-05_test_pareto-test,300,,1.0,0.8767,0.216,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt, revised step 1",False,False
+L6,DO,2026-12-05_test_pareto-test,300,0.7,0.69,0.8454,0.2161,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, full question",,False
+L5,DO,2026-12-05_test_pareto-test,300,0.7,0.68,0.8284,0.2168,measured,"Decisions API, first 5 s at 1 frame/s, audio, full question",,False
+L1,DO,2026-12-05_test_pareto-test,300,0.5,0.893,0.75,0.2193,measured,"Decisions API, 20 s at 1 frame/s, no audio, full question",,False
+L2,DO,2026-12-05_test_pareto-test,300,0.7,0.677,0.9015,0.2206,measured,"Decisions API, 20 s at 1 frame/s, audio, short question",,False
+T1,DT,2026-12-05_test_pareto-test,300,,1.0,0.8833,0.2221,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt (subject, then type)",False,False
+T4,DT,2026-12-05_test_pareto-test,300,0.5,0.937,0.9004,0.2223,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+L4,DO,2026-12-05_test_pareto-test,300,0.6,0.817,0.8,0.2229,measured,"Decisions API, first 10 s at 1 frame/s, audio, full question",,False
+T9,DT,2026-12-05_test_pareto-test,300,0.6,0.86,0.938,0.223,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt (subject, then type)",,False
+R9,DT,2026-12-05_test_pareto-test,300,0.6,0.877,0.9468,0.2277,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt, revised step 1",,False
+D,DO,2026-12-05_test_pareto-test,300,,1.0,0.6967,0.2288,measured,"Gemini Decision 1 (Decisions API), calibrated probabilities",False,False
+T6,DT,2026-12-05_test_pareto-test,300,0.7,0.763,0.9607,0.2297,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt (subject, then type)",,False
+R1,DT,2026-12-05_test_pareto-test,300,,1.0,0.9033,0.2299,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt, revised step 1",True,False
+L8,DO,2026-12-05_test_pareto-test,300,0.8,0.49,0.8639,0.23,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, full question",,False
+L9,DO,2026-12-05_test_pareto-test,300,0.7,0.713,0.8645,0.2321,measured,"Decisions API, 20 s at 0.5 frame/s, audio, full question",,False
+R4,DT,2026-12-05_test_pareto-test,300,0.5,0.93,0.9176,0.2323,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+R8,DT,2026-12-05_test_pareto-test,300,0.8,0.63,0.9683,0.2329,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt, revised step 1",,False
+L7,DO,2026-12-05_test_pareto-test,300,0.8,0.54,0.858,0.2331,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, full question",,False
+R6,DT,2026-12-05_test_pareto-test,300,0.7,0.783,0.9617,0.2337,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt, revised step 1",,False
+T8,DT,2026-12-05_test_pareto-test,300,0.8,0.593,0.9551,0.2341,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt (subject, then type)",,False
+L10,DO,2026-12-05_test_pareto-test,300,0.9,0.35,0.9714,0.2354,measured,"Decisions API, first 10 s at 1 frame/s, no audio, short question",,False
+T1,DT,2026-12-05_test_pareto-test,300,0.5,0.937,0.9039,0.2371,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt (subject, then type)",,False
+T7,DT,2026-12-05_test_pareto-test,300,0.8,0.64,0.9635,0.2377,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt (subject, then type)",,False
+T5,DT,2026-12-05_test_pareto-test,300,0.7,0.723,0.9539,0.24,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+R5,DT,2026-12-05_test_pareto-test,300,0.7,0.75,0.9511,0.2419,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+R7,DT,2026-12-05_test_pareto-test,300,0.8,0.66,0.9747,0.2423,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt, revised step 1",,False
+L1,DO,2026-12-05_test_pareto-test,300,0.6,0.8,0.7833,0.2449,measured,"Decisions API, 20 s at 1 frame/s, no audio, full question",,False
+D,DO,2026-12-05_test_pareto-test,300,0.5,0.927,0.7338,0.2469,measured,"Gemini Decision 1 (Decisions API), calibrated probabilities",,False
+R1,DT,2026-12-05_test_pareto-test,300,0.5,0.93,0.9247,0.2472,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt, revised step 1",,False
+T4,DT,2026-12-05_test_pareto-test,300,0.6,0.833,0.952,0.2498,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+L4,DO,2026-12-05_test_pareto-test,300,0.7,0.727,0.8394,0.2505,measured,"Decisions API, first 10 s at 1 frame/s, audio, full question",,False
+R4,DT,2026-12-05_test_pareto-test,300,0.6,0.86,0.9419,0.2512,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+T9,DT,2026-12-05_test_pareto-test,300,0.7,0.757,0.9692,0.2535,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt (subject, then type)",,False
+T0,DT,2026-12-05_test_pareto-test,300,,1.0,0.8833,0.255,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt (subject, then type)",False,False
+R9,DT,2026-12-05_test_pareto-test,300,0.7,0.777,0.97,0.257,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt, revised step 1",,False
+L5,DO,2026-12-05_test_pareto-test,300,0.8,0.573,0.8605,0.2571,measured,"Decisions API, first 5 s at 1 frame/s, audio, full question",,False
+L6,DO,2026-12-05_test_pareto-test,300,0.8,0.573,0.8663,0.2601,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, full question",,False
+T6,DT,2026-12-05_test_pareto-test,300,0.8,0.67,0.9801,0.2616,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt (subject, then type)",,False
+L2,DO,2026-12-05_test_pareto-test,300,0.8,0.57,0.9123,0.2619,measured,"Decisions API, 20 s at 1 frame/s, audio, short question",,False
+R0,DT,2026-12-05_test_pareto-test,300,,1.0,0.8967,0.2628,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt, revised step 1",False,False
+R1,DT,2026-12-05_test_pareto-test,300,0.6,0.873,0.9427,0.2632,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt, revised step 1",,False
+T1,DT,2026-12-05_test_pareto-test,300,0.6,0.843,0.9447,0.2634,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt (subject, then type)",,False
+R6,DT,2026-12-05_test_pareto-test,300,0.8,0.687,0.9806,0.2667,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt, revised step 1",,False
+L9,DO,2026-12-05_test_pareto-test,300,0.8,0.62,0.871,0.2671,measured,"Decisions API, 20 s at 0.5 frame/s, audio, full question",,False
+T0,DT,2026-12-05_test_pareto-test,300,0.5,0.953,0.9126,0.2675,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+T4,DT,2026-12-05_test_pareto-test,300,0.7,0.773,0.9655,0.2692,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+R4,DT,2026-12-05_test_pareto-test,300,0.7,0.8,0.9583,0.27,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+T5,DT,2026-12-05_test_pareto-test,300,0.8,0.63,0.9735,0.2756,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+R0,DT,2026-12-05_test_pareto-test,300,0.5,0.953,0.9161,0.2757,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+L1,DO,2026-12-05_test_pareto-test,300,0.7,0.703,0.8389,0.2785,measured,"Decisions API, 20 s at 1 frame/s, no audio, full question",,False
+R5,DT,2026-12-05_test_pareto-test,300,0.8,0.64,0.9792,0.2834,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+D,DO,2026-12-05_test_pareto-test,300,0.6,0.803,0.805,0.2848,measured,"Gemini Decision 1 (Decisions API), calibrated probabilities",,False
+T1,DT,2026-12-05_test_pareto-test,300,0.7,0.773,0.9655,0.2872,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt (subject, then type)",,False
+R9,DT,2026-12-05_test_pareto-test,300,0.8,0.693,0.976,0.2879,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt, revised step 1",,False
+R1,DT,2026-12-05_test_pareto-test,300,0.7,0.79,0.9662,0.291,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt, revised step 1",,False
+R0,DT,2026-12-05_test_pareto-test,300,0.6,0.893,0.9291,0.2942,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+T0,DT,2026-12-05_test_pareto-test,300,0.6,0.867,0.9423,0.2942,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+T9,DT,2026-12-05_test_pareto-test,300,0.8,0.647,0.9794,0.2966,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt (subject, then type)",,False
+L4,DO,2026-12-05_test_pareto-test,300,0.8,0.597,0.8771,0.305,measured,"Decisions API, first 10 s at 1 frame/s, audio, full question",,False
+T4,DT,2026-12-05_test_pareto-test,300,0.8,0.67,0.9652,0.3107,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+R4,DT,2026-12-05_test_pareto-test,300,0.8,0.687,0.9757,0.3146,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+T8,DT,2026-12-05_test_pareto-test,300,0.9,0.437,0.9847,0.3181,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt (subject, then type)",,False
+R1,DT,2026-12-05_test_pareto-test,300,0.8,0.71,0.9765,0.3238,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt, revised step 1",,False
+L1,DO,2026-12-05_test_pareto-test,300,0.8,0.603,0.8729,0.3247,measured,"Decisions API, 20 s at 1 frame/s, no audio, full question",,False
+D,DO,2026-12-05_test_pareto-test,300,0.7,0.703,0.8531,0.3253,measured,"Gemini Decision 1 (Decisions API), calibrated probabilities",,False
+T0,DT,2026-12-05_test_pareto-test,300,0.7,0.777,0.97,0.3283,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+R0,DT,2026-12-05_test_pareto-test,300,0.7,0.797,0.9665,0.3299,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+T1,DT,2026-12-05_test_pareto-test,300,0.8,0.663,0.9849,0.3348,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt (subject, then type)",,False
+L3,DO,2026-12-05_test_pareto-test,300,0.9,0.347,0.9615,0.3358,measured,"Decisions API, 20 s at 1 frame/s, no audio, short question",,False
+R8,DT,2026-12-05_test_pareto-test,300,0.9,0.437,0.9924,0.336,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt, revised step 1",,False
+R7,DT,2026-12-05_test_pareto-test,300,0.9,0.47,1.0,0.3402,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt, revised step 1",,False
+L7,DO,2026-12-05_test_pareto-test,300,0.9,0.37,0.9189,0.3403,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, full question",,False
+T7,DT,2026-12-05_test_pareto-test,300,0.9,0.443,1.0,0.3431,measured,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt (subject, then type)",,False
+L6,DO,2026-12-05_test_pareto-test,300,0.9,0.433,0.9077,0.3441,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, full question",,False
+R6,DT,2026-12-05_test_pareto-test,300,0.9,0.52,0.9936,0.3521,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt, revised step 1",,False
+T6,DT,2026-12-05_test_pareto-test,300,0.9,0.493,0.9932,0.3553,measured,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt (subject, then type)",,False
+L5,DO,2026-12-05_test_pareto-test,300,0.9,0.4,0.8917,0.3685,measured,"Decisions API, first 5 s at 1 frame/s, audio, full question",,False
+D,DO,2026-12-05_test_pareto-test,300,0.8,0.62,0.8763,0.369,measured,"Gemini Decision 1 (Decisions API), calibrated probabilities",,False
+L8,DO,2026-12-05_test_pareto-test,300,0.9,0.3,0.9667,0.3757,measured,"Decisions API, 20 s at 0.1 frame/s, no audio, full question",,False
+T0,DT,2026-12-05_test_pareto-test,300,0.8,0.673,0.9752,0.3787,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+R0,DT,2026-12-05_test_pareto-test,300,0.8,0.687,0.9806,0.3827,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+R5,DT,2026-12-05_test_pareto-test,300,0.9,0.473,0.993,0.3832,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+L9,DO,2026-12-05_test_pareto-test,300,0.9,0.427,0.9141,0.3881,measured,"Decisions API, 20 s at 0.5 frame/s, audio, full question",,False
+T5,DT,2026-12-05_test_pareto-test,300,0.9,0.447,0.9925,0.3887,measured,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+L2,DO,2026-12-05_test_pareto-test,300,0.9,0.383,0.9565,0.3895,measured,"Decisions API, 20 s at 1 frame/s, audio, short question",,False
+R9,DT,2026-12-05_test_pareto-test,300,0.9,0.493,0.9932,0.4046,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt, revised step 1",,False
+T9,DT,2026-12-05_test_pareto-test,300,0.9,0.47,0.9929,0.4081,measured,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt (subject, then type)",,False
+R1,DT,2026-12-05_test_pareto-test,300,0.9,0.553,0.988,0.4155,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt, revised step 1",,False
+T4,DT,2026-12-05_test_pareto-test,300,0.9,0.497,0.9933,0.4192,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+L4,DO,2026-12-05_test_pareto-test,300,0.9,0.427,0.9141,0.4266,measured,"Decisions API, first 10 s at 1 frame/s, audio, full question",,False
+R4,DT,2026-12-05_test_pareto-test,300,0.9,0.497,0.9866,0.4349,measured,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+L1,DO,2026-12-05_test_pareto-test,300,0.9,0.447,0.9179,0.4386,measured,"Decisions API, 20 s at 1 frame/s, no audio, full question",,False
+T1,DT,2026-12-05_test_pareto-test,300,0.9,0.49,0.9932,0.4533,measured,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt (subject, then type)",,False
+R0,DT,2026-12-05_test_pareto-test,300,0.9,0.547,0.9878,0.4807,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt, revised step 1",,False
+T0,DT,2026-12-05_test_pareto-test,300,0.9,0.517,0.9871,0.4935,measured,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt (subject, then type)",,False
+D,DO,2026-12-05_test_pareto-test,300,0.9,0.453,0.9338,0.5047,measured,"Gemini Decision 1 (Decisions API), calibrated probabilities",,False
+SO27,GS,2026-12-05_test_pareto-test,300,,1.0,0.8167,0.8667,measured,"Gemini 3.8 Flash, static processing, short prompt, thinking low, 0.5 frame/s, no audio",False,False
+SO26,GS,2026-12-05_test_pareto-test,300,,1.0,0.8267,1.2548,measured,"Gemini 3.8 Flash, static processing, official prompt, thinking low, 0.25 frame/s, no audio",False,False
+SO25,GS,2026-12-05_test_pareto-test,300,,1.0,0.8233,1.4612,measured,"Gemini 3.8 Flash, static processing, official prompt, thinking low, 0.5 frame/s, no audio",False,False
+SF26,GS,2026-12-05_test_pareto-test,300,,1.0,0.85,1.5998,measured,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low, 0.25 frame/s, no audio",False,False
+SO14,GS,2026-12-05_test_pareto-test,300,,1.0,0.8267,1.6547,measured,"Gemini 3.8 Flash, static processing, short prompt",False,False
+SF25,GS,2026-12-05_test_pareto-test,300,,1.0,0.8733,1.7979,measured,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low, 0.5 frame/s, no audio",False,False
+SO24,GS,2026-12-05_test_pareto-test,300,,1.0,0.82,1.8227,measured,"Gemini 3.8 Flash, static processing, official prompt, thinking low, no audio",False,False
+AO16,GA,2026-12-05_test_pareto-test,300,,1.0,0.83,1.8894,measured,"Gemini 3.8 Flash, agentic processing, short prompt, thinking low",False,False
+SO9,GS,2026-12-05_test_pareto-test,300,,1.0,0.8167,1.8925,measured,"Gemini 3.8 Flash, static processing, official prompt, first 5 s",False,False
+SO2,GS,2026-12-05_test_pareto-test,300,,1.0,0.8267,1.9362,measured,"Gemini 3.8 Flash, static processing, official prompt, thinking low",False,False
+SO6,GS,2026-12-05_test_pareto-test,300,,1.0,0.83,1.9788,measured,"Gemini 3.8 Flash, static processing, official prompt, 0.25 frame/s",False,False
+SO7,GS,2026-12-05_test_pareto-test,300,,1.0,0.7967,1.9857,measured,"Gemini 3.8 Flash, static processing, official prompt, 0.1 frame/s",False,False
+SF24,GS,2026-12-05_test_pareto-test,300,,1.0,0.8667,2.1329,measured,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low, no audio",False,False
+SO8,GS,2026-12-05_test_pareto-test,300,,1.0,0.83,2.1504,measured,"Gemini 3.8 Flash, static processing, official prompt, first 10 s",False,False
+SO5,GS,2026-12-05_test_pareto-test,300,,1.0,0.83,2.1549,measured,"Gemini 3.8 Flash, static processing, official prompt, 0.5 frame/s",False,False
+SF2,GS,2026-12-05_test_pareto-test,300,,1.0,0.8767,2.2255,measured,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low",False,False
+SO4,GS,2026-12-05_test_pareto-test,300,,1.0,0.8267,2.2465,measured,"Gemini 3.8 Flash, static processing, official prompt, no audio",False,False
+B,GS,2026-12-05_test_pareto-test,300,,1.0,0.84,2.4287,measured,"Gemini 3.8 Flash, static processing at 1 fps",False,False
+SF9,GS,2026-12-05_test_pareto-test,300,,1.0,0.8567,2.7577,measured,"Gemini 3.8 Flash, static processing, two-step prompt, first 5 s",False,False
+SF7,GS,2026-12-05_test_pareto-test,300,,1.0,0.8233,2.7756,measured,"Gemini 3.8 Flash, static processing, two-step prompt, 0.1 frame/s",False,False
+SF6,GS,2026-12-05_test_pareto-test,300,,1.0,0.8733,2.8424,measured,"Gemini 3.8 Flash, static processing, two-step prompt, 0.25 frame/s",False,False
+SF5,GS,2026-12-05_test_pareto-test,300,,1.0,0.89,2.9882,measured,"Gemini 3.8 Flash, static processing, two-step prompt, 0.5 frame/s",False,False
+SF8,GS,2026-12-05_test_pareto-test,300,,1.0,0.8667,3.0497,measured,"Gemini 3.8 Flash, static processing, two-step prompt, first 10 s",False,False
+SO3,GS,2026-12-05_test_pareto-test,300,,1.0,0.84,3.094,measured,"Gemini 3.8 Flash, static processing, official prompt, thinking high",False,False
+AO14,GA,2026-12-05_test_pareto-test,300,,1.0,0.8333,3.1359,measured,"Gemini 3.8 Flash, agentic processing, short prompt",False,False
+AO2,GA,2026-12-05_test_pareto-test,300,,1.0,0.8267,3.1949,measured,"Gemini 3.8 Flash, agentic processing, official prompt, thinking low",False,False
+SF4,GS,2026-12-05_test_pareto-test,300,,1.0,0.8767,3.2131,measured,"Gemini 3.8 Flash, static processing, two-step prompt, no audio",False,False
+SF0,GS,2026-12-05_test_pareto-test,300,,1.0,0.8833,3.3775,measured,"Gemini 3.8 Flash, static processing, two-step prompt",False,False
+AF2,GA,2026-12-05_test_pareto-test,300,,1.0,0.88,4.2418,measured,"Gemini 3.8 Flash, agentic processing, two-step prompt, thinking low",False,False
+SO11,GS,2026-12-05_test_pareto-test,300,,1.0,0.8267,4.3463,measured,"Gemini 3.8 Flash, static processing, official prompt, resolution high",False,False
+AO4,GA,2026-12-05_test_pareto-test,300,,1.0,0.83,4.8429,measured,"Gemini 3.8 Flash, agentic processing, official prompt, no audio",False,False
+A,GA,2026-12-05_test_pareto-test,300,,1.0,0.8367,4.9055,measured,"Gemini 3.8 Flash, agentic processing",False,False
+SF11,GS,2026-12-05_test_pareto-test,300,,1.0,0.8967,5.2786,measured,"Gemini 3.8 Flash, static processing, two-step prompt, resolution high",False,False
+SF3,GS,2026-12-05_test_pareto-test,300,,1.0,0.8967,5.6489,measured,"Gemini 3.8 Flash, static processing, two-step prompt, thinking high",False,False
+AF0,GA,2026-12-05_test_pareto-test,300,,1.0,0.89,8.1588,measured,"Gemini 3.8 Flash, agentic processing, two-step prompt",False,False
+AF4,GA,2026-12-05_test_pareto-test,300,,1.0,0.8833,8.3589,measured,"Gemini 3.8 Flash, agentic processing, two-step prompt, no audio",False,False

@@ -1,0 +1,21 @@
+{
+ "clip_id": "376925edb03c47d1a4119ccf9ed272f3",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:30:28",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 4,
+ "sampling_fps": 2,
+ "notes": "small figure in woods",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:53:48",
+ "check_note": "",
+ "changed": []
+}

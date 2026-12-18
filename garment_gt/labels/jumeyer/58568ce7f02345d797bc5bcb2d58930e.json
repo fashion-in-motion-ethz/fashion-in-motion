@@ -1,0 +1,316 @@
+{
+ "clip_id": "58568ce7f02345d797bc5bcb2d58930e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:14:57",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "BAGS",
+  "JEANS",
+  "JEWELRY",
+  "PAJAMAS & LOUNGEWEAR",
+  "SHIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "JEANS",
+   "JEWELRY",
+   "PAJAMAS & LOUNGEWEAR",
+   "SHIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "PAJAMAS & LOUNGEWEAR",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:PAJAMA SET",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 80.0
+     },
+     {
+      "material": "RIBBED",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#ADD8E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tied around waist",
+      "The shirt is tied around the waist"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B0C4DE",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:WOVEN TEXTURE",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "net bag",
+      "The bag has a net-like woven structure"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:STACKABLE RINGS",
+     "TYPE:RING"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "MORELLATO",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bow shape",
+      "The rings feature bow-shaped crystal arrangements"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:LAYERED NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "MORELLATO",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:TENNIS BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "MORELLATO",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:DROP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "MORELLATO",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

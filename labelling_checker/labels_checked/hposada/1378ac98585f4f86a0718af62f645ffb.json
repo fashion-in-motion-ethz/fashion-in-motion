@@ -1,0 +1,47 @@
+{
+ "clip_id": "1378ac98585f4f86a0718af62f645ffb",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:44:06",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "garments difficult to identify",
+ "keyframes": [
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  },
+  {
+   "frame_number": 28,
+   "timestamp_s": 13.5,
+   "source_frame_index": 405
+  },
+  {
+   "frame_number": 32,
+   "timestamp_s": 15.5,
+   "source_frame_index": 465
+  },
+  {
+   "frame_number": 37,
+   "timestamp_s": 18.0,
+   "source_frame_index": 540
+  },
+  {
+   "frame_number": 41,
+   "timestamp_s": 20.0,
+   "source_frame_index": 600
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "runway with comments in different language",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:36:47",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,155 @@
+{
+ "clip_id": "bea7784064244f5e9fd0c9b96bcc8af1",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:02:00",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "JEWELRY",
+  "SHIRTS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JEWELRY",
+   "SHIRTS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "SHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:PATCH POCKETS",
+     "FIT:BOXY",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "denim wash",
+      "The shirt has a medium blue denim wash"
+     ],
+     [
+      "silver buttons",
+      "The shirt features silver-toned buttons"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C82A8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TIERED",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "multi-colored pattern",
+      "The skirt features a pattern with various colors like brown, blue, orange, and purple"
+     ],
+     [
+      "gathered tier",
+      "The skirt has a gathered tier detail"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7A5C4D",
+      "pct": 35.0
+     },
+     {
+      "hex": "#1E5B99",
+      "pct": 25.0
+     },
+     {
+      "hex": "#E08E79",
+      "pct": 20.0
+     },
+     {
+      "hex": "#9B82B3",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:LAYERED NECKLACE",
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "layered look",
+      "The person is wearing multiple necklaces layered together"
+     ],
+     [
+      "coin pendants",
+      "Some of the necklaces feature coin-like pendants"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5C158",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

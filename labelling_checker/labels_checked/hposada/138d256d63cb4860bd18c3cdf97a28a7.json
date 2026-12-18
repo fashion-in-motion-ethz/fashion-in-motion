@@ -1,0 +1,21 @@
+{
+ "clip_id": "138d256d63cb4860bd18c3cdf97a28a7",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:39:57",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 14,
+ "sampling_fps": 2,
+ "notes": "woman shopping in music store",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:06:10",
+ "check_note": "",
+ "changed": []
+}

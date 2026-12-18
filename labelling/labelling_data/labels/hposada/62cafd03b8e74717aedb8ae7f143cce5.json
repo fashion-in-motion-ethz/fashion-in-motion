@@ -1,0 +1,88 @@
+{
+ "video_id": "62cafd03b8e74717aedb8ae7f143cce5",
+ "post_id": "3994156442499716866",
+ "row_index": 50959,
+ "source": "https://static.inditex.com/assets/public/62ca/fd03/b8e74717aedb/8ae7f143cce5/elle_italia_3994156442499716866_2026-09-25T18_22_53_9.mp4",
+ "username": "elle_italia",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 10.97,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:34:48",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 3,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "model 1",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "model 2",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 3,
+   "description": "model 3",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": false,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "a lot of protagonists if any in the first place, prob aorund 9 visible enough."
+}

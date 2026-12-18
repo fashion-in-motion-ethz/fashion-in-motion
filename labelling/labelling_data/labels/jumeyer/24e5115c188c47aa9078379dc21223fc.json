@@ -1,0 +1,46 @@
+{
+ "video_id": "24e5115c188c47aa9078379dc21223fc",
+ "post_id": "3996388657320843991",
+ "row_index": 33260,
+ "source": "https://static.inditex.com/assets/public/24e5/115c/188c47aa9078/379dc21223fc/instylemagazine_3996388657320843991_2026-09-28T20_19_43_0.mp4",
+ "username": "instylemagazine",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.09,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:19:58",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in black dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "many people in the background"
+}

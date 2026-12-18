@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-04_dev_prompt-fixes-2",
+ "split": "dev",
+ "created_utc": "2026-12-04T20:25:39.900+00:00",
+ "note": "Round 2 of the prompt fixes, from the 12 dev errors of the two-step (F4): revised subject and type questions, talk question; F4 asked again as control",
+ "conclusion": "Control G0 (= F4 of round 1) 0.88, identical answers to round 1. Subject v2 + round-1 type question (G1): 0.90, fixed 2 (front row, charm advert), broke 0; not significant (p=0.5). Type question v2 (G2): 0.90, fixes the mannequin presentation but breaks one OUTFIT_STYLING clip into COMMENTARY: no net gain. The two rejected outfit clips and the carpet clip are not fixed. Talk question: the model hears fashion talk in the interviews labelled NOT_FASHION, so the talk rule (G3) changes nothing. Diminishing returns: 10 errors left, 4 doubtful labels, 4 contradictory label pairs. Scored by bench/prompt_fixes.py --round 2",
+ "created_by_git": {
+  "commit": "93220a85b2e9deafc01478608cceb574e5d4c7fb",
+  "dirty": false
+ },
+ "commands": [
+  {
+   "utc": "2026-12-04T20:25:39.905+00:00",
+   "argv": "python -m bench.run score --exp prompt-fixes-2 --split dev --note Round 2 of the prompt fixes, from the 12 dev errors of the two-step (F4): revised subject and type questions, talk question; F4 asked again as control --config DF2 --runs 1",
+   "git": "93220a8",
+   "configs": [
+    "gemini_decision_fixes2"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  }
+ ]
+}

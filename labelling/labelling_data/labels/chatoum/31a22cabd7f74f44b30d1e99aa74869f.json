@@ -1,0 +1,24 @@
+{
+ "video_id": "31a22cabd7f74f44b30d1e99aa74869f",
+ "post_id": "3978141916215791924",
+ "row_index": 75503,
+ "source": "https://static.inditex.com/assets/public/31a2/2cab/d7f74f44b30d/1e99aa74869f/emilisindlev_3978141916215791924_2026-09-03T16_05_55_0.mp4",
+ "username": "emilisindlev",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 13.43,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:38:53",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "too many people no single protagonist"
+}

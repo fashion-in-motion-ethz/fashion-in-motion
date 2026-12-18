@@ -1,0 +1,88 @@
+{
+ "video_id": "75a291aa578344be9d9b8013c4633c2d",
+ "post_id": "3961389169717250634",
+ "row_index": 86101,
+ "source": "https://static.inditex.com/assets/public/75a2/91aa/578344be9d9b/8013c4633c2d/feve__r_3961389169717250634_2026-08-11T13_00_25_17.mp4",
+ "username": "feve__r",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 5.27,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:14:29",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 3,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "man",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 3,
+   "description": "child",
+   "visible": {
+    "head": false,
+    "upper_body": true,
+    "arms": false,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

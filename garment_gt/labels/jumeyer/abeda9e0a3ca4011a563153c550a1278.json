@@ -1,0 +1,282 @@
+{
+ "clip_id": "abeda9e0a3ca4011a563153c550a1278",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:51:05",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "JEWELRY",
+  "SHIRTS",
+  "SHORTS & BERMUDAS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY",
+   "SHIRTS",
+   "SHORTS & BERMUDAS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:RUFFLES",
+     "FIT:SLIM FIT",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE",
+     "TYPE:BLOUSE"
+    ],
+    "material": [
+     {
+      "material": "MESH",
+      "pct": 50.0
+     },
+     {
+      "material": "TULLE",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer body",
+      "The main body of the top is made of a sheer material."
+     ],
+     [
+      "scalloped edges",
+      "The deep v-neckline features scalloped edges."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     },
+     {
+      "hex": "#E5D3C8",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:UTILITY POCKETS",
+     "FIT:STRAIGHT",
+     "LENGTH:BERMUDA",
+     "RISE:MID",
+     "TYPE:BERMUDA"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front patch pockets",
+      "The shorts feature large patch pockets on the front."
+     ],
+     [
+      "belt loops",
+      "The shorts have wide belt loops at the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:DANGLE EARRINGS",
+     "SUBTYPE:STATEMENT EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "shoulder-grazing length",
+      "The earrings are exceptionally long, reaching down to the shoulders."
+     ],
+     [
+      "fringe design",
+      "The earrings feature a metallic fringe or tassel design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:CUT-OUTS",
+     "DETAILS:EYELETS",
+     "DETAILS:RUFFLES",
+     "FIT:SLIM FIT",
+     "LENGTH:MINI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE",
+     "TYPE:V-NECK"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "3d floral appliques",
+      "The skirt portion is covered in 3D floral appliques."
+     ],
+     [
+      "scalloped hemline",
+      "The bottom hem of the dress has a scalloped edge."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:EYELETS",
+     "DETAILS:RUFFLES",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE",
+     "TYPE:BLOUSE-SHIRT HYBRID"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ruffled placket",
+      "The shirt features ruffles along the button placket and collar."
+     ],
+     [
+      "embroidered cutouts",
+      "The sleeves feature embroidered eyelet cutouts."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:DANGLE EARRINGS",
+     "SUBTYPE:STATEMENT EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sculptural design",
+      "The earrings have a sculptural, possibly floral, metallic design."
+     ],
+     [
+      "asymmetric elements",
+      "The earrings appear to have dangling, asymmetric elements."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

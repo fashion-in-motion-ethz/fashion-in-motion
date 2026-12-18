@@ -1,0 +1,46 @@
+{
+ "video_id": "88074b61a6b947d89b7c1882e843585f",
+ "post_id": "3988393199101228859",
+ "row_index": 10458,
+ "source": "https://static.inditex.com/assets/public/8807/4b61/a6b947d89b7c/1882e843585f/10magazine_3988393199101228859_2026-09-17T19_33_36_0.mp4",
+ "username": "10magazine",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 9.27,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:46:50",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Man dressing a coat",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "Protagonist is not a woman"
+}

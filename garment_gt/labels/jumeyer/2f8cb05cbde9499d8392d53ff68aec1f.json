@@ -1,0 +1,137 @@
+{
+ "clip_id": "2f8cb05cbde9499d8392d53ff68aec1f",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:32:30",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "JACKETS",
+  "SHORTS & BERMUDAS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JACKETS",
+   "SHORTS & BERMUDAS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:OPEN FRONT",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "NECKLINE:COLLARED",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:BIKER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized silhouette",
+      "The jacket features a very large, oversized silhouette."
+     ],
+     [
+      "belted hem",
+      "The jacket has a belt detail at the bottom hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8A847D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:SHORT",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "SLEEVES:STRAPS",
+     "TYPE:TANK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "scalloped edge",
+      "The neckline of the top has a subtle scalloped or textured edge."
+     ],
+     [
+      "ribbed texture",
+      "The fabric of the top appears to have a ribbed texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:ELASTIC WAIST",
+     "FIT:REGULAR",
+     "LENGTH:MINI",
+     "RISE:HIGH WAIST",
+     "TYPE:BOXER STYLE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bloomer shape",
+      "The shorts have a puffy, gathered shape similar to bloomers."
+     ],
+     [
+      "gathered waistband",
+      "The shorts feature a gathered elastic waistband."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0E5E1",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

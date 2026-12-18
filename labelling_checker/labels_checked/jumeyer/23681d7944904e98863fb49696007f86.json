@@ -1,0 +1,21 @@
+{
+ "clip_id": "23681d7944904e98863fb49696007f86",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:16",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "audio is in another language, intention not clear",
+ "keyframes": [],
+ "n_frames_available": 40,
+ "sampling_fps": 2,
+ "notes": "looks like an interview but not talking about the outfit",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:16:44",
+ "check_note": "",
+ "changed": []
+}

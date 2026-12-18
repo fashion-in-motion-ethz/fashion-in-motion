@@ -1,0 +1,27 @@
+{
+ "clip_id": "ed1a2c8fc5a9477cb3f6be4c1b8a6434",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:50:33",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  }
+ ],
+ "n_frames_available": 9,
+ "sampling_fps": 2,
+ "notes": "woman showing her outfit",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:34:41",
+ "check_note": "",
+ "changed": []
+}

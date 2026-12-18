@@ -1,0 +1,46 @@
+{
+ "video_id": "de84667fa00349d194b3a57d34834e27",
+ "post_id": "3998524249874727779",
+ "row_index": 22481,
+ "source": "https://static.inditex.com/assets/public/de84/667f/a00349d194b3/a57d34834e27/hypebeaststyle_3998524249874727779_2026-10-01T19_00_03_0.mp4",
+ "username": "hypebeaststyle",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 11.0,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:55:31",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Several Protagonists",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "Edge Case Fashion Show with multiple Protagonist",
+ "notes": ""
+}

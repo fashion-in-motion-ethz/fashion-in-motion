@@ -1,0 +1,96 @@
+{
+ "clip_id": "e83f923f050945edb0ac1506078310f6",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:14:59",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "JACKETS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JACKETS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:EYELETS",
+     "DETAILS:SIDE POCKETS",
+     "DETAILS:ZIP FRONT",
+     "FIT:BOXY",
+     "LENGTH:CROPPED",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "silver hardware",
+      "The jacket features a silver zipper and belt buckle."
+     ],
+     [
+      "gathered cuffs",
+      "The sleeves are gathered at the cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A182D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MINI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "POLYESTER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#5D4055",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

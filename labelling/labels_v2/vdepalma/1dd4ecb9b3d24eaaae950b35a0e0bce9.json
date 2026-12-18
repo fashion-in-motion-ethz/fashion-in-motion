@@ -1,0 +1,23 @@
+{
+ "clip_id": "1dd4ecb9b3d24eaaae950b35a0e0bce9",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:16:41",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 13,
+   "timestamp_s": 6.0,
+   "source_frame_index": 180
+  }
+ ],
+ "n_frames_available": 18,
+ "sampling_fps": 2,
+ "notes": ""
+}

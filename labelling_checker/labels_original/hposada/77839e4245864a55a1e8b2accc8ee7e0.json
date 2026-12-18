@@ -1,0 +1,28 @@
+{
+ "clip_id": "77839e4245864a55a1e8b2accc8ee7e0",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:10:27",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 25
+  },
+  {
+   "frame_number": 6,
+   "timestamp_s": 2.5,
+   "source_frame_index": 62
+  }
+ ],
+ "n_frames_available": 20,
+ "sampling_fps": 2,
+ "notes": ""
+}

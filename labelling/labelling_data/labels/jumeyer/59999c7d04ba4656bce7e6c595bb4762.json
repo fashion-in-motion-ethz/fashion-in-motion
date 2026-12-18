@@ -1,0 +1,24 @@
+{
+ "video_id": "59999c7d04ba4656bce7e6c595bb4762",
+ "post_id": "3991991553555901256",
+ "row_index": 12280,
+ "source": "https://static.inditex.com/assets/public/5999/9c7d/04ba4656bce7/e6c595bb4762/stormibree_3991991553555901256_2026-09-22T18_41_38_10.mp4",
+ "username": "stormibree",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 3.91,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:27:50",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "too dark / blurry",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

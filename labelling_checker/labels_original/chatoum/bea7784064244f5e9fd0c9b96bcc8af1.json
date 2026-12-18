@@ -1,0 +1,23 @@
+{
+ "clip_id": "bea7784064244f5e9fd0c9b96bcc8af1",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:41:48",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 10,
+   "timestamp_s": 4.5,
+   "source_frame_index": 135
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "skirt styled with denim top for fall colours; could be product discovery"
+}

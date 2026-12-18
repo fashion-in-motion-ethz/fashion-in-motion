@@ -1,0 +1,257 @@
+{
+ "clip_id": "31f10b90024b4cde9adb317ab2e7c0f7",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:34:55",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "GLASSES",
+  "HEAD ACCESSORIES",
+  "JEWELRY",
+  "PAJAMAS & LOUNGEWEAR",
+  "SHIRTS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "GLASSES",
+   "HEAD ACCESSORIES",
+   "JEWELRY",
+   "PAJAMAS & LOUNGEWEAR",
+   "SHIRTS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "PAJAMAS & LOUNGEWEAR",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "TYPE:ROBE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "red logo",
+      "The robe has a red letter F logo on the chest."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 95.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 5.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:HAIR CLIPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFD700",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FRAME STYLE:RECTANGULAR",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:THICK FRAME",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "NECKLINE:COLLARED",
+     "SLEEVES:ROLLED-UP"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "PREPPY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "vertical stripes",
+      "The shirt has vertical stripes."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 70.0
+     },
+     {
+      "hex": "#ADD8E6",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "PREPPY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "draped over shoulders",
+      "The sweater is worn draped over the shoulders."
+     ],
+     [
+      "white text",
+      "There is some white text printed on the sweater."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "rectangular pendant",
+      "The necklace has a rectangular pendant or link."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:HOOP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

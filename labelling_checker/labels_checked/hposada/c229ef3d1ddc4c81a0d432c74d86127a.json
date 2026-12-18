@@ -1,0 +1,21 @@
+{
+ "clip_id": "c229ef3d1ddc4c81a0d432c74d86127a",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:14:28",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 25,
+ "sampling_fps": 2,
+ "notes": "makeup",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:53:04",
+ "check_note": "",
+ "changed": []
+}

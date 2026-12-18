@@ -1,0 +1,33 @@
+{
+ "clip_id": "968dec57d9204cadb44efb5a0d3275a8",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:19:34",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 45
+  },
+  {
+   "frame_number": 15,
+   "timestamp_s": 7.0,
+   "source_frame_index": 210
+  },
+  {
+   "frame_number": 26,
+   "timestamp_s": 12.5,
+   "source_frame_index": 375
+  }
+ ],
+ "n_frames_available": 32,
+ "sampling_fps": 2,
+ "notes": ""
+}

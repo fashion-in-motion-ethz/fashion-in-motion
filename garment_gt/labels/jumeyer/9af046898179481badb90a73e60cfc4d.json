@@ -1,0 +1,173 @@
+{
+ "clip_id": "9af046898179481badb90a73e60cfc4d",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:46:31",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "FLATS & LOAFERS",
+  "JACKETS",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "FLATS & LOAFERS",
+   "PANTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "FIT:OVERSIZED",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "MINIMAL"
+    ],
+    "brand": "Tod's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cowl neck",
+      "The top features a draped cowl neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B7D7B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:BALLOON"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "MINIMAL"
+    ],
+    "brand": "Tod's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gathered hem",
+      "The pants have a gathered hem at the ankles."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B7D7B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUCKLE",
+     "DETAILS:HARDWARE",
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:LARGE",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "MINIMAL"
+    ],
+    "brand": "Tod's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold hardware",
+      "The bag features gold-toned metal hardware."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5F5",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:BALLET"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Tod's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pebbled sole",
+      "The shoes feature a signature pebbled rubber sole."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B3A3A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

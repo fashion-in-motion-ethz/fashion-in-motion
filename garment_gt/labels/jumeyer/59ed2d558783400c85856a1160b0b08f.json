@@ -1,0 +1,181 @@
+{
+ "clip_id": "59ed2d558783400c85856a1160b0b08f",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:03:49",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "HEELS",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "HEELS",
+   "PANTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "SLEEVES:STRAPLESS",
+     "TYPE:TUBE"
+    ],
+    "material": [
+     {
+      "material": "TULLE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "3D texture",
+      "The top features a voluminous, 3D ruffled texture."
+     ],
+     [
+      "bright color",
+      "The garment is in a very vibrant, eye-catching shade of blue."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#0080FF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:LONG",
+     "RISE:LOW",
+     "TYPE:LEGGINGS"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "opaque fabric",
+      "The leggings are made of a dense, opaque material."
+     ],
+     [
+      "seamless look",
+      "The pants have a smooth, almost seamless appearance."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "SHAPE:LARGE",
+     "SHAPE:SLOUCHY",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chain trim",
+      "The bag is edged with a prominent metal chain."
+     ],
+     [
+      "folded carry",
+      "The large bag is being carried folded over under the arm."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic design",
+      "The shoes feature a timeless, classic pump silhouette."
+     ],
+     [
+      "low vamp",
+      "The pumps have a low cut at the front, exposing the top of the foot."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

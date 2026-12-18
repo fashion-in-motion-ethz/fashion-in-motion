@@ -1,0 +1,67 @@
+{
+ "video_id": "6beb0dc963de4607a96f831bd1ac1c88",
+ "post_id": "3997489998168496127",
+ "row_index": 6006,
+ "source": "https://static.inditex.com/assets/public/6beb/0dc9/63de4607a96f/831bd1ac1c88/thestreetpie_3997489998168496127_2026-09-30T08_46_04_0.mp4",
+ "username": "thestreetpie",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 3.77,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:44:40",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 2,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Woman walking at the left with black/brown boots, cream leggings, brown blazer/jacket, brown bag",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": true
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "Woman walking at the right with brown hils, black skirt,  brown blazer/jacket, brown bag",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

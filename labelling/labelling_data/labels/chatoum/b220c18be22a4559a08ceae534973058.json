@@ -1,0 +1,24 @@
+{
+ "video_id": "b220c18be22a4559a08ceae534973058",
+ "post_id": "3972205536941598119",
+ "row_index": 28815,
+ "source": "https://static.inditex.com/assets/public/b220/c18b/e22a4559a08c/eae534973058/fastpapermag_3972205536941598119_2026-08-26T11_30_07_0.mp4",
+ "username": "fastpapermag",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 15.67,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:38:07",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "clothes not clearly visible",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": true,
+ "uncertain_reason": "product shoot with a lot of different women and different clothes",
+ "notes": ""
+}

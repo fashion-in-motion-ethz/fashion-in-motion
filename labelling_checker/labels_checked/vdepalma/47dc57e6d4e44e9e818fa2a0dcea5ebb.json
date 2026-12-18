@@ -1,0 +1,23 @@
+{
+ "clip_id": "47dc57e6d4e44e9e818fa2a0dcea5ebb",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:21:24",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "the videos zooms on clothes but hard to in infer the purpose",
+ "keyframes": [],
+ "n_frames_available": 6,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:46:09",
+ "check_note": "",
+ "changed": [
+  "category_unsure"
+ ]
+}

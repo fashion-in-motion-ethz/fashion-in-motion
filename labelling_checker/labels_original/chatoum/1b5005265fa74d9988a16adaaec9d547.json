@@ -1,0 +1,17 @@
+{
+ "clip_id": "1b5005265fa74d9988a16adaaec9d547",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:47:46",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "glutes workout"
+}

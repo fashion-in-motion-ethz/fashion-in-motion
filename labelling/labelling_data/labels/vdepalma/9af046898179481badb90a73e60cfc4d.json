@@ -1,0 +1,46 @@
+{
+ "video_id": "9af046898179481badb90a73e60cfc4d",
+ "post_id": "3994122853422214587",
+ "row_index": 48562,
+ "source": "https://static.inditex.com/assets/public/9af0/4689/8179481badb9/0a73e60cfc4d/tods_3994122853422214587_2026-09-25T17_16_00_0.mp4",
+ "username": "tods",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 13.04,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:39:55",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman walking the runway with matched brown shirt and trousers, white bag and red schoes",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

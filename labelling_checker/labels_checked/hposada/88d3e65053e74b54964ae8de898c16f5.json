@@ -1,0 +1,21 @@
+{
+ "clip_id": "88d3e65053e74b54964ae8de898c16f5",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:12:03",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 12,
+ "sampling_fps": 2,
+ "notes": "man swimming",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:52:12",
+ "check_note": "",
+ "changed": []
+}

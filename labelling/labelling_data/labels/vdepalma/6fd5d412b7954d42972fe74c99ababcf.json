@@ -1,0 +1,46 @@
+{
+ "video_id": "6fd5d412b7954d42972fe74c99ababcf",
+ "post_id": "3992453846716767955",
+ "row_index": 10328,
+ "source": "https://static.inditex.com/assets/public/6fd5/d412/b7954d42972f/e74c99ababcf/voguegermany_3992453846716767955_2026-09-23T10_01_02_0.mp4",
+ "username": "voguegermany",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 17.7,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:32:10",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "4+ Protagonists all very important (Edge Case Fashion Walk)",
+ "notes": ""
+}

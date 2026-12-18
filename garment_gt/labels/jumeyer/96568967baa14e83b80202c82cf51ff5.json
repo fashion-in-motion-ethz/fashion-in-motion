@@ -1,0 +1,79 @@
+{
+ "clip_id": "96568967baa14e83b80202c82cf51ff5",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:43:29",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLITS",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cowl back",
+      "The dress features a draped cowl detail at the open back."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#151515",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 85,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:CAP",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D01010",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

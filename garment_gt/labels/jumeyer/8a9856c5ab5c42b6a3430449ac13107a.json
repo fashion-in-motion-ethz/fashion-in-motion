@@ -1,0 +1,170 @@
+{
+ "clip_id": "8a9856c5ab5c42b6a3430449ac13107a",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:29:46",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "HEELS",
+  "JACKETS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "model marked heels as sandals",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "JACKETS",
+   "SANDALS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OPEN FRONT",
+     "FIT:OVERSIZED",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARLESS",
+     "SLEEVES:CAPE",
+     "TYPE:CAPE"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather texture",
+      "The jacket has a voluminous feather-like texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FDF5E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "RISE:MID"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 80.0
+     },
+     {
+      "material": "SATIN",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather texture",
+      "The skirt has a voluminous feather-like texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FDF5E6",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:EYELETS",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:ANKLE STRAP",
+     "DETAILS:BUCKLE",
+     "DETAILS:STRAPS",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

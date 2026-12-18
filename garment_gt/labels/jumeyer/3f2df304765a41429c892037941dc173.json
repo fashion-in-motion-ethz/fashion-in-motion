@@ -1,0 +1,76 @@
+{
+ "clip_id": "3f2df304765a41429c892037941dc173",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:45:07",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "TOPS"
+ ],
+ "unsure": true,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:PEPLUM",
+     "FIT:SLIM FIT",
+     "LENGTH:SHORT",
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:SLEEVELESS",
+     "SLEEVES:STRAPS",
+     "TYPE:PEPLUM"
+    ],
+    "material": [
+     {
+      "material": "JACQUARD",
+      "pct": 50.0
+     },
+     {
+      "material": "METALLIC",
+      "pct": 50.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The top features a shiny metallic finish."
+     ],
+     [
+      "bustier bodice",
+      "The top has a structured, bustier-style bodice."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 60.0
+     },
+     {
+      "hex": "#9A8B62",
+      "pct": 40.0
+     }
+    ]
+   }
+  ]
+ }
+}

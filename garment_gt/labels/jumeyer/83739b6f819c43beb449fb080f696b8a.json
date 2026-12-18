@@ -1,0 +1,534 @@
+{
+ "clip_id": "83739b6f819c43beb449fb080f696b8a",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:28:02",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "DRESSES",
+  "JACKETS",
+  "SHIRTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "DRESSES",
+   "JACKETS",
+   "SHIRTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:STUDS",
+     "DETAILS:ZIP FRONT",
+     "FIT:OVERSIZED",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG",
+     "TYPE:BOMBER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather jacket",
+      "The jacket is made of leather"
+     ],
+     [
+      "studded details",
+      "The jacket has small metal studs all over"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 95.0
+     },
+     {
+      "hex": "#C0C0C0",
+      "pct": 5.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:STUDS",
+     "FIT:REGULAR",
+     "LENGTH:MIDI"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather skirt",
+      "The skirt is made of leather"
+     ],
+     [
+      "studded details",
+      "The skirt has small metal studs"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 95.0
+     },
+     {
+      "hex": "#C0C0C0",
+      "pct": 5.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:PATCH POCKETS",
+     "FIT:OVERSIZED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather shirt",
+      "The shirt is made of leather"
+     ],
+     [
+      "oversized fit",
+      "The shirt has a loose, oversized fit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A0522D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:BOW",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "CHIFFON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "POLKA DOTS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED",
+     "OFFICE"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pussy bow",
+      "The blouse has a large bow at the neck"
+     ],
+     [
+      "sheer fabric",
+      "The fabric appears slightly sheer"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:FLAP POCKETS",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "OFFICE"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tailored blazer",
+      "The blazer has a structured, tailored fit"
+     ],
+     [
+      "classic style",
+      "The blazer is a classic single-breasted design"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MAXI"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The skirt is made of a transparent, sheer material"
+     ],
+     [
+      "maxi length",
+      "The skirt reaches the floor"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "SLEEVES:STRAPS",
+     "TYPE:SLIP"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "BOHO"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "slip dress",
+      "The dress has a simple slip silhouette with thin straps"
+     ],
+     [
+      "fringe detail",
+      "There is fringe detailing around the waist and hips"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "JACQUARD",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic floral",
+      "The jacket features a metallic gold floral pattern"
+     ],
+     [
+      "jacquard fabric",
+      "The material appears to be a textured jacquard"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 60.0
+     },
+     {
+      "hex": "#1A1A1A",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "FIT:SLIM FIT",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "SWIRL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "draped neckline",
+      "The top has a draped, asymmetric neckline"
+     ],
+     [
+      "swirl pattern",
+      "The fabric has a wavy, swirl-like pattern"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 50.0
+     },
+     {
+      "hex": "#000080",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "DETAILS:SEQUINS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "PARTY",
+     "EVENT"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fringe skirt",
+      "The skirt is covered in long fringe"
+     ],
+     [
+      "sequin details",
+      "The skirt has sequin embellishments"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#0000FF",
+      "pct": 50.0
+     },
+     {
+      "hex": "#C0C0C0",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "NECKLINE:COLLARED",
+     "SLEEVES:SHORT",
+     "TYPE:SHIRT"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "PATCHWORK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "SOPHISTICATED"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather patchwork",
+      "The dress is constructed from squares of leather in a patchwork design"
+     ],
+     [
+      "shirt dress style",
+      "The dress has a collar and button front like a shirt"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GEOMETRIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "Lafayette 148",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The dress is made of a transparent material"
+     ],
+     [
+      "geometric pattern",
+      "The fabric has a large geometric print"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     },
+     {
+      "hex": "#F5F5DC",
+      "pct": 50.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "clip_id": "6dd82ad688d949fb87715e2ae8d817b5",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:22:42",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "DRESSES",
+  "GLASSES",
+  "HEELS",
+  "SKIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "DRESSES",
+   "GLASSES",
+   "HEELS",
+   "SKIRTS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:COLLARLESS",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "red color",
+      "The blazer is in a vibrant red color."
+     ],
+     [
+      "matching set",
+      "The blazer is part of a matching set with the skirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B91C1C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:PLEATED",
+     "FIT:A-LINE",
+     "LENGTH:MIDI"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pleated design",
+      "The skirt features a pleated design."
+     ],
+     [
+      "midi length",
+      "The skirt falls to a midi length."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B91C1C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:QUILTED",
+     "DETAILS:STUDS",
+     "SHAPE:MEDIUM",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "studded details",
+      "The bag is decorated with studs."
+     ],
+     [
+      "quilted pattern",
+      "The bag has a quilted pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:ANKLE STRAP",
+     "DETAILS:BUCKLE",
+     "DETAILS:STRAPPY UPPER",
+     "DETAILS:STUDS",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "studded straps",
+      "The heels feature studded straps."
+     ],
+     [
+      "pointed toe",
+      "The shoes have a pointed toe design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 70.0
+     },
+     {
+      "hex": "#E5E4E2",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:SHIRT"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 80.0
+     },
+     {
+      "material": "FUR",
+      "pct": 20.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LEOPARD",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fur cuffs",
+      "The dress features large fur cuffs on the sleeves."
+     ],
+     [
+      "leopard pattern",
+      "The dress has an all-over leopard print."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#654321",
+      "pct": 50.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 40.0
+     },
+     {
+      "hex": "#DAA520",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:OVAL",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dark lenses",
+      "The sunglasses have dark tinted lenses."
+     ],
+     [
+      "oval frames",
+      "The glasses feature oval-shaped frames."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "DETAILS:CHAIN STRAP",
+     "DETAILS:QUILTED",
+     "SHAPE:MINI",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "quilted texture",
+      "The bag has a quilted texture."
+     ],
+     [
+      "chain strap",
+      "The bag features a chain shoulder strap."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

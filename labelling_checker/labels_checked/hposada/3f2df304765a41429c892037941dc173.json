@@ -1,0 +1,27 @@
+{
+ "clip_id": "3f2df304765a41429c892037941dc173",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:36:59",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 84
+  }
+ ],
+ "n_frames_available": 14,
+ "sampling_fps": 2,
+ "notes": "woman posing",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:34:27",
+ "check_note": "",
+ "changed": []
+}

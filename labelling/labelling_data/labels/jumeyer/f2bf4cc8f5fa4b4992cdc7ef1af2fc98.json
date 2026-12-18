@@ -1,0 +1,46 @@
+{
+ "video_id": "f2bf4cc8f5fa4b4992cdc7ef1af2fc98",
+ "post_id": "3996319418161567972",
+ "row_index": 4165,
+ "source": "https://static.inditex.com/assets/public/f2bf/4cc8/f5fa4b4992cd/c7ef1af2fc98/hollywilloughby_3996319418161567972_2026-09-28T18_01_51_0.mp4",
+ "username": "hollywilloughby",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:27:08",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in white shirt and jeans",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

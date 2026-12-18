@@ -1,0 +1,46 @@
+{
+ "video_id": "36e0b143b45e451587cfe36c5f7ae5a4",
+ "post_id": "3994182688248192457",
+ "row_index": 50985,
+ "source": "https://static.inditex.com/assets/public/36e0/b143/b45e451587cf/e36c5f7ae5a4/voguebusiness_3994182688248192457_2026-09-25T19_15_02_5.mp4",
+ "username": "voguebusiness",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:51:00",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "man talking with a bordeux dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "Protagonist is not a woman"
+}

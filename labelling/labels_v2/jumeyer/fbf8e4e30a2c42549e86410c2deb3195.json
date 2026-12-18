@@ -1,0 +1,38 @@
+{
+ "clip_id": "fbf8e4e30a2c42549e86410c2deb3195",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:02",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "not clear who is the the protagonist, some people only appear briefly",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 6,
+   "timestamp_s": 2.5,
+   "source_frame_index": 75
+  },
+  {
+   "frame_number": 27,
+   "timestamp_s": 13.0,
+   "source_frame_index": 390
+  },
+  {
+   "frame_number": 31,
+   "timestamp_s": 15.0,
+   "source_frame_index": 450
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "when reacting to peoples garments, should we only consider the garments on which the comments are about?"
+}

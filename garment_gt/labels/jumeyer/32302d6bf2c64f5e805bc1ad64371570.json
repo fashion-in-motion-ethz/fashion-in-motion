@@ -1,0 +1,878 @@
+{
+ "clip_id": "32302d6bf2c64f5e805bc1ad64371570",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:35:30",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "COATS",
+  "HEELS",
+  "JACKETS",
+  "SKIRTS",
+  "TRENCHES"
+ ],
+ "unsure": false,
+ "notes": "runway: too many outfits",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "COATS",
+   "HEELS",
+   "JACKETS",
+   "SKIRTS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "TRENCHES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:DOUBLE-BREASTED",
+     "FIT:REGULAR",
+     "LENGTH:MID-THIGH",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:CLASSIC TRENCH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D5CDBE",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:SCULPTURAL",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D5CDBE",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3C31",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "POLYESTER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CITY",
+     "TREND"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "3d floral appliques",
+      "The skirt features 3D floral appliques."
+     ],
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D5CDBE",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLINGBACK STRAP",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:SCULPTURAL",
+     "TOE SHAPE:SQUARE",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "TREND"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D49A3B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EAEAEA",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "POLKA DOTS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 90.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven texture",
+      "The shoes have a woven texture."
+     ],
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0D8C8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:OVERSIZED",
+     "LENGTH:HIP",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wrap style",
+      "The jacket has a wrap style front."
+     ],
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B0B5B9",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:PENCIL",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "POLYESTER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "TREND"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured fabric",
+      "The skirt is made of a textured fabric."
+     ],
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EAE4A6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLINGBACK STRAP",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:SCULPTURAL",
+     "TOE SHAPE:SQUARE",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A07860",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TRENCHES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:EPAULETTES",
+     "FIT:REGULAR",
+     "LENGTH:MID-THIGH",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:CLASSIC TRENCH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "TREND"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E8E038",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLINGBACK STRAP",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:SCULPTURAL",
+     "TOE SHAPE:SQUARE",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "TREND"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8FA3B0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:LARGE",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A6B3C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0B090",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C8B8A0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MIDI"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrast trim",
+      "The skirt has a contrast trim."
+     ],
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C8B8A0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "FIT:REGULAR",
+     "LENGTH:MID-THIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CITY",
+     "TREND"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "smiley face appliques",
+      "The coat is covered in smiley face appliques."
+     ],
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     },
+     {
+      "hex": "#FFD700",
+      "pct": 20.0
+     },
+     {
+      "hex": "#008000",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CITY",
+     "TREND"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B0A898",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B0A898",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLINGBACK STRAP",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:SCULPTURAL",
+     "TOE SHAPE:SQUARE",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "Burberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "runway look",
+      "The item is worn by a model on a runway."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0D8A8",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

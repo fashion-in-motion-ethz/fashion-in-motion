@@ -1,0 +1,46 @@
+{
+ "video_id": "6b25a14c99c2446cb461382b71371bd4",
+ "post_id": "3993843303383320486",
+ "row_index": 49682,
+ "source": "https://static.inditex.com/assets/public/6b25/a14c/99c2446cb461/382b71371bd4/ellejapan_3993843303383320486_2026-09-25T08_00_16_0.mp4",
+ "username": "ellejapan",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 17.81,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:56:09",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "clothes not clearly visible",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Woman in a car that cover her clotes only axcessories are visible",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

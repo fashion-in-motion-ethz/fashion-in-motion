@@ -1,0 +1,17 @@
+{
+ "clip_id": "75a291aa578344be9d9b8013c4633c2d",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 1,
+ "labeled_at": "2026-11-19T13:12:47",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 11,
+ "sampling_fps": 2,
+ "notes": "family taking a selfie"
+}

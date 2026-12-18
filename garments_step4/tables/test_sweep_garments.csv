@@ -1,0 +1,4 @@
+alias,model,prompt,settings,clips,taxonomy_f1,taxonomy_f1_low,taxonomy_f1_high,precision,recall,usd_per_1000,usd_per_10s,usd_per_10s_nocache,mean_latency_s,failed_requests,on_front,source
+V,Gemini 3.8 Flash,Inditex tagging prompt + video note v2,"whole 20 s clip, Gemini default 1 frame/s + audio",139,0.744,0.7,0.789,0.919,0.631,18.28,0.01409,0.0182,25.47,0,True,garments_step4_2026-12-08 (test)
+P4,Gemini 3.8 Flash,Inditex tagging prompt + video note v2,"up to 4 keyframes from the modular pipeline (YOLO pose, tracking, protagonist, coverage), picked as in bench/configs/_modular_common.py",139,0.665,0.618,0.712,0.868,0.515,19.01,0.01466,0.01845,24.88,0,False,garments_step4_2026-12-08 (test)
+VP4,Gemini 3.8 Flash,Inditex tagging prompt + video note v2,whole clip + the same pipeline keyframes,138,0.756,0.711,0.798,0.902,0.64,21.02,0.01613,0.02001,27.5,1,True,garments_step4_2026-12-08 (test)

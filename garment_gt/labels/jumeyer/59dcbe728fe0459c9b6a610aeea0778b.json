@@ -1,0 +1,173 @@
+{
+ "clip_id": "59dcbe728fe0459c9b6a610aeea0778b",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:03:18",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "FIT:SLIM FIT",
+     "NECKLINE:STRAPLESS",
+     "SLEEVES:STRAPLESS",
+     "TYPE:BODYCON"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "geometric cut-out",
+      "The dress features a geometric cut-out detail on the bodice."
+     ],
+     [
+      "velvet texture",
+      "The fabric of the dress appears to have a soft, velvet-like texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:STATEMENT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GEMSTONES",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "Emperor Jewellery",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "yellow diamond",
+      "The necklace features a prominent yellow gemstone pendant."
+     ],
+     [
+      "diamond encrusted",
+      "The necklace chain is fully encrusted with clear gemstones."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0E0E0",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FCE205",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:STATEMENT RINGS",
+     "TYPE:RING"
+    ],
+    "material": [
+     {
+      "material": "GEMSTONES",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "Emperor Jewellery",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large stone",
+      "The ring features a large, prominent clear gemstone."
+     ],
+     [
+      "halo setting",
+      "The central stone appears to be surrounded by smaller stones."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0E0E0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:TENNIS BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [
+     {
+      "material": "GEMSTONES",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "Emperor Jewellery",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "diamond encrusted",
+      "The bracelet is fully encrusted with clear gemstones."
+     ],
+     [
+      "single row",
+      "The bracelet consists of a single row of stones."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0E0E0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

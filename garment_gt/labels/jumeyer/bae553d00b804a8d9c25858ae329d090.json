@@ -1,0 +1,105 @@
+{
+ "clip_id": "bae553d00b804a8d9c25858ae329d090",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:57:25",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:SQUARE",
+     "SLEEVES:STRAPS",
+     "TYPE:SLIP"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured fabric",
+      "The garment is made of a highly textured, possibly embroidered or brocade fabric."
+     ],
+     [
+      "thin straps",
+      "The garment features very thin shoulder straps."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B89947",
+      "pct": 80.0
+     },
+     {
+      "hex": "#4A3035",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SUBTYPE:DROP EARRINGS",
+     "SUBTYPE:STATEMENT EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "intricate design",
+      "The earrings have a complex, detailed, and ornate structure."
+     ],
+     [
+      "oversized",
+      "The earrings are very large and prominent."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "clip_id": "eca66e59ae4d41ba8173455e937e30aa",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:58:14",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 8,
+ "sampling_fps": 2,
+ "notes": "video of a texture"
+}

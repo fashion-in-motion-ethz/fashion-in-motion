@@ -1,0 +1,29 @@
+{
+ "clip_id": "afbe7dfaf05149af82b7ed2747f8b93b",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:14:04",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 45
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "caption helps",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:40:45",
+ "check_note": "they are commenting about their looks",
+ "changed": [
+  "category"
+ ]
+}

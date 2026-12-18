@@ -1,0 +1,30 @@
+{
+ "clip_id": "6e3520049d414f8f8049197295b6c541",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:52",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "only the back of the person is shown",
+ "keyframes": [
+  {
+   "frame_number": 7,
+   "timestamp_s": 3.0,
+   "source_frame_index": 90
+  }
+ ],
+ "n_frames_available": 7,
+ "sampling_fps": 2,
+ "notes": "women walking in the street,  cannot infer if the purpose is fashion, no audio nor captions",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:18:00",
+ "check_note": "cannot infer if the purpose is fashion but there are  similar videos counting as fashion",
+ "changed": [
+  "category",
+  "category_unsure"
+ ]
+}

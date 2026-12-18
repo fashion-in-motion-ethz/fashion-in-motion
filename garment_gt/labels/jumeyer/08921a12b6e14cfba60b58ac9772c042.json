@@ -1,0 +1,343 @@
+{
+ "clip_id": "08921a12b6e14cfba60b58ac9772c042",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:05:06",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "GLASSES",
+  "PANTS",
+  "SANDALS",
+  "SWEATERS",
+  "T-SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "comparison: left bad, right recommended",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "GLASSES",
+   "PANTS",
+   "SANDALS",
+   "SWEATERS",
+   "T-SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "solid color",
+      "The t-shirt is a solid color without any patterns."
+     ],
+     [
+      "crew neck",
+      "The t-shirt features a classic crew neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:FLOWY",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "POLYESTER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "drawstring waist",
+      "The pants have a drawstring at the waist."
+     ],
+     [
+      "relaxed fit",
+      "The pants have a loose and relaxed fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:INTERLACED",
+     "DETAILS:STRAPS",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:SLIDE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven straps",
+      "The sandals feature woven or braided straps."
+     ],
+     [
+      "slip-on style",
+      "The sandals are designed to be easily slipped on."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "solid color",
+      "The t-shirt is a solid color without any patterns."
+     ],
+     [
+      "tucked in",
+      "The t-shirt is styled tucked into the pants."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5F5",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:TOE POST",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:SQUARE",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "minimalist design",
+      "The sandals have a simple, minimalist design."
+     ],
+     [
+      "chunky sole",
+      "The sandals appear to have a slightly thick or chunky sole."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "PREPPY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tied around shoulders",
+      "The sweater is styled by being tied around the shoulders."
+     ],
+     [
+      "layering piece",
+      "The sweater is used as an accessory for layering."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:SQUARE",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:THICK FRAME",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dark lenses",
+      "The sunglasses feature dark tinted lenses."
+     ],
+     [
+      "oversized fit",
+      "The sunglasses have a slightly oversized look."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#2C2C2C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:LARGE",
+     "SHAPE:STRUCTURED",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "smooth finish",
+      "The bag has a smooth leather finish."
+     ],
+     [
+      "minimal hardware",
+      "The bag features very little visible hardware."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

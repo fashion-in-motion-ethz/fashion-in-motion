@@ -1,0 +1,23 @@
+{
+ "clip_id": "f8efb1508ed2438ab2e3624b025e3294",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:56",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "only shoes are visible",
+ "keyframes": [
+  {
+   "frame_number": 18,
+   "timestamp_s": 8.5,
+   "source_frame_index": 255
+  }
+ ],
+ "n_frames_available": 19,
+ "sampling_fps": 2,
+ "notes": "only shoes are visible but the caption helps"
+}

@@ -1,0 +1,21 @@
+{
+ "clip_id": "4a0348687fe3432d87b03e9f73d8c458",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:16:29",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 39,
+ "sampling_fps": 2,
+ "notes": "wedding",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:43:04",
+ "check_note": "",
+ "changed": []
+}

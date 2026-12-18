@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-04_dev_v5-baseline",
+ "split": "dev",
+ "created_utc": "2026-12-04T18:15:25.878+00:00",
+ "note": "First run with the 6-category Inditex taxonomy and the v3 split (100 dev clips, Inditex-reviewed labels); official definitions and borderline rules only",
+ "conclusion": "A 0.84, B 0.81, D 0.69 accuracy on 100 clips (+-8); fashion vs not 0.89 / 0.87 / 0.76. A vs B is not significant (sign test), both beat D mainly on NOT_FASHION recall (42, 39, 26 of 50). RUNWAYS_EVENTS 23/23 in all three. Remaining errors: NOT_FASHION called RUNWAYS_EVENTS (concerts, press events) or OUTFIT/SHOPPING; FASHION_COMMENTARY called RUNWAYS_EVENTS (3 clips only). Cost per 1,000 videos: A 5.39, B 2.68, D 0.24 USD. Prompt = official definitions and borderline rules only; D lacks a rule for clothes that are only incidental",
+ "created_by_git": {
+  "commit": "35a93cbdd80dec61c7e78e6324e06c2b5e392c1c",
+  "dirty": false
+ },
+ "commands": [
+  {
+   "utc": "2026-12-04T18:15:25.884+00:00",
+   "argv": "python -m bench.run score --exp v5-baseline --split dev --note First run with the 6-category Inditex taxonomy and the v3 split (100 dev clips, Inditex-reviewed labels); official definitions and borderline rules only --config D --runs 1",
+   "git": "35a93cb",
+   "configs": [
+    "gemini_decision"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T18:17:44.503+00:00",
+   "argv": "python -m bench.run score --exp v5-baseline --config D --runs 1",
+   "git": "35a93cb",
+   "configs": [
+    "gemini_decision"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  },
+  {
+   "utc": "2026-12-04T18:25:40.125+00:00",
+   "argv": "python -m bench.run score --exp v5-baseline --config A,B --runs 1 --limit 2",
+   "git": "822b9f5",
+   "configs": [
+    "gemini_agentic",
+    "gemini_static"
+   ],
+   "clips": 2,
+   "clips_sha256": "9fe090b57a2181e0471886f4dfe204ffd257daac3b6471bb5be92335393e7f71"
+  },
+  {
+   "utc": "2026-12-04T18:26:26.859+00:00",
+   "argv": "python -m bench.run score --exp v5-baseline --config B,A --runs 1",
+   "git": "822b9f5",
+   "configs": [
+    "gemini_static",
+    "gemini_agentic"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  }
+ ]
+}

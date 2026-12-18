@@ -1,0 +1,21 @@
+{
+ "clip_id": "f638fc8b001541a592642f6a03719a7e",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:27:42",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "fashion but no people",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "fashion but no people",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:49:51",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,17 @@
+{
+ "clip_id": "391dadb9182a4f85ae35cc48843a44e5",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:57:42",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "showing multiple garments but not wearing not commenting",
+ "keyframes": [],
+ "n_frames_available": 40,
+ "sampling_fps": 2,
+ "notes": ""
+}

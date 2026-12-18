@@ -1,0 +1,50 @@
+{
+ "sha256": "34f1257b0248f65901f028f5c5ab51f0da5cbd94e081268417dd69cec68635bd",
+ "frozen_at_utc": "2026-12-05T01:37:44.994+00:00",
+ "git": {
+  "commit": "900e0d0b3b4651b5f41884e6963675816d6052ff",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.7.0",
+  "google-cloud-videointelligence": "2.21.0",
+  "google-cloud-storage": "3.17.3"
+ },
+ "frozen": {
+  "model": "gemini-3.8-flash",
+  "api_version": "v1beta1",
+  "task": "two_step",
+  "prompt": "You classify a short Instagram video for a fashion retailer. Fill every field of the JSON schema.\n\nsubject: What does this short Instagram video mainly show off, try on, sell or discuss? Judge the whole video, not the account that posted it. One of:\n- CLOTHING: Everyday or designer clothing, shoes, bags, jewellery or accessories: worn and presented as a look, tried on, displayed in a store, shown on a runway or red carpet, or talked about.\n- BRIDAL_COSTUME: Wedding dresses or bridalwear, or costumes, cosplay or fancy dress.\n- BEAUTY_OTHER_PRODUCT: Makeup, skincare, hair, perfume, food, drinks, gifts, merchandise or any other product that is not clothing.\n- PERFORMANCE_EVENT: A concert, DJ set, festival, sports event, ceremony, product launch, press conference or party, where nobody is showing a look to photographers or on a runway.\n- PERSON_PLACE_STORY: A person, a place or a story: a selfie, a dance, a trip, daily life, comedy, an interview or talk about a topic other than clothes. Clothes are simply worn.\n\nfashion_type: assume the video is about fashion and classify it by its MAIN INTENT into one of the five fashion types (answer this even when subject is not CLOTHING). Rules: Raw footage or a montage of models walking a runway or celebrities posing at an event is RUNWAYS_EVENTS. A person talking to the camera (or via voiceover) giving their opinion, critique, or trend breakdown of that runway or red carpet is FASHION_COMMENTARY. Inside a store: filming shelves, racks, mannequins, or a stylist holding up/combining pieces on the shop floor is SHOPPING_DISCOVERY. Filming oneself wearing and testing different garments in the store's fitting room mirror is HAUL. Showing how to combine a garment, posing in a complete look, or a brand campaign highlighting an outfit is OUTFIT_STYLING. Unpacking bags or trying on several newly bought/selected pieces one after another to show what was picked up is HAUL. When someone talks, read the on-screen text and listen to the speech before looking at the setting.\n- HAUL: What am I trying on / what have I bought? Videos whose main focus is people trying on multiple garments or showing clothing and fashion items they have bought or received. Important rule: videos of people trying on clothes in store fitting rooms also belong to HAUL (even though they haven't left the store yet, the action is a try-on haul). Examples: \"Zara haul\", try-on haul at home, fitting room try-on session, clothing unboxing, PR haul, \"everything I bought / tried on\". Only items presented as bought, received or picked in a store. A brand or creator modelling its own line is a campaign: OUTFIT_STYLING.\n- SHOPPING_DISCOVERY: What is available inside the store? Any video filmed inside a physical store (or browsing an online store) whose focus is showing the products available on the floor: items on racks, shelves, tables, or mannequins, new arrivals, store walkthroughs, or in-store stylists/staff combining and presenting garments from the shop (without being a personal fitting-room try-on). Examples: \"Come shopping with me\", \"New in Zara\", store walkthrough showing racks and mannequins, staff/stylists pairing garments inside the store, new collection arrivals on display.\n- OUTFIT_STYLING: How is an outfit worn, posed, or styled? Videos whose main focus is showing, posing in, building, or inspiring looks and ways of wearing garments. This includes casual videos showing an outfit, people posing to showcase their look, brand/advertising campaigns where the clear goal is to display the outfit, outfit inspiration, and \"how to style\" combinations. Examples: \"Outfit of the day (OOTD)\", fit check, someone posing to show their look, \"how I style this jacket with...\", outfit inspo, clothing-focused GRWM, fashion brand campaign/editorial showcasing outfits. A model posing in a studio, or a person with one photographer in a private place, is a photoshoot: OUTFIT_STYLING, not RUNWAYS_EVENTS.\n- RUNWAYS_EVENTS: What is being shown on runways, red carpets, or major events? Videos whose main visual content is fashion shows/runways or special high-profile events, without an external creator analyzing or reacting to them. This includes runway walks, backstage/presentation clips, red carpet arrivals, photo calls, and major galas or award shows. Examples: Runway show clips (with or without music), models walking the catwalk, Oscars / Met Gala / Cannes red carpet looks, celebrity arrivals and photo calls at special events. Only when the action is showing looks: models walking a runway, backstage of a show, arrivals, or guests posing for photographers on a red carpet or at a photo call, with visible signs of it (a runway, an audience, a press line, several photographers).\n- FASHION_COMMENTARY: What is being said, analyzed, or predicted about fashion? Videos whose main value comes from talking about, analyzing, or commenting on fashion. This includes creators discussing upcoming trends (\"what will be in style\"), reacting to or critiquing runway shows, analyzing or rating other people's/celebrities' outfits, fashion reviews, fashion history, and industry news. Examples: \"Trends we will see everywhere this season\", creator commenting on a runway show, rating Met Gala outfits, analyzing 90s fashion, garment quality reviews, fashion news commentary. Includes people commenting on their own or each other's look, also at an event. The talk must be about garments, outfits, trends or shows.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "subject": {
+     "type": "string",
+     "enum": [
+      "CLOTHING",
+      "BRIDAL_COSTUME",
+      "BEAUTY_OTHER_PRODUCT",
+      "PERFORMANCE_EVENT",
+      "PERSON_PLACE_STORY"
+     ]
+    },
+    "fashion_type": {
+     "type": "string",
+     "enum": [
+      "HAUL",
+      "SHOPPING_DISCOVERY",
+      "OUTFIT_STYLING",
+      "RUNWAYS_EVENTS",
+      "FASHION_COMMENTARY"
+     ]
+    }
+   },
+   "required": [
+    "subject",
+    "fashion_type"
+   ]
+  },
+  "media_processing": "STATIC",
+  "thinking": "HIGH"
+ }
+}

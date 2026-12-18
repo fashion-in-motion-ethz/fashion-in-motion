@@ -1,0 +1,491 @@
+{
+ "clip_id": "6ba330933be346279c58ec59df8587a8",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:19:35",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "BLAZERS",
+  "DRESSES",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "too many people",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "BLAZERS",
+   "DRESSES",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:ROUND",
+     "SLEEVES:THREE-QUARTER",
+     "TYPE:PEPLUM",
+     "DETAILS:BUTTONS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching set",
+      "The blazer is part of a matching set with the skirt."
+     ],
+     [
+      "peplum silhouette",
+      "The blazer has a flared peplum shape at the hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C8102E",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:MIDI",
+     "DETAILS:RUFFLES"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching set",
+      "The skirt is part of a matching set with the blazer."
+     ],
+     [
+      "ruffled hem",
+      "The skirt features a ruffled hemline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C8102E",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:ROUND",
+     "SLEEVES:THREE-QUARTER",
+     "TYPE:PEPLUM",
+     "DETAILS:BUTTONS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching set",
+      "The blazer is part of a matching set with the skirt."
+     ],
+     [
+      "peplum silhouette",
+      "The blazer has a flared peplum shape at the hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:KNEE-LENGTH",
+     "DETAILS:RUFFLES"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching set",
+      "The skirt is part of a matching set with the blazer."
+     ],
+     [
+      "ruffled hem",
+      "The skirt features a ruffled hemline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:ROUND",
+     "SLEEVES:THREE-QUARTER",
+     "TYPE:PEPLUM",
+     "DETAILS:BUTTONS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching set",
+      "The blazer is part of a matching set with the skirt."
+     ],
+     [
+      "peplum silhouette",
+      "The blazer has a flared peplum shape at the hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4169E1",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:KNEE-LENGTH",
+     "DETAILS:PLEATED"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching set",
+      "The skirt is part of a matching set with the blazer."
+     ],
+     [
+      "pleated design",
+      "The skirt has a pleated design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4169E1",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT",
+     "TYPE:A-LINE"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "mixed patterns",
+      "The dress features different scales of check patterns."
+     ],
+     [
+      "asymmetric drape",
+      "The dress has an asymmetric draped detail on the skirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFB6C1",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "DETAILS:TIERED",
+     "DETAILS:RUFFLES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "voluminous silhouette",
+      "The dress has a very voluminous, oversized silhouette."
+     ],
+     [
+      "pleated tier",
+      "One of the tiers on the dress features pleating."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT",
+     "DETAILS:BOW"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pink trim",
+      "The top has pink trim around the neckline and sleeves."
+     ],
+     [
+      "front bow",
+      "There is a small bow detail at the front neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A8E4A0",
+      "pct": 45.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 45.0
+     },
+     {
+      "hex": "#FFB6C1",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "TYPE:HARNESS",
+     "DETAILS:MULTI-STRAP"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "suspender style",
+      "The belt has straps that resemble suspenders."
+     ],
+     [
+      "waist cinching",
+      "The belt cinches the waist over the top."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:FLARED",
+     "LENGTH:MIDI"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND",
+     "EVENT"
+    ],
+    "brand": "Nicklas Skovgaard",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "full skirt",
+      "The skirt has a full, voluminous shape."
+     ],
+     [
+      "gathered waist",
+      "The skirt is gathered at the waistband."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

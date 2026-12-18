@@ -1,0 +1,36 @@
+{
+ "clip_id": "88074b61a6b947d89b7c1882e843585f",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:27:50",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "hard to tell the category",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 11,
+   "timestamp_s": 5.0,
+   "source_frame_index": 150
+  }
+ ],
+ "n_frames_available": 19,
+ "sampling_fps": 2,
+ "notes": "photoshoot",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:15:33",
+ "check_note": "looks like a photoshoot in fashion event",
+ "changed": [
+  "category",
+  "category_unsure",
+  "keyframes"
+ ]
+}

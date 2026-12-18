@@ -1,0 +1,27 @@
+{
+ "clip_id": "da2941c78bda426fabf7f25f8ebf8ace",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:32:23",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 11,
+   "timestamp_s": 5.0,
+   "source_frame_index": 150
+  }
+ ],
+ "n_frames_available": 29,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:54:21",
+ "check_note": "",
+ "changed": []
+}

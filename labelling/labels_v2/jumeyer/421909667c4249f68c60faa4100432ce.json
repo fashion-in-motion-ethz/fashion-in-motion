@@ -1,0 +1,58 @@
+{
+ "clip_id": "421909667c4249f68c60faa4100432ce",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:15:06",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "too many outfits, mora than one per second",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 30
+  },
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 45
+  },
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  },
+  {
+   "frame_number": 6,
+   "timestamp_s": 2.5,
+   "source_frame_index": 75
+  },
+  {
+   "frame_number": 7,
+   "timestamp_s": 3.0,
+   "source_frame_index": 90
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 105
+  },
+  {
+   "frame_number": 10,
+   "timestamp_s": 4.5,
+   "source_frame_index": 135
+  }
+ ],
+ "n_frames_available": 15,
+ "sampling_fps": 2,
+ "notes": "woman showing many outfits"
+}

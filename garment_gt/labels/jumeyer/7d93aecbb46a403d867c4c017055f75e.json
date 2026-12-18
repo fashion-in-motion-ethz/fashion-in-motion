@@ -1,0 +1,282 @@
+{
+ "clip_id": "7d93aecbb46a403d867c4c017055f75e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:22:35",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "HEELS",
+  "JACKETS",
+  "OTHER ACCESSORIES",
+  "SCARVES & WRAPS",
+  "SHIRTS",
+  "SKIRTS",
+  "TRENCHES"
+ ],
+ "unsure": false,
+ "notes": "runway, dim lights",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "HEELS",
+   "JACKETS",
+   "OTHER ACCESSORIES",
+   "SCARVES & WRAPS",
+   "SHIRTS",
+   "SKIRTS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The shirt has a shiny metallic finish."
+     ],
+     [
+      "matching set",
+      "The shirt is worn as part of a matching set with a skirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B89947",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH",
+     "TYPE:PENCIL"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The skirt has a shiny metallic finish."
+     ],
+     [
+      "matching set",
+      "The skirt is worn as part of a matching set with a top."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B89947",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TRENCHES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "LENGTH:LONG",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:CLASSIC TRENCH"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The trench coat has a shiny metallic finish."
+     ],
+     [
+      "statement outerwear",
+      "The coat serves as a bold statement piece."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B89947",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The jacket has a shiny metallic finish."
+     ],
+     [
+      "matching set",
+      "The jacket is worn as part of a matching set with a skirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B89947",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic pumps",
+      "The shoes are classic pointed-toe pumps."
+     ],
+     [
+      "stiletto heel",
+      "The shoes feature a thin stiletto heel."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "TYPE:HOSIERY"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer tights",
+      "The model is wearing sheer black tights."
+     ],
+     [
+      "legwear",
+      "The item is a form of legwear."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "TYPE:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "trailing scarf",
+      "The scarf is long and trails behind the model."
+     ],
+     [
+      "draped accessory",
+      "The scarf is draped over the shoulder."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B1A24",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

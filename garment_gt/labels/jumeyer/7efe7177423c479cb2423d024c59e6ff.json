@@ -1,0 +1,682 @@
+{
+ "clip_id": "7efe7177423c479cb2423d024c59e6ff",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:23:24",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "COATS",
+  "DRESSES",
+  "JACKETS",
+  "JUMPSUITS",
+  "PANTS",
+  "SANDALS",
+  "SHIRTS",
+  "SHORTS & BERMUDAS",
+  "SKIRTS",
+  "TOPS",
+  "TRENCHES"
+ ],
+ "unsure": false,
+ "notes": "runway",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "COATS",
+   "DRESSES",
+   "JACKETS",
+   "JUMPSUITS",
+   "PANTS",
+   "SANDALS",
+   "SHIRTS",
+   "SHORTS & BERMUDAS",
+   "SKIRTS",
+   "TOPS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "TRENCHES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:LONG LINE",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:CLASSIC TRENCH"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "open front",
+      "The trench coat is worn open at the front."
+     ],
+     [
+      "contrast trim",
+      "The coat features dark contrast trim on the pockets and edges."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D5CDBE",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "buttoned cuffs",
+      "The shirt has buttoned cuffs on the sleeves."
+     ],
+     [
+      "smooth fabric",
+      "The shirt appears to be made of a smooth, crisp fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#9B9072",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:MINI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hot pants style",
+      "The shorts are very short, resembling hot pants."
+     ],
+     [
+      "smooth texture",
+      "The fabric of the shorts has a smooth texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A2E2B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:BOXY",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large buttons",
+      "The jacket features large, prominent buttons."
+     ],
+     [
+      "structured shape",
+      "The jacket has a structured, boxy silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EAE6D9",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "SLEEVES:STRAPLESS",
+     "TYPE:TUBE"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bandeau style",
+      "The top is a strapless bandeau style."
+     ],
+     [
+      "horizontal stripes",
+      "The top features horizontal stripes."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EAE6D9",
+      "pct": 50.0
+     },
+     {
+      "hex": "#A89A86",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ribbed texture",
+      "The skirt has a vertical ribbed knit texture."
+     ],
+     [
+      "straight silhouette",
+      "The skirt falls in a straight, slim silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#DDCDBA",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "SLEEVES:STRAPLESS",
+     "TYPE:TUBE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "horizontal cut-outs",
+      "The top features multiple horizontal cut-out bands."
+     ],
+     [
+      "bandeau style",
+      "The top is a strapless bandeau design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3A2A26",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:PENCIL",
+     "LENGTH:MIDI",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front slit",
+      "The skirt has a prominent slit at the front."
+     ],
+     [
+      "smooth finish",
+      "The leather has a smooth, slightly matte finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A2E2B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "DETAILS:ZIP FRONT",
+     "FIT:TAILORED",
+     "LENGTH:MIDI",
+     "NECKLINE:COLLARED",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:SHIRT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "QUIET LUXURY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather trim",
+      "The dress features leather trim along the zipper and edges."
+     ],
+     [
+      "front slit",
+      "The dress has a slit at the front hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B88A5A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JUMPSUITS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:UTILITY POCKETS",
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "LENGTH OF LEG:MINI",
+     "NECKLINE:COLLARED",
+     "SLEEVES:SHORT",
+     "TYPE:PLAYSUIT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "utility style",
+      "The jumpsuit has a utilitarian design with patch pockets."
+     ],
+     [
+      "cinched waist",
+      "The waist of the jumpsuit is cinched or gathered."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A5E4A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:LIGHTWEIGHT",
+     "FIT:REGULAR",
+     "LENGTH:LONG LINE",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "duster style",
+      "The coat is a long, lightweight duster style."
+     ],
+     [
+      "ribbed texture",
+      "The sheer fabric has a subtle ribbed or pleated texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B5A3A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MINI",
+     "NECKLINE:SQUARE",
+     "SLEEVES:STRAPS",
+     "TYPE:SLIP"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "spaghetti straps",
+      "The dress features thin spaghetti straps."
+     ],
+     [
+      "smooth finish",
+      "The material has a smooth, slightly glossy finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C3A21",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:HIGH",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "BASIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ribbed knit",
+      "The top is made of a ribbed knit material."
+     ],
+     [
+      "fitted silhouette",
+      "The top has a close, fitted silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#2A2A2A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "QUIET LUXURY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pressed creases",
+      "The pants feature sharp pressed creases down the front."
+     ],
+     [
+      "textured fabric",
+      "The fabric of the pants has a subtle woven texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7A5A3A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:DOUBLE WAISTBAND",
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:CIGARETTE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrast waistband",
+      "The pants feature a wide, contrasting brown waistband."
+     ],
+     [
+      "front seams",
+      "The pants have visible seams running down the front of the legs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 85.0
+     },
+     {
+      "hex": "#B88A5A",
+      "pct": 15.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "t-strap design",
+      "The sandals feature a t-strap design over the foot."
+     ],
+     [
+      "ankle strap",
+      "The sandals secure with a thin strap around the ankle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C3A21",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured base",
+      "The tote bag has a structured, flat base."
+     ],
+     [
+      "contrast stitching",
+      "The bag features subtle contrast stitching along the edges."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF8C00",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

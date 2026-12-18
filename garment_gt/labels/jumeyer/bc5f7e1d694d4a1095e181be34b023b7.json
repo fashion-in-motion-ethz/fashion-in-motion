@@ -1,0 +1,601 @@
+{
+ "clip_id": "bc5f7e1d694d4a1095e181be34b023b7",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:58:17",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "HEAD ACCESSORIES",
+  "JEANS",
+  "PANTS",
+  "SHIRTS",
+  "SWEATERS",
+  "T-SHIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "HEAD ACCESSORIES",
+   "JEANS",
+   "PANTS",
+   "SHIRTS",
+   "SWEATERS",
+   "T-SHIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "SWEATERS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#B5D88C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DENIM WASH:DARK WASH",
+     "DETAILS:TIE-UP",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace-up front",
+      "The jeans feature extensive lace-up detailing down the front of both legs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1F3B6C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 30,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "SHAPE:STRUCTURED",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cylindrical shape",
+      "The bag has a cylindrical, barrel-like shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4C28D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "DETAILS:TIE-UP",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "back lace-up",
+      "The jeans have a small lace-up detail at the centre back waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B8DBA",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#228B22",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 40.0
+     },
+     {
+      "hex": "#800080",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "DETAILS:TIE-UP",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND",
+     "Y2K"
+    ],
+    "brand": "Revice",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "back leg lace-up",
+      "The jeans feature lace-up detailing on the back of the lower legs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A82B5",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "LENGTH:CROPPED",
+     "SLEEVES:SHORT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ruched back",
+      "The top has a ruched or elasticated hem at the back."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFE0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:FLARED",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace-up fly",
+      "The trousers have a lace-up closure at the front fly."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#708090",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:SLIM FIT",
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:STRAPS",
+     "TYPE:CORSET"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "suspender straps",
+      "The corset top has attached suspender straps hanging down."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 60.0
+     },
+     {
+      "hex": "#DDA0DD",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:STRAIGHT",
+     "RISE:LOW",
+     "TYPE:CARGO"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace-up fly",
+      "The trousers have a prominent lace-up closure at the front."
+     ],
+     [
+      "star patches",
+      "The trousers feature star-shaped patches on the front pockets."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8F9779",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000080",
+      "pct": 10.0
+     },
+     {
+      "hex": "#8B0000",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "LENGTH:CROPPED",
+     "SLEEVES:STRAPS",
+     "TYPE:TANK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "distressed hem",
+      "The top has a distressed, uneven hemline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:FLARED",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hip lace-up",
+      "The trousers feature lace-up cut-outs on both hips."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#2F4F4F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT",
+     "TYPE:RINGER"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LETTER",
+      "pct": 80.0
+     },
+     {
+      "print": "GRAPHIC",
+      "pct": 20.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#ADD8E6",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 10.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "FIT:FLARED",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace-up fly",
+      "The trousers have a white lace-up closure at the front fly."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#2F4F4F",
+      "pct": 90.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:HALTER",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:HALTER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:FEDORA"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "clip_id": "eb5fe282fc42442ab35c149a6c77755d",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:52:47",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "HEELS",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

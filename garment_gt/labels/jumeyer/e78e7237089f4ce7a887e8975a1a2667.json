@@ -1,0 +1,62 @@
+{
+ "clip_id": "e78e7237089f4ce7a887e8975a1a2667",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:14:49",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "DETAILS:EYELETS",
+     "DETAILS:INTERLACED",
+     "FIT:SLIM FIT",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:BODYCON"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace-up sides",
+      "The dress features lace-up detailing along the sides."
+     ],
+     [
+      "side cut-outs",
+      "The dress has cut-out sections on the sides."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

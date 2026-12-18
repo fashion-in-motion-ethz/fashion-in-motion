@@ -1,0 +1,614 @@
+{
+ "clip_id": "493d580d97aa4343b9ef6fd66e75155c",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:54:24",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "FLATS & LOAFERS",
+  "GLASSES",
+  "HEELS",
+  "JEWELRY",
+  "PANTS",
+  "SHIRTS",
+  "T-SHIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "FLATS & LOAFERS",
+   "GLASSES",
+   "HEELS",
+   "JEWELRY",
+   "PANTS",
+   "SHIRTS",
+   "T-SHIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:FRONT PLEATS",
+     "DETAILS:UTILITY POCKETS",
+     "FIT:WIDE LEG",
+     "LENGTH:LONG",
+     "TYPE:CARGO"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CAMOUFLAGE",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "drawstring waist",
+      "The pants have a drawstring at the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D3D3C8",
+      "pct": 60.0
+     },
+     {
+      "hex": "#A9A99D",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:LARGE",
+     "SHAPE:SLOUCHY",
+     "TYPE:SHOULDER",
+     "TYPE:TOTE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#E31820",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:BALLET",
+     "TYPE:MARY-JANE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "mary jane strap",
+      "The shoes have a strap across the instep."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D91A2A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large pendant",
+      "The necklace features a large, square-ish pendant."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:HALTER",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:HALTER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#00BFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:CROSSBODY ADJUSTABLE STRAP",
+     "DETAILS:STUDS",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED",
+     "TYPE:CROSSBODY"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "Balenciaga",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "motorcycle style",
+      "The bag has motorcycle-inspired hardware and studs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#DFFF00",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:STRAPPY UPPER",
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:SQUARE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thong strap",
+      "The sandals have a thong strap between the toes."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:RECTANGULAR",
+     "LENS COLOR:BLACK",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:CHOKER NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "Y2K"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thin cord",
+      "The choker appears to be made of a thin black cord."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FLAP POCKETS",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG LINE",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:SQUARE",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:STUDS",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Balenciaga",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "motorcycle style",
+      "The bag has motorcycle-inspired hardware and studs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B5A2B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D91A2A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "NECKLINE:OFF-SHOULDER",
+     "SLEEVES:SHORT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "draped fit",
+      "The t-shirt has a loose, draped fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A4A4A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:SLOUCHY",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cutout handle",
+      "The bag features a cutout handle design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SPLIT TOE",
+     "HEEL HEIGHT:FLAT",
+     "TYPE:BALLET"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "Maison Margiela",
+    "model": "Tabi",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#8B7355",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#ADD8E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:SQUARE",
+     "SLEEVES:STRAPS",
+     "TYPE:TANK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "layered over shirt",
+      "The top is styled layered over a button-down shirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SPLIT TOE",
+     "HEEL HEIGHT:FLAT",
+     "TYPE:BALLET"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "Maison Margiela",
+    "model": "Tabi",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

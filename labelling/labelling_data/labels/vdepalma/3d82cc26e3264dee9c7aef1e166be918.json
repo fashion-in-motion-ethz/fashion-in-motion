@@ -1,0 +1,24 @@
+{
+ "video_id": "3d82cc26e3264dee9c7aef1e166be918",
+ "post_id": "3995554057877045663",
+ "row_index": 31674,
+ "source": "https://static.inditex.com/assets/public/3d82/cc26/e3264dee9c7a/ef1e166be918/moschino_3995554057877045663_2026-09-27T16_40_24_0.mp4",
+ "username": "moschino",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 4.4,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:48:55",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "clothes not clearly visible",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

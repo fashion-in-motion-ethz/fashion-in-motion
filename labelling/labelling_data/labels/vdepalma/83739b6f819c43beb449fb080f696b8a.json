@@ -1,0 +1,24 @@
+{
+ "video_id": "83739b6f819c43beb449fb080f696b8a",
+ "post_id": "3985521667225082657",
+ "row_index": 31033,
+ "source": "https://static.inditex.com/assets/public/8373/9b6f/819c43beb449/fb080f696b8a/lafayette148ny_3985521667225082657_2026-09-13T20_30_06_0.mp4",
+ "username": "lafayette148ny",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.08,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:45:33",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": true,
+ "uncertain_reason": "There is not a clear protagonist",
+ "notes": "There is not a clear protagonist"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "2026-11-30_test_d-vs-d2-lean",
+ "split": "test",
+ "created_utc": "2026-11-30T13:28:55.968+00:00",
+ "note": "jcm: final check on the 100 frozen test clips of D (one 5-way question) vs D2-lean (two questions, short), chosen on dev+pool (294 clips) before this run. 1 run each.",
+ "conclusion": "",
+ "created_by_git": {
+  "commit": "926edd5",
+  "dirty": false,
+  "note": "run before the experiment folders existed; imported"
+ },
+ "commands": [
+  {
+   "utc": "2026-11-30T13:28:55.967+00:00",
+   "argv": "python -m bench.run score --split test --config D,D2-lean --runs 1",
+   "git": "926edd5",
+   "configs": [
+    "gemini_decision"
+   ],
+   "clips": 100,
+   "clips_sha256": "d3d6b9a34339e710b99f5c84888de68ed07a1783cb1de14969fb890433c44ba5"
+  },
+  {
+   "utc": "2026-11-30T13:35:15.384+00:00",
+   "argv": "python -m bench.run score --split test --config D,D2-lean --runs 1",
+   "git": "926edd5",
+   "configs": [
+    "gemini_decision_two_questions_lean"
+   ],
+   "clips": 100,
+   "clips_sha256": "d3d6b9a34339e710b99f5c84888de68ed07a1783cb1de14969fb890433c44ba5"
+  }
+ ],
+ "imported_from": "jcm-decision-two-questions, bench/results (Juan Carlos)"
+}

@@ -1,0 +1,17 @@
+{
+ "clip_id": "7bccaa70995b4868b4db529c28116adb",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:22:10",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [],
+ "unsure": false,
+ "notes": "man",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [],
+  "items": []
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "clip_id": "b554d80827a34a06a65e6f6def8b3de6",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:53:09",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

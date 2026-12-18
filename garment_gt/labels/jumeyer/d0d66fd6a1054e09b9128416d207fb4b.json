@@ -1,0 +1,106 @@
+{
+ "clip_id": "d0d66fd6a1054e09b9128416d207fb4b",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:10:56",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:EMBROIDERY",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:CAP",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "Celine",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "heavy embroidery",
+      "The dress features heavy, intricate embroidery all over."
+     ],
+     [
+      "sheer base",
+      "The embroidery appears to be on a sheer base fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4C84B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MINI",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "Celine",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The bag has a rigid, structured shape."
+     ],
+     [
+      "light color",
+      "The bag is a light, neutral color."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EAE6D9",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

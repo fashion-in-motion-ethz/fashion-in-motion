@@ -1,0 +1,46 @@
+{
+ "video_id": "fbc73bdf921146b9afb2418de0d5bb7a",
+ "post_id": "3979408066940328743",
+ "row_index": 14592,
+ "source": "https://static.inditex.com/assets/public/fbc7/3bdf/921146b9afb2/418de0d5bb7a/wkorea_3979408066940328743_2026-09-05T10_00_11_0.mp4",
+ "username": "wkorea",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:19:07",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "man in blazer",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

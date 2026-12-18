@@ -1,0 +1,365 @@
+{
+ "clip_id": "2867cdef9d8840949a8317c8234134bd",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:32:23",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "FLATS & LOAFERS",
+  "GLASSES",
+  "JEANS",
+  "SANDALS",
+  "SHORTS & BERMUDAS",
+  "SWEATERS",
+  "T-SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "FLATS & LOAFERS",
+   "GLASSES",
+   "JEANS",
+   "SANDALS",
+   "SHORTS & BERMUDAS",
+   "SWEATERS",
+   "T-SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "plain design",
+      "The t-shirt has a plain design without any prints."
+     ],
+     [
+      "crew neck",
+      "The t-shirt features a classic crew neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:BERMUDA",
+     "TYPE:BERMUDA"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "button fly",
+      "The shorts feature a visible button fly closure."
+     ],
+     [
+      "knee length",
+      "The shorts fall right above the knee."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "DETAILS:WOVEN TEXTURE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven leather",
+      "The bag is made of woven leather strips."
+     ],
+     [
+      "open top",
+      "The tote bag has an open top design without a zipper."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3B2F2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:WOVEN CONSTRUCTION",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ALMOND",
+     "TYPE:BALLET"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "woven leather",
+      "The shoes are made of woven leather strips."
+     ],
+     [
+      "slip-on style",
+      "The shoes have a simple slip-on design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A302B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:RECTANGULAR",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "dark lenses",
+      "The sunglasses feature dark tinted lenses."
+     ],
+     [
+      "thick frame",
+      "The sunglasses have a relatively thick frame."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RIBBED CUFFS AND HEM",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 95.0
+     },
+     {
+      "print": "LOGO",
+      "pct": 5.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "PREPPY"
+    ],
+    "brand": "Ralph Lauren",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "american flag",
+      "The sweater features an American flag graphic on the front."
+     ],
+     [
+      "crew neck",
+      "The sweater has a classic crew neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000080",
+      "pct": 10.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide leg fit",
+      "The jeans have a wide leg silhouette."
+     ],
+     [
+      "ecru denim",
+      "The jeans are made of an off-white, ecru colored denim."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MINI",
+     "TYPE:BUCKET"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "Mulberry",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "turn-lock closure",
+      "The bag features a turn-lock closure on the front."
+     ],
+     [
+      "structured shape",
+      "The bucket bag has a firm, structured shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 10,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

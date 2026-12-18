@@ -1,0 +1,75 @@
+alias,approach,clips_ok,clips_failed,error,input_tokens,output_tokens,thinking_tokens,text_tokens,video_tokens,audio_tokens,usd_per_1000
+L1,"Decisions API, 20 s at 1 frame/s, no audio, full question; video type only",3,0,,2068,0,0,,,,0.207
+L10,"Decisions API, first 10 s at 1 frame/s, no audio, short question; video type only",3,0,,796,0,0,,,,0.08
+L11,"Decisions API, 20 s at 0.25 frame/s, no audio, short question; video type only",3,0,,488,0,0,,,,0.049
+L12,"Decisions API, 20 s at 0.1 frame/s, no audio, short question; video type only",3,0,,345,0,0,,,,0.034
+L13,"Decisions API, 20 s at 1 frame/s, 360 px high, audio, full question; video type only",3,0,,2494,0,0,,,,0.249
+L14,"Decisions API, 20 s at 1 frame/s, 240 px high, audio, full question; video type only",3,0,,2494,0,0,,,,0.249
+L15,"Decisions API, 20 s at 1 frame/s, centre crop 0.6, audio, full question; video type only",3,0,,2494,0,0,,,,0.249
+L16,"Decisions API, 20 s at 0.25 frame/s, 240 px high, no audio, full question; video type only",3,0,,1283,0,0,,,,0.128
+L2,"Decisions API, 20 s at 1 frame/s, audio, short question; video type only",3,0,,1699,0,0,,,,0.17
+L3,"Decisions API, 20 s at 1 frame/s, no audio, short question; video type only",3,0,,1273,0,0,,,,0.127
+L4,"Decisions API, first 10 s at 1 frame/s, audio, full question; video type only",3,0,,1804,0,0,,,,0.18
+L5,"Decisions API, first 5 s at 1 frame/s, audio, full question; video type only",3,0,,1459,0,0,,,,0.146
+L6,"Decisions API, 20 s at 0.5 frame/s, no audio, full question; video type only",3,0,,1544,0,0,,,,0.154
+L7,"Decisions API, 20 s at 0.25 frame/s, no audio, full question; video type only",3,0,,1283,0,0,,,,0.128
+L8,"Decisions API, 20 s at 0.1 frame/s, no audio, full question; video type only",3,0,,1140,0,0,,,,0.114
+L9,"Decisions API, 20 s at 0.5 frame/s, audio, full question; video type only",3,0,,1758,0,0,,,,0.176
+T0,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt (subject, then type); video type only",3,0,,2756,0,0,,,,0.276
+T1,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt (subject, then type); video type only",3,0,,2330,0,0,,,,0.233
+T13,"Decisions API, 20 s at 1 frame/s, 360 px high, audio, two-step prompt (subject, then type); video type only",3,0,,2756,0,0,,,,0.276
+T14,"Decisions API, 20 s at 1 frame/s, 240 px high, audio, two-step prompt (subject, then type); video type only",3,0,,2756,0,0,,,,0.276
+T15,"Decisions API, 20 s at 1 frame/s, centre crop 0.6, audio, two-step prompt (subject, then type); video type only",3,0,,2756,0,0,,,,0.276
+T16,"Decisions API, 20 s at 0.25 frame/s, 240 px high, no audio, two-step prompt (subject, then type); video type only",3,0,,1545,0,0,,,,0.154
+T17,"Decisions API, 20 s at 0.5 frame/s, 360 px high, no audio, two-step prompt (subject, then type); video type only",3,0,,1806,0,0,,,,0.181
+T4,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt (subject, then type); video type only",3,0,,2066,0,0,,,,0.207
+T5,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt (subject, then type); video type only",3,0,,1721,0,0,,,,0.172
+T6,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt (subject, then type); video type only",3,0,,1806,0,0,,,,0.181
+T7,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt (subject, then type); video type only",3,0,,1545,0,0,,,,0.154
+T8,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt (subject, then type); video type only",3,0,,1402,0,0,,,,0.14
+T9,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt (subject, then type); video type only",3,0,,2020,0,0,,,,0.202
+AF0,"Gemini 3.8 Flash, agentic processing, two-step prompt; video type only",3,0,,4765,491,426,1615,0,0,5.417
+AF1,"Gemini 3.8 Flash, agentic processing, two-step prompt, thinking minimal; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+AF10,"Gemini 3.8 Flash, agentic processing, two-step prompt, resolution low; video type only",3,0,,4765,529,458,1615,0,0,5.556
+AF2,"Gemini 3.8 Flash, agentic processing, two-step prompt, thinking low; video type only",3,0,,5193,91,33,1615,0,0,4.236
+AF4,"Gemini 3.8 Flash, agentic processing, two-step prompt, no audio; video type only",3,0,,4760,645,587,1615,0,0,5.989
+AO1,"Gemini 3.8 Flash, agentic processing, official prompt, thinking minimal; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+AO10,"Gemini 3.8 Flash, agentic processing, official prompt, resolution low; video type only",3,0,,4044,607,557,1304,0,0,5.309
+AO14,"Gemini 3.8 Flash, agentic processing, short prompt; video type only",3,0,,2140,516,473,500,0,0,3.541
+AO2,"Gemini 3.8 Flash, agentic processing, official prompt, thinking low; video type only",3,0,,4459,91,47,1304,0,0,3.687
+AO4,"Gemini 3.8 Flash, agentic processing, official prompt, no audio; video type only",3,0,,3581,671,636,1304,0,0,5.204
+SF0,"Gemini 3.8 Flash, static processing, two-step prompt; video type only",3,0,,2656,214,187,1379,944,333,2.796
+SF1,"Gemini 3.8 Flash, static processing, two-step prompt, thinking minimal; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SF10,"Gemini 3.8 Flash, static processing, two-step prompt, resolution low; video type only",3,0,,2656,252,225,1379,944,333,2.939
+SF11,"Gemini 3.8 Flash, static processing, two-step prompt, resolution high; video type only",3,0,,5582,272,245,1379,3869,333,5.208
+SF12,"Gemini 3.8 Flash, static processing, two-step prompt, 360 px high; video type only",3,0,,2656,250,223,1379,944,333,2.931
+SF13,"Gemini 3.8 Flash, static processing, two-step prompt, centre crop 0.6; video type only",3,0,,2656,227,200,1379,944,333,2.844
+SF2,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low; video type only",3,0,,2656,68,41,1379,944,333,2.247
+SF20,"Gemini 3.8 Flash, static processing, two-step prompt, thinking minimal, no audio; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SF21,"Gemini 3.8 Flash, static processing, two-step prompt, thinking minimal, 0.5 frame/s, no audio; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SF22,"Gemini 3.8 Flash, static processing, two-step prompt, thinking minimal, 0.25 frame/s, resolution low, no audio; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SF3,"Gemini 3.8 Flash, static processing, two-step prompt, thinking high; video type only",3,0,,2656,508,483,1379,944,333,3.896
+SF4,"Gemini 3.8 Flash, static processing, two-step prompt, no audio; video type only",3,0,,2323,251,227,1379,944,0,2.685
+SF5,"Gemini 3.8 Flash, static processing, two-step prompt, 0.5 frame/s; video type only",3,0,,2184,244,217,1379,472,333,2.552
+SF6,"Gemini 3.8 Flash, static processing, two-step prompt, 0.25 frame/s; video type only",3,0,,1948,240,215,1379,236,333,2.36
+SF7,"Gemini 3.8 Flash, static processing, two-step prompt, 0.1 frame/s; video type only",3,0,,1819,173,146,1379,107,333,2.013
+SF8,"Gemini 3.8 Flash, static processing, two-step prompt, first 10 s; video type only",3,0,,2060,220,196,1379,514,167,2.371
+SF9,"Gemini 3.8 Flash, static processing, two-step prompt, first 5 s; video type only",3,0,,1761,204,176,1379,299,83,2.086
+SO1,"Gemini 3.8 Flash, static processing, official prompt, thinking minimal; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SO10,"Gemini 3.8 Flash, static processing, official prompt, resolution low; video type only",3,0,,2345,191,175,1068,944,333,2.475
+SO11,"Gemini 3.8 Flash, static processing, official prompt, resolution high; video type only",3,0,,5271,319,302,1068,3869,333,5.148
+SO12,"Gemini 3.8 Flash, static processing, official prompt, 360 px high; video type only",3,0,,2345,252,238,1068,944,333,2.704
+SO13,"Gemini 3.8 Flash, static processing, official prompt, centre crop 0.6; video type only",3,0,,2345,288,271,1068,944,333,2.838
+SO14,"Gemini 3.8 Flash, static processing, short prompt; video type only",3,0,,1541,174,160,264,944,333,1.81
+SO2,"Gemini 3.8 Flash, static processing, official prompt, thinking low; video type only",3,0,,2345,13,0,1068,944,333,1.806
+SO20,"Gemini 3.8 Flash, static processing, official prompt, thinking minimal, no audio; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SO21,"Gemini 3.8 Flash, static processing, official prompt, thinking minimal, 0.5 frame/s, no audio; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SO22,"Gemini 3.8 Flash, static processing, official prompt, thinking minimal, 0.25 frame/s, resolution low, no audio; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SO23,"Gemini 3.8 Flash, static processing, short prompt, thinking minimal, 0.5 frame/s, no audio; video type only",0,3,"ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level is unsupported: THINKING_LEVEL_MINIMAL', 'status': 'INVALID_ARGUMENT'}}",,,,,,,
+SO3,"Gemini 3.8 Flash, static processing, official prompt, thinking high; video type only",3,0,,2345,543,529,1068,944,333,3.796
+SO4,"Gemini 3.8 Flash, static processing, official prompt, no audio; video type only",3,0,,2012,553,539,1068,944,0,3.584
+SO5,"Gemini 3.8 Flash, static processing, official prompt, 0.5 frame/s; video type only",3,0,,1873,310,296,1068,472,333,2.569
+SO6,"Gemini 3.8 Flash, static processing, official prompt, 0.25 frame/s; video type only",3,0,,1637,248,233,1068,236,333,2.157
+SO7,"Gemini 3.8 Flash, static processing, official prompt, 0.1 frame/s; video type only",3,0,,1508,300,286,1068,107,333,2.257
+SO8,"Gemini 3.8 Flash, static processing, official prompt, first 10 s; video type only",3,0,,1749,226,210,1068,514,167,2.16
+SO9,"Gemini 3.8 Flash, static processing, official prompt, first 5 s; video type only",3,0,,1450,280,263,1068,299,83,2.139

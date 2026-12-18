@@ -1,0 +1,43 @@
+{
+ "clip_id": "58568ce7f02345d797bc5bcb2d58930e",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:25",
+ "category": "HAUL",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "the main item being showed are the accessories",
+ "keyframes": [
+  {
+   "frame_number": 17,
+   "timestamp_s": 8.0,
+   "source_frame_index": 200
+  },
+  {
+   "frame_number": 19,
+   "timestamp_s": 9.0,
+   "source_frame_index": 225
+  },
+  {
+   "frame_number": 22,
+   "timestamp_s": 10.5,
+   "source_frame_index": 262
+  },
+  {
+   "frame_number": 24,
+   "timestamp_s": 11.5,
+   "source_frame_index": 288
+  },
+  {
+   "frame_number": 33,
+   "timestamp_s": 16.0,
+   "source_frame_index": 400
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "woman showing jewelry"
+}

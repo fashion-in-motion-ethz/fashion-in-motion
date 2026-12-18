@@ -1,0 +1,37 @@
+{
+ "clip_id": "1b81b951afd843edb8752aa825532b18",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:29:01",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  },
+  {
+   "frame_number": 15,
+   "timestamp_s": 7.0,
+   "source_frame_index": 210
+  },
+  {
+   "frame_number": 36,
+   "timestamp_s": 17.5,
+   "source_frame_index": 525
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "woman on its way to pickup wedding dress, for most of the video the most important garment is not shown, which garments should we extract?",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:31:47",
+ "check_note": "",
+ "changed": []
+}

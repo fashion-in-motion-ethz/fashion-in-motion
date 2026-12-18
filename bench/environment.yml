@@ -1,0 +1,15 @@
+# conda env create -f bench/environment.yml && conda activate inditex
+name: inditex
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ffmpeg              # ffmpeg + ffprobe, for `prepare`
+  - pandas              # metrics.py
+  - google-cloud-sdk    # gcloud, for Application Default Credentials login
+  - pip
+  - pip:
+      - google-genai    # needs types.MediaProcessing and Client(enterprise=True)
+      - google-cloud-videointelligence
+      - google-cloud-storage
+      - mlflow          # optional: bench.mlflow_export (local viewer)

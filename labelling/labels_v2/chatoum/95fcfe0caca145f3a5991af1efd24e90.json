@@ -1,0 +1,23 @@
+{
+ "clip_id": "95fcfe0caca145f3a5991af1efd24e90",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:47:55",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 11,
+   "timestamp_s": 5.0,
+   "source_frame_index": 150
+  }
+ ],
+ "n_frames_available": 16,
+ "sampling_fps": 2,
+ "notes": "runway, white cape"
+}

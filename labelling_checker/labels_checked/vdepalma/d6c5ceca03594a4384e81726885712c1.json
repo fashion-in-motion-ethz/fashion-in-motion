@@ -1,0 +1,21 @@
+{
+ "clip_id": "d6c5ceca03594a4384e81726885712c1",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:46:47",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "many people all walking fast outside the camera view",
+ "keyframes": [],
+ "n_frames_available": 24,
+ "sampling_fps": 2,
+ "notes": "runway",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:32:14",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,28 @@
+{
+ "clip_id": "e78e7237089f4ce7a887e8975a1a2667",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:45:41",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "red carpet",
+ "keyframes": [
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 38
+  },
+  {
+   "frame_number": 22,
+   "timestamp_s": 10.5,
+   "source_frame_index": 262
+  }
+ ],
+ "n_frames_available": 25,
+ "sampling_fps": 2,
+ "notes": "red carpet look in a black lace-up dress"
+}

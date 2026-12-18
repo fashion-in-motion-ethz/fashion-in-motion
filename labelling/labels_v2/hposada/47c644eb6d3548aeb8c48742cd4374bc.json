@@ -1,0 +1,17 @@
+{
+ "clip_id": "47c644eb6d3548aeb8c48742cd4374bc",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:30:45",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "dificult to know category",
+ "keyframes": [],
+ "n_frames_available": 20,
+ "sampling_fps": 2,
+ "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+ "video_id": "3f2df304765a41429c892037941dc173",
+ "post_id": "3986404761817341092",
+ "row_index": 29383,
+ "source": "https://static.inditex.com/assets/public/3f2d/f304/765a41429c89/2037941dc173/cnnstyle_3986404761817341092_2026-09-15T01_41_54_3.mp4",
+ "username": "cnnstyle",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 6.59,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:30:36",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "main woman",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "from the side*"
+}

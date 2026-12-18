@@ -1,0 +1,29 @@
+{
+ "id": "2026-11-24_eval60_sampling",
+ "split": "eval60",
+ "created_utc": "2026-12-01T00:30:46.830+00:00",
+ "note": "Hugo's 24 Nov frame sampling run (images, YOLO frames, audio, native video, 2 simulated cascades), imported from sampling_yolo_2026-11-24. Own 60 clips: 8 dev, 10 test, 40 pool, 2 ambiguous, so not comparable with the dev experiments. Labels: labels_v2/hposada (original). 1 run each, list prices.",
+ "conclusion": "",
+ "created_by_git": {
+  "commit": null,
+  "dirty": null,
+  "note": "local (not in git)"
+ },
+ "commands": [
+  {
+   "utc": "2026-12-01T00:30:46.830+00:00",
+   "argv": "python 16_export_bench.py (import of results produced 2026-11-24, no API call)",
+   "git": "local (not in git)",
+   "clips": 60,
+   "clips_sha256": "a03e933068fbf8e946c25302e44829d06eae7d7a2980634fb43d5cf5ab601999"
+  }
+ ],
+ "sources": [
+  "out/classification.csv",
+  "out/per_clip.csv",
+  "results/gemini",
+  "results/decisions",
+  "config.json"
+ ],
+ "imported_from": "sampling_yolo_2026-11-24 (Hugo)"
+}

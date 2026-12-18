@@ -1,0 +1,46 @@
+{
+ "video_id": "d12823cd2ecc449e8f7c0322851ee164",
+ "post_id": "3979605578022978540",
+ "row_index": 13434,
+ "source": "https://static.inditex.com/assets/public/d128/23cd/2ecc449e8f7c/0322851ee164/gwynethpaltrow_3979605578022978540_2026-09-05T16_35_41_0.mp4",
+ "username": "gwynethpaltrow",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 19.57,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:21:55",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman trying different outfits",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "same person and the top garments change"
+}

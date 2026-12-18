@@ -1,0 +1,407 @@
+{
+ "clip_id": "62cafd03b8e74717aedb8ae7f143cce5",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:09:15",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "JACKETS",
+  "SCARVES & WRAPS",
+  "SKIRTS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "runway, too many people, dim lights",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "JACKETS",
+   "SCARVES & WRAPS",
+   "SKIRTS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "SWEATERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cardigan style",
+      "The sweater is styled like a cardigan with a button front."
+     ],
+     [
+      "ribbed texture",
+      "The fabric appears to have a ribbed texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5E0D8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:REGULAR",
+     "LENGTH:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "mermaid silhouette",
+      "The skirt flares out slightly at the bottom, creating a mermaid silhouette."
+     ],
+     [
+      "low waist",
+      "The skirt sits low on the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2C8B8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "SHAPE:LARGE",
+     "SHAPE:SLOUCHY",
+     "TYPE:TOTE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized",
+      "The bag is oversized."
+     ],
+     [
+      "soft structure",
+      "The bag has a soft, unstructured shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A02020",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "DETAILS:UTILITY POCKETS",
+     "LENGTH:MIDI",
+     "TYPE:CARGO"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front slit",
+      "The skirt features a prominent slit in the front."
+     ],
+     [
+      "cargo style",
+      "The skirt has utility pockets giving it a cargo style."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#556B2F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "TYPE:SHAWL"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fur stole",
+      "The item is a fur stole worn over the shoulders."
+     ],
+     [
+      "textured",
+      "The material has a fluffy, textured appearance."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B6508",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "TYPE:SLIP"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "silky texture",
+      "The skirt has a smooth, silky texture."
+     ],
+     [
+      "fluid drape",
+      "The fabric drapes fluidly around the legs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A0B0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:OPEN FRONT",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The jacket appears to be made of a slightly sheer fabric."
+     ],
+     [
+      "lightweight",
+      "The jacket looks lightweight and unlined."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#202020",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MINI",
+     "SLEEVES:STRAPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "trailing fabric",
+      "The dress features long pieces of fabric trailing behind it."
+     ],
+     [
+      "spaghetti straps",
+      "The dress is held up by thin spaghetti straps."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFB080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "FIT:SLIM FIT",
+     "LENGTH:MINI",
+     "SLEEVES:STRAPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bust cut-out",
+      "The dress has a small cut-out detail at the bust."
+     ],
+     [
+      "bodycon fit",
+      "The dress has a tight, bodycon fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#101010",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured pattern",
+      "The dress features a textured, possibly burnout velvet, floral pattern."
+     ],
+     [
+      "plunging neckline",
+      "The dress has a very deep plunging V-neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#101520",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "HIGH SHINE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The dress has a shiny, metallic finish."
+     ],
+     [
+      "ruched detailing",
+      "The front of the dress features ruched or draped detailing."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A08040",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

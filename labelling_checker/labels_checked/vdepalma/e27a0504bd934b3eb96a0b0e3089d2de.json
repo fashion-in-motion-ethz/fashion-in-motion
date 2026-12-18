@@ -1,0 +1,21 @@
+{
+ "clip_id": "e27a0504bd934b3eb96a0b0e3089d2de",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:41:59",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 32,
+ "sampling_fps": 2,
+ "notes": "drink advertising",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:23:07",
+ "check_note": "",
+ "changed": []
+}

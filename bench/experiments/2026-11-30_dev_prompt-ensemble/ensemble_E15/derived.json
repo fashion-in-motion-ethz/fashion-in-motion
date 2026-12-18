@@ -1,0 +1,11 @@
+{
+ "alias": "E15",
+ "approach": "D first; conf < 0.7 -> 2nd call, E8",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "video_type"
+ ],
+ "production_question_tokens": 713,
+ "escalation": null
+}

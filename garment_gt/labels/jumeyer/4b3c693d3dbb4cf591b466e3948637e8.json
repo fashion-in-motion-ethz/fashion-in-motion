@@ -1,0 +1,122 @@
+{
+ "clip_id": "4b3c693d3dbb4cf591b466e3948637e8",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:55:10",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "SANDALS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "SANDALS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 80.0
+     },
+     {
+      "print": "CHECKS",
+      "pct": 20.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrasting panel",
+      "The dress has a contrasting checked panel on the chest."
+     ],
+     [
+      "draped shoulders",
+      "The dress features draped fabric over the shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E86A17",
+      "pct": 30.0
+     },
+     {
+      "hex": "#EAE5D9",
+      "pct": 30.0
+     },
+     {
+      "hex": "#5B7A3A",
+      "pct": 15.0
+     },
+     {
+      "hex": "#8B7D7B",
+      "pct": 15.0
+     },
+     {
+      "hex": "#D4B83B",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:SLIDE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "minimalist straps",
+      "The sandals feature thin, minimalist straps."
+     ],
+     [
+      "barely there design",
+      "The sandals have a very minimal, barely-there construction."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A0785A",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

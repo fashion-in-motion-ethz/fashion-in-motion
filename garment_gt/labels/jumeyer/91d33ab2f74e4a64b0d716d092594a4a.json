@@ -1,0 +1,91 @@
+{
+ "clip_id": "91d33ab2f74e4a64b0d716d092594a4a",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:41:43",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "HEAD ACCESSORIES",
+  "JACKETS",
+  "PANTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "HEAD ACCESSORIES",
+   "JACKETS",
+   "PANTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "partially open",
+      "The jacket is worn partially unbuttoned at the bottom."
+     ]
+    ],
+    "colour_hex": []
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:CAPRI",
+     "RISE:LOW",
+     "TYPE:CROPPED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:BASEBALL CAP"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

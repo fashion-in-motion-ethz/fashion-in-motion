@@ -1,0 +1,46 @@
+{
+ "video_id": "63311369b3af4147b31e78b62e8c3644",
+ "post_id": "3996995228257127351",
+ "row_index": 9116,
+ "source": "https://static.inditex.com/assets/public/6331/1369/b3af4147b31e/78b62e8c3644/lofficielparis_3996995228257127351_2026-09-29T16_23_55_0.mp4",
+ "username": "lofficielparis",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:42:22",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "Edge Case: Multiple Protagionist Walking the runway",
+ "notes": ""
+}

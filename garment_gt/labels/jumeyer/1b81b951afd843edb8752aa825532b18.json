@@ -1,0 +1,181 @@
+{
+ "clip_id": "1b81b951afd843edb8752aa825532b18",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:19:09",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "BAGS",
+  "FLATS & LOAFERS",
+  "JEWELRY",
+  "PANTS",
+  "SHOES",
+  "VESTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "FLATS & LOAFERS",
+   "JEWELRY",
+   "PANTS",
+   "VESTS"
+  ],
+  "items": [
+   {
+    "family": "VESTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:SLIM FIT",
+     "NECKLINE:ROUND",
+     "TYPE:WAISTCOAT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sleeveless",
+      "The garment has no sleeves."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5F5",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#B89474",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:CONTRAST STITCHING",
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MEDIUM",
+     "SHAPE:STRUCTURED",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "CITY"
+    ],
+    "brand": "Fendi",
+    "model": "Peekaboo",
+    "candidate_tags": [
+     [
+      "scarf detail",
+      "A patterned scarf is tied around the top handle of the bag."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E8D06A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:POINTED",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D1CFC8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:HOOP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky design",
+      "The hoop earrings have a thick, chunky design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

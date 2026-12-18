@@ -1,0 +1,57 @@
+{
+ "clip_id": "8d21995121224fb8bcf9d18f99040244",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:35:45",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 4,
+   "timestamp_s": 1.5,
+   "source_frame_index": 45
+  },
+  {
+   "frame_number": 6,
+   "timestamp_s": 2.5,
+   "source_frame_index": 75
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 120
+  },
+  {
+   "frame_number": 26,
+   "timestamp_s": 12.5,
+   "source_frame_index": 375
+  },
+  {
+   "frame_number": 29,
+   "timestamp_s": 14.0,
+   "source_frame_index": 420
+  },
+  {
+   "frame_number": 41,
+   "timestamp_s": 20.0,
+   "source_frame_index": 600
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "red carpet photoshoot",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:03:32",
+ "check_note": "",
+ "changed": []
+}

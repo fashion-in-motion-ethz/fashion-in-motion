@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline live demo</title>
+<style>
+:root{--bg:#fff;--fg:#1b1d21;--mut:#6b7280;--line:#e3e5e8;--card:#f6f7f9;--acc:#2f6fed;--ok:#2f9e62;--bad:#c2552f}
+@media(prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e9ec;--mut:#9aa0aa;--line:#2a2e35;--card:#1c1f25;--acc:#7aa2ff;--ok:#4cc38a;--bad:#ef8a6a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:16px}
+.top{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+select,button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+select{flex:1;min-width:220px}
+button{cursor:pointer}button.go{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.steps span{padding:4px 10px;border-radius:999px;border:1px solid var(--line);font-size:13px;color:var(--mut)}
+.steps .done{color:var(--ok);border-color:var(--ok)}.steps .now{background:var(--acc);border-color:var(--acc);color:#fff}
+h2{margin:0 0 4px;font-size:22px}
+.say{font-size:18px;margin:6px 0 16px}
+.sub{color:var(--mut);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.nums{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+.nums b{display:block;font-size:24px}
+.row{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+img.big,video{max-width:100%;max-height:62vh;border-radius:8px;border:1px solid var(--line)}
+.strip{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
+.strip figure{margin:0;flex:0 0 auto;text-align:center;font-size:12px;color:var(--mut)}
+.strip img{height:130px;border-radius:4px;display:block}
+table{border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:5px 10px;text-align:left}th{color:var(--mut)}
+.bar{display:inline-block;height:10px;background:var(--acc);border-radius:3px;vertical-align:middle}
+.crops{display:flex;gap:10px;flex-wrap:wrap}
+.crops figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px}
+.crops img{height:200px;display:block;border-radius:4px}
+.crops figcaption{font-size:12px;color:var(--mut)}
+.tg td{border:0;padding:1px 8px 1px 0;font-size:13px}.tg td:first-child,.tg td.cf{color:var(--mut)}.tg td.cf{font-size:11px;text-align:right}
+.item{margin:14px 0}.item h4{margin:0 0 6px;font-size:14px;color:var(--mut)}
+.err{border-color:var(--bad);color:var(--bad)}
+.spin{color:var(--mut)}
+.nav{display:flex;gap:8px;margin-top:18px;position:sticky;bottom:0;background:var(--bg);padding:10px 0}
+@media(max-width:600px){main{padding:12px}.say{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <select id="video"></select>
+    <button class="go" id="start">Start</button>
+  </div>
+  <div class="steps" id="steps"></div>
+  <div id="stage"><p class="sub">Pick a video and press Start.</p></div>
+  <div class="nav">
+    <button id="back" disabled>&larr; Back</button>
+    <button class="go" id="next" disabled>Next &rarr;</button>
+    <button id="again" disabled>Restart</button>
+  </div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let steps = [], stem = null, cur = -1, cache = [];
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nice = s => esc(s.replace(/_/g, ' '));
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: 'POST', body: JSON.stringify(body)} : {});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+function drawSteps() {
+  $('steps').innerHTML = steps.map((s, i) =>
+    `<span class="${i < cur ? 'done' : i === cur ? 'now' : ''}">${i + 1}. ${esc(s[1])}</span>`).join('');
+  $('back').disabled = cur <= 0;
+  $('next').disabled = stem === null || cur >= steps.length - 1;
+  $('again').disabled = stem === null;
+}
+
+function nums(list) {
+  return `<div class="nums">${list.map(n => `<div><b>${esc(n[1])}</b><span class="sub">${esc(n[0])}</span></div>`).join('')}</div>`;
+}
+
+function tagsTable(t) {
+  if (!t) return '';
+  const rows = Object.entries(t).filter(([, v]) => v[0]).map(([a, v]) =>
+    `<tr><td>${nice(a)}</td><td style="opacity:${0.4 + 0.6 * v[1]}">${esc(v[0])}</td><td class="cf">${v[1].toFixed(2)}</td></tr>`).join('');
+  return `<table class="tg">${rows}</table>`;
+}
+
+function itemsHtml(r) {
+  return r.items.map(it => `<div class="item"><h4>${esc(it.person)} · at ${it.t} s · ${esc(it.why)}</h4><div class="crops">` +
+    Object.entries(it.regions).map(([name, g]) =>
+      `<figure><img src="${g.url}"><figcaption>${name}</figcaption>${r.show_tags ? tagsTable(g.tags) : ''}</figure>`).join('') +
+    `</div></div>`).join('');
+}
+
+function render(r) {
+  let h = `<h2>${esc(r.title)}${r.seconds ? ` <span class="sub">· ${r.seconds} s</span>` : ''}</h2><p class="say">${esc(r.say)}</p>`;
+  if (r.video) h += `<video src="${r.video}" controls autoplay muted loop></video>`;
+  if (r.strip) h += `<div class="strip">${r.strip.map(f => `<figure><img src="${f.url}">${f.t.toFixed(1)} s</figure>`).join('')}</div>` + nums(r.numbers);
+  if (r.id === 'detect') h += `<div class="row"><img class="big" src="${r.image}">${nums(r.numbers)}</div>`;
+  if (r.id === 'people') {
+    h += `<div class="row">${r.image ? `<img class="big" src="${r.image}">` : ''}<div><table><tr><th>Candidate</th><th>Score</th><th>On screen</th></tr>` +
+      r.candidates.slice(0, 8).map(c => `<tr><td>${c.person !== '-' ? `<b>${c.person}</b> ` : ''}track ${c.track}</td><td>${c.score}</td>` +
+        `<td>${Math.round(c.presence * 100)}%</td></tr>`).join('') + `</table>` +
+      `<p class="sub">Status: ${nice(r.status)}</p></div></div>`;
+  }
+  if (r.id === 'select') {
+    h += `<div class="strip">${r.picks.map(p => `<figure><img src="${p.url}"><b>${esc(p.person)}</b> · ${p.t} s<br>${esc(p.why)}</figure>`).join('')}</div>` +
+      `<h3>Same budget, other strategies</h3><table><tr><th>Strategy</th><th>Frames</th><th>Share of the outfit seen</th></tr>` +
+      r.comparison.map(c => `<tr><td>${esc(c.name)}</td><td>${c.frames}</td><td><span class="bar" style="width:${(c.coverage || 0) * 120}px"></span> ${c.coverage ?? '-'}</td></tr>`).join('') + `</table>`;
+  }
+  if (r.id === 'crop' || r.id === 'tag') h += itemsHtml(r);
+  if (r.id === 'summary') {
+    h += nums(r.numbers) + `<table><tr><th>Stage</th><th>Seconds</th></tr>${r.stages.map(s => `<tr><td>${esc(s[0])}</td><td>${s[1]}</td></tr>`).join('')}` +
+      `<tr><td><b>Total</b></td><td><b>${r.total}</b></td></tr></table>`;
+  }
+  $('stage').innerHTML = h;
+}
+
+async function show(i) {
+  cur = i; drawSteps();
+  if (cache[i]) { render(cache[i]); return; }
+  $('stage').innerHTML = `<h2>${esc(steps[i][1])}</h2><p class="spin">Running...</p>`;
+  $('next').disabled = $('back').disabled = true;
+  try {
+    cache[i] = await api('/api/step', {stem, step: i});
+    render(cache[i]);
+  } catch (e) {
+    $('stage').innerHTML = `<h2>${esc(steps[i][1])}</h2><div class="card err"><b>Something failed:</b> ${esc(e.message)}</div>` +
+      `<p><button id="retry">Try again</button></p>`;
+    $('retry').onclick = () => show(i);
+  }
+  drawSteps();
+}
+
+async function start() {
+  const v = $('video').value;
+  if (!v) return;
+  $('start').disabled = true;
+  try {
+    stem = (await api('/api/reset', {video: v})).stem;
+    cache = [];
+    await show(0);
+  } catch (e) {
+    $('stage').innerHTML = `<div class="card err">${esc(e.message)}</div>`;
+  }
+  $('start').disabled = false;
+}
+
+$('start').onclick = start;
+$('again').onclick = start;
+$('next').onclick = () => show(cur + 1);
+$('back').onclick = () => show(cur - 1);
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' && !$('next').disabled) $('next').click();
+  if (e.key === 'ArrowLeft' && !$('back').disabled) $('back').click();
+});
+
+api('/api/videos').then(j => {
+  steps = j.steps;
+  $('video').innerHTML = j.videos.map(v => `<option value="${esc(v.path)}">${esc(v.label)}</option>`).join('');
+  drawSteps();
+});
+</script>
+</body>
+</html>

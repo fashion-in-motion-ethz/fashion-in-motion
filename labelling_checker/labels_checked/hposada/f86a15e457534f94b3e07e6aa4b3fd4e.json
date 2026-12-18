@@ -1,0 +1,21 @@
+{
+ "clip_id": "f86a15e457534f94b3e07e6aa4b3fd4e",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:24:05",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 6,
+ "sampling_fps": 2,
+ "notes": "woman in car",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:55:47",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,88 @@
+{
+ "video_id": "abeda9e0a3ca4011a563153c550a1278",
+ "post_id": "3998348715777435414",
+ "row_index": 21541,
+ "source": "https://static.inditex.com/assets/public/abed/a9e0/a3ca4011a563/153c550a1278/wkorea_3998348715777435414_2026-10-01T13_12_11_2.mp4",
+ "username": "wkorea",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 14.2,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:29:51",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 3,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in white",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "second woman in white",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 3,
+   "description": "woman in black",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": false,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "possibe protagonists in the back",
+ "notes": "some of the models are too far back to be considered protagonists, i would say 6 thoguh even though one appears twice with different clothes"
+}

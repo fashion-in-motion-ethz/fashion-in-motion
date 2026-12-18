@@ -1,0 +1,62 @@
+{
+ "clip_id": "a0be500a20d34365b06cb9b960d01f30",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:47:19",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "FIT:SLIM FIT",
+     "LENGTH:MINI",
+     "NECKLINE:SQUARE",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:BODYCON"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic beads",
+      "The dress is entirely covered in spherical metallic beads."
+     ],
+     [
+      "textured surface",
+      "The beads create a highly textured, 3D surface."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A8A9AD",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

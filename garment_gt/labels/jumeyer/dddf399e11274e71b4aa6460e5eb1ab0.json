@@ -1,0 +1,69 @@
+{
+ "clip_id": "dddf399e11274e71b4aa6460e5eb1ab0",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:14:21",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "DETAILS:CUT-OUTS",
+     "DETAILS:OPEN BACK",
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:STRAPS",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 70.0
+     },
+     {
+      "material": "LACE",
+      "pct": 30.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace bodice",
+      "The top part of the dress is made of lace."
+     ],
+     [
+      "gathered skirt",
+      "The skirt of the dress is heavily gathered and voluminous."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

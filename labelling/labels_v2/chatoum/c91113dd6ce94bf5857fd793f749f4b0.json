@@ -1,0 +1,17 @@
+{
+ "clip_id": "c91113dd6ce94bf5857fd793f749f4b0",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:29:18",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 22,
+ "sampling_fps": 2,
+ "notes": "vineyard travel"
+}

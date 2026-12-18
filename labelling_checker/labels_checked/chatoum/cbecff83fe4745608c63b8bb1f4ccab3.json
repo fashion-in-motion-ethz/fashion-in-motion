@@ -1,0 +1,30 @@
+{
+ "clip_id": "cbecff83fe4745608c63b8bb1f4ccab3",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:38:38",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "only one section of the frame is video, rest are images, hard to infer where it takes place",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  }
+ ],
+ "n_frames_available": 31,
+ "sampling_fps": 2,
+ "notes": "ELLE first look at sandals and wedges; could be commentary",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:01:09",
+ "check_note": "",
+ "changed": [
+  "category_unsure",
+  "difficult"
+ ]
+}

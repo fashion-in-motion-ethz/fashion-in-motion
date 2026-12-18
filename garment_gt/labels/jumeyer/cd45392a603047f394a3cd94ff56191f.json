@@ -1,0 +1,65 @@
+{
+ "clip_id": "cd45392a603047f394a3cd94ff56191f",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:10:25",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "FLATS & LOAFERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "SHOES"
+  ],
+  "items": [
+   {
+    "family": "SHOES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUCKLE",
+     "DETAILS:SLIP-ON",
+     "DETAILS:SOFT TOUCH",
+     "DETAILS:STRAPS",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:CLOGS"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Project Cloud",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cork footbed",
+      "The shoes feature a cork footbed."
+     ],
+     [
+      "gold-toned buckle",
+      "The shoes have a gold-toned metal buckle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6B5B53",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

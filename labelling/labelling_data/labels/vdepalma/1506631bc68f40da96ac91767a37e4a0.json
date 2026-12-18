@@ -1,0 +1,46 @@
+{
+ "video_id": "1506631bc68f40da96ac91767a37e4a0",
+ "post_id": "3954165544433409899",
+ "row_index": 82232,
+ "source": "https://static.inditex.com/assets/public/1506/631b/c68f40da96ac/91767a37e4a0/thecut_3954165544433409899_2026-08-01T14_09_26_0.mp4",
+ "username": "thecut",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:37:42",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman explaining on a board wearing red shirt and blue jeans",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

@@ -1,0 +1,17 @@
+{
+ "clip_id": "d03d40c16b394c2f853b380902c963fe",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:40:32",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 33,
+ "sampling_fps": 2,
+ "notes": "movie promo"
+}

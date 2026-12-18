@@ -1,0 +1,21 @@
+{
+ "clip_id": "ed4c2dcd6b2f4d0f8c496618739e17c5",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:40:05",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "talk on brand social strategy, not clothing",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:02:12",
+ "check_note": "",
+ "changed": []
+}

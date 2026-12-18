@@ -1,0 +1,29 @@
+{
+ "clip_id": "2634b352bd414efe89d942a099a404dd",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:08:42",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "the garment is a whistle, only hand visible",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  }
+ ],
+ "n_frames_available": 8,
+ "sampling_fps": 2,
+ "notes": "no garments, yet caption points at a fashion week",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:50:02",
+ "check_note": "",
+ "changed": [
+  "difficult"
+ ]
+}

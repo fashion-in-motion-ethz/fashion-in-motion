@@ -1,0 +1,13 @@
+
+=== 2026-11-23T17:30:55.339+00:00 | score, 1 run(s), 10 clips | video_intel (C) | git acaab09 | /home/vass/docs/Workdir/inditex/video_garment_tagging/bench/run.py score --split dev --config C,CG --limit 10
+    versions: {'google-genai': '3.6.1', 'google-cloud-videointelligence': '2.21.0', 'google-cloud-storage': '3.17.1'} | frozen sha256 9d71d013e26e
+2026-11-23T17:30:55.341+00:00 run 0 58022e93 gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY 0.31 min x 1 feat $0.1000 (total $0.100)  
+2026-11-23T17:31:15.501+00:00 run 0 2ba4bd74 gt=HAUL               pred=OUTFIT_STYLING     0.33 min x 1 feat $0.1000 (total $0.200)  
+2026-11-23T17:31:26.571+00:00 run 0 f7b0cfdc gt=OUTFIT_STYLING     pred=SHOPPING_DISCOVERY 0.07 min x 1 feat $0.1000 (total $0.300)  
+2026-11-23T17:31:36.719+00:00 run 0 80a28b65 gt=SHOPPING_DISCOVERY pred=NOT_FASHION        0.13 min x 1 feat $0.1000 (total $0.400)  
+2026-11-23T17:31:48.211+00:00 run 0 59999c7d gt=NOT_FASHION        pred=NOT_FASHION        0.07 min x 1 feat $0.1000 (total $0.500)  
+2026-11-23T17:32:10.933+00:00 run 0 f50d047a gt=NOT_FASHION        pred=OUTFIT_STYLING     0.33 min x 1 feat $0.1000 (total $0.600)  
+2026-11-23T17:32:35.185+00:00 run 0 424ded85 gt=NOT_FASHION        pred=OUTFIT_STYLING     0.33 min x 1 feat $0.1000 (total $0.700)  
+2026-11-23T17:32:59.063+00:00 run 0 3116743e gt=FASHION_COMMENTARY pred=FASHION_COMMENTARY 0.21 min x 1 feat $0.1000 (total $0.800)  
+2026-11-23T17:33:19.144+00:00 run 0 ba7f1a47 gt=FASHION_COMMENTARY pred=OUTFIT_STYLING     0.07 min x 1 feat $0.1000 (total $0.900)  
+2026-11-23T17:33:30.989+00:00 run 0 eb5fe282 gt=OUTFIT_STYLING     pred=OUTFIT_STYLING     0.15 min x 1 feat $0.1000 (total $1.000)  

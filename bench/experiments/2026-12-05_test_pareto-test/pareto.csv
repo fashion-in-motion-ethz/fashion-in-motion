@@ -1,0 +1,67 @@
+alias,source,approach,usd_per_1000,accuracy,on_front
+L12,this experiment,"Decisions API, 20 s at 0.1 frame/s, no audio, short question",0.03,0.81,True
+L11,this experiment,"Decisions API, 20 s at 0.25 frame/s, no audio, short question",0.05,0.807,False
+RS7,this experiment,"Decisions API, 20 s at 0.25 frame/s, no audio, short two-step prompt",0.06,0.853,True
+L10,this experiment,"Decisions API, first 10 s at 1 frame/s, no audio, short question",0.08,0.79,False
+L8,this experiment,"Decisions API, 20 s at 0.1 frame/s, no audio, full question",0.11,0.64,False
+L3,this experiment,"Decisions API, 20 s at 1 frame/s, no audio, short question",0.12,0.793,False
+L7,this experiment,"Decisions API, 20 s at 0.25 frame/s, no audio, full question",0.13,0.68,False
+T8,this experiment,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt (subject, then type)",0.14,0.85,False
+L2,this experiment,"Decisions API, 20 s at 1 frame/s, audio, short question",0.15,0.803,False
+L5,this experiment,"Decisions API, first 5 s at 1 frame/s, audio, full question",0.15,0.7,False
+L6,this experiment,"Decisions API, 20 s at 0.5 frame/s, no audio, full question",0.15,0.693,False
+R8,this experiment,"Decisions API, 20 s at 0.1 frame/s, no audio, two-step prompt, revised step 1",0.15,0.87,False
+T7,this experiment,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt (subject, then type)",0.15,0.877,True
+R7,this experiment,"Decisions API, 20 s at 0.25 frame/s, no audio, two-step prompt, revised step 1",0.16,0.897,True
+L9,this experiment,"Decisions API, 20 s at 0.5 frame/s, audio, full question",0.17,0.727,False
+T5,this experiment,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt (subject, then type)",0.17,0.857,False
+L4,this experiment,"Decisions API, first 10 s at 1 frame/s, audio, full question",0.18,0.707,False
+R5,this experiment,"Decisions API, first 5 s at 1 frame/s, audio, two-step prompt, revised step 1",0.18,0.873,False
+R6,this experiment,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt, revised step 1",0.18,0.893,False
+T6,this experiment,"Decisions API, 20 s at 0.5 frame/s, no audio, two-step prompt (subject, then type)",0.18,0.873,False
+T9,this experiment,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt (subject, then type)",0.19,0.89,False
+L1,this experiment,"Decisions API, 20 s at 1 frame/s, no audio, full question",0.2,0.69,False
+R9,this experiment,"Decisions API, 20 s at 0.5 frame/s, audio, two-step prompt, revised step 1",0.2,0.893,False
+T4,this experiment,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt (subject, then type)",0.21,0.867,False
+R4,this experiment,"Decisions API, first 10 s at 1 frame/s, audio, two-step prompt, revised step 1",0.22,0.877,False
+T1,this experiment,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt (subject, then type)",0.22,0.883,False
+D,this experiment,"Gemini Decision 1 (Decisions API), calibrated probabilities",0.23,0.697,False
+R1,this experiment,"Decisions API, 20 s at 1 frame/s, no audio, two-step prompt, revised step 1",0.23,0.903,True
+T0,this experiment,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt (subject, then type)",0.25,0.883,False
+R0,this experiment,"Decisions API, 20 s at 1 frame/s, audio, two-step prompt, revised step 1",0.26,0.897,False
+SO27,this experiment,"Gemini 3.8 Flash, static processing, short prompt, thinking low, 0.5 frame/s, no audio",0.87,0.817,False
+SO26,this experiment,"Gemini 3.8 Flash, static processing, official prompt, thinking low, 0.25 frame/s, no audio",1.25,0.827,False
+SO25,this experiment,"Gemini 3.8 Flash, static processing, official prompt, thinking low, 0.5 frame/s, no audio",1.46,0.823,False
+SF26,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low, 0.25 frame/s, no audio",1.6,0.85,False
+SO14,this experiment,"Gemini 3.8 Flash, static processing, short prompt",1.65,0.827,False
+SF25,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low, 0.5 frame/s, no audio",1.8,0.873,False
+SO24,this experiment,"Gemini 3.8 Flash, static processing, official prompt, thinking low, no audio",1.82,0.82,False
+AO16,this experiment,"Gemini 3.8 Flash, agentic processing, short prompt, thinking low",1.89,0.83,False
+SO9,this experiment,"Gemini 3.8 Flash, static processing, official prompt, first 5 s",1.89,0.817,False
+SO2,this experiment,"Gemini 3.8 Flash, static processing, official prompt, thinking low",1.94,0.827,False
+SO6,this experiment,"Gemini 3.8 Flash, static processing, official prompt, 0.25 frame/s",1.98,0.83,False
+SO7,this experiment,"Gemini 3.8 Flash, static processing, official prompt, 0.1 frame/s",1.99,0.797,False
+SF24,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low, no audio",2.13,0.867,False
+SO5,this experiment,"Gemini 3.8 Flash, static processing, official prompt, 0.5 frame/s",2.15,0.83,False
+SO8,this experiment,"Gemini 3.8 Flash, static processing, official prompt, first 10 s",2.15,0.83,False
+SF2,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, thinking low",2.23,0.877,False
+SO4,this experiment,"Gemini 3.8 Flash, static processing, official prompt, no audio",2.25,0.827,False
+B,this experiment,"Gemini 3.8 Flash, static processing at 1 fps",2.43,0.84,False
+SF9,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, first 5 s",2.76,0.857,False
+SF7,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, 0.1 frame/s",2.78,0.823,False
+SF6,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, 0.25 frame/s",2.84,0.873,False
+SF5,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, 0.5 frame/s",2.99,0.89,False
+SF8,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, first 10 s",3.05,0.867,False
+SO3,this experiment,"Gemini 3.8 Flash, static processing, official prompt, thinking high",3.09,0.84,False
+AO14,this experiment,"Gemini 3.8 Flash, agentic processing, short prompt",3.14,0.833,False
+AO2,this experiment,"Gemini 3.8 Flash, agentic processing, official prompt, thinking low",3.19,0.827,False
+SF4,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, no audio",3.21,0.877,False
+SF0,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt",3.38,0.883,False
+AF2,this experiment,"Gemini 3.8 Flash, agentic processing, two-step prompt, thinking low",4.24,0.88,False
+SO11,this experiment,"Gemini 3.8 Flash, static processing, official prompt, resolution high",4.35,0.827,False
+AO4,this experiment,"Gemini 3.8 Flash, agentic processing, official prompt, no audio",4.84,0.83,False
+A,this experiment,"Gemini 3.8 Flash, agentic processing",4.91,0.837,False
+SF11,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, resolution high",5.28,0.897,False
+SF3,this experiment,"Gemini 3.8 Flash, static processing, two-step prompt, thinking high",5.65,0.897,False
+AF0,this experiment,"Gemini 3.8 Flash, agentic processing, two-step prompt",8.16,0.89,False
+AF4,this experiment,"Gemini 3.8 Flash, agentic processing, two-step prompt, no audio",8.36,0.883,False

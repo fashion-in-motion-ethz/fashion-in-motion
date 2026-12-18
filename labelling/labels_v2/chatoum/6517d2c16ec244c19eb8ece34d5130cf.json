@@ -1,0 +1,23 @@
+{
+ "clip_id": "6517d2c16ec244c19eb8ece34d5130cf",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:47:15",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "man runway",
+ "keyframes": [
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 30
+  }
+ ],
+ "n_frames_available": 14,
+ "sampling_fps": 2,
+ "notes": "two men at a show finale with bags"
+}

@@ -1,0 +1,46 @@
+{
+ "video_id": "fa0b2fe8d24a457badf1187f2c16acb5",
+ "post_id": "3984635789676905335",
+ "row_index": 74725,
+ "source": "https://static.inditex.com/assets/public/fa0b/2fe8/d24a457badf1/187f2c16acb5/maisie_williams_3984635789676905335_2026-09-12T15_07_03_3.mp4",
+ "username": "maisie_williams",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 8.4,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:29:35",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in black dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "a person is clearly visible but the hair is covering most of the outfit",
+ "notes": "the hair is covering parts of the outfit"
+}

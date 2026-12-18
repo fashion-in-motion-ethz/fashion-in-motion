@@ -1,0 +1,33 @@
+{
+ "sha256": "dba3eb5e25300c596ed8a838b30344b8e0f480d9b17d53b69688068c4e152042",
+ "frozen_at_utc": "2026-12-04T23:31:43.515+00:00",
+ "git": {
+  "commit": "328d9187f1cc0e65e0408fd288af1a0ea65453bf",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.7.0",
+  "google-cloud-videointelligence": "2.21.0",
+  "google-cloud-storage": "3.17.3"
+ },
+ "frozen": {
+  "model": "gemini-decision-1",
+  "api_version": "v1beta",
+  "task": "short",
+  "questions": {
+   "video_type": {
+    "type": "choice",
+    "instructions": "Main intent of this short Instagram video, for a fashion retailer. NOT_FASHION if clothes are only incidental, or if it is about bridalwear or costumes.",
+    "criteria": {
+     "HAUL": "What am I trying on / what have I bought?",
+     "SHOPPING_DISCOVERY": "What is available inside the store?",
+     "OUTFIT_STYLING": "How is an outfit worn, posed, or styled?",
+     "RUNWAYS_EVENTS": "What is being shown on runways, red carpets, or major events?",
+     "FASHION_COMMENTARY": "What is being said, analyzed, or predicted about fashion?",
+     "NOT_FASHION": "Fashion is not the subject (or is out-of-scope)."
+    }
+   }
+  },
+  "worn_threshold": 0.5
+ }
+}

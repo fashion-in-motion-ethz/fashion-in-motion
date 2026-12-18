@@ -1,0 +1,127 @@
+{
+ "clip_id": "ca9c0e397ee44206930ecfb403ef6b02",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:08:54",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "HEELS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "HEELS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:BODYCON"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 70.0
+     },
+     {
+      "material": "METALLIC",
+      "pct": 30.0
+     }
+    ],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "Conner Ives",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured side panels",
+      "The dress features textured, metallic gold side panels."
+     ],
+     [
+      "racerback style front",
+      "The white top portion of the dress resembles a racerback or halter style."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B80F22",
+      "pct": 60.0
+     },
+     {
+      "hex": "#C5A059",
+      "pct": 30.0
+     },
+     {
+      "hex": "#F5F5F5",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "TOE SHAPE:POINTED",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "VINYL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "Conner Ives",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "transparent upper",
+      "The mules have a clear, transparent upper."
+     ],
+     [
+      "contrast heel",
+      "The stiletto heel is a contrasting magenta or purple color."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 90.0
+     },
+     {
+      "hex": "#8B008B",
+      "pct": 10.0
+     }
+    ]
+   }
+  ]
+ }
+}

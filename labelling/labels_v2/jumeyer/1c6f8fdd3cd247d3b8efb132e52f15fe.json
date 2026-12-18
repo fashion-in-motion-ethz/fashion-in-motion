@@ -1,0 +1,17 @@
+{
+ "clip_id": "1c6f8fdd3cd247d3b8efb132e52f15fe",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:12",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "many people, fast cuts",
+ "keyframes": [],
+ "n_frames_available": 30,
+ "sampling_fps": 2,
+ "notes": "its not a shop and there are no comments but its a clothing brand photoshoot"
+}

@@ -1,0 +1,689 @@
+{
+ "clip_id": "ee6e9efd0e1148c6a4d6c90a3c49e2a6",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:15:29",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "BLAZERS",
+  "COATS",
+  "DRESSES",
+  "GLASSES",
+  "HEAD ACCESSORIES",
+  "HEELS",
+  "JACKETS",
+  "JEWELRY",
+  "OTHER ACCESSORIES",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway, too many people",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "BLAZERS",
+   "COATS",
+   "DRESSES",
+   "GLASSES",
+   "HEAD ACCESSORIES",
+   "HEELS",
+   "JACKETS",
+   "JEWELRY",
+   "OTHER ACCESSORIES",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:PLEATED",
+     "DETAILS:RUFFLES",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "PAINTERLY",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pleated detail",
+      "The dress features a large pleated detail on one side."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#00A86B",
+      "pct": 60.0
+     },
+     {
+      "hex": "#8A2BE2",
+      "pct": 20.0
+     },
+     {
+      "hex": "#D2B48C",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:HIGH",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fluffy detail",
+      "The shoes have a fluffy detail on the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFC0CB",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:FLAP POCKETS",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#228B22",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OVERSIZED",
+     "DETAILS:STATEMENT BUCKLE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "TYPE:MERMAID"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "voluminous hem",
+      "The skirt has a large, voluminous hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF00FF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:RECTANGULAR",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:SEQUINS",
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:SLIP"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "OMBRÉ",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wavy embellishments",
+      "The dress features wavy lines of sequins or beads."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF69B4",
+      "pct": 60.0
+     },
+     {
+      "hex": "#FFA500",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:HAT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather details",
+      "The hat is adorned with large feather-like details."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:OPEN FRONT",
+     "DETAILS:SEQUINS",
+     "FIT:REGULAR",
+     "LENGTH:LONG",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather cuffs",
+      "The jacket has feather details on the cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#800080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "FIT:SLIM FIT",
+     "NECKLINE:HALTER",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:HALTER"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "criss-cross front",
+      "The top features a criss-cross design at the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#800080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "TYPE:SLIP"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FF00FF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:MEDIUM",
+     "TYPE:CLUTCH"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#800080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:TAILORED",
+     "LENGTH:MID-THIGH",
+     "NECKLINE:STAND COLLAR",
+     "SLEEVES:LONG",
+     "TYPE:MILITARY"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large gold buttons",
+      "The coat features large, prominent gold buttons."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:WIDE-BRIM HAT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "DETAILS:CUT-OUTS",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:BLOUSE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large bow",
+      "The top features a large bow detail on the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "FIT:PENCIL",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large bow",
+      "The skirt features a large bow detail at the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:GLOVES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "DETAILS:CUT-OUTS",
+     "DETAILS:RUFFLES",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:STRAPLESS",
+     "SLEEVES:STRAPLESS",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "embellished bodice",
+      "The bodice of the dress is heavily embellished with crystals or beads."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:RUFFLES",
+     "FIT:TAILORED",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fur cuffs",
+      "The dress features fur details on the cuffs."
+     ],
+     [
+      "contrast lining",
+      "The large ruffle has a contrasting beige lining."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 80.0
+     },
+     {
+      "hex": "#F5F5DC",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:LONG",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "VELVET",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer panel",
+      "The deep V-neck features a sheer modesty panel."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "SUBTYPE:STATEMENT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

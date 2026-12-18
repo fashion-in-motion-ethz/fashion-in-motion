@@ -1,0 +1,25 @@
+{
+ "clip_id": "57a53bb63aaf41e68d78dd05667c6f21",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:48:52",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 23,
+ "sampling_fps": 2,
+ "notes": "man being interviewed",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:33:56",
+ "check_note": "interview, hard to tell if fashion not even with audio",
+ "changed": [
+  "category",
+  "category_unsure",
+  "keyframes"
+ ]
+}

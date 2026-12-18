@@ -1,0 +1,15 @@
+{
+ "clip_id": "80a28b65a9324a0691747a760c3a9c34",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:43:31",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "DRESSES",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

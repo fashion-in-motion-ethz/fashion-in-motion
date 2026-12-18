@@ -1,0 +1,247 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Strategy comparison</title><style>
+body { font-family: "Helvetica Neue", Arial, sans-serif; color: #1d1d1f; max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+h1 { font-size: 20pt; margin: 0 0 4px; } h2 { font-size: 14pt; margin-top: 28px; } .sub { color: #555; }
+table { border-collapse: collapse; width: 100%; font-size: 10pt; } th, td { padding: 4px 8px; border-bottom: 1px solid #e3e3e3; text-align: center; }
+th { border-bottom: 2px solid #1d1d1f; } td.l { text-align: left; } td span { color: #777; font-size: 8.5pt; }
+.tick { font-size: 11px; fill: #666; } .axis { font-size: 12px; fill: #333; } .lab { font-size: 12px; fill: #333; } .lab.front { font-weight: bold; }
+ul.leg { list-style: none; padding: 0; } ul.leg li { margin: 3px 0; } ul.leg i { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 8px; }
+dt { font-weight: bold; margin-top: 8px; } dd { margin: 2px 0 0 0; color: #333; }
+</style></head><body>
+<h1>Which strategies are worth keeping?</h1>
+<p class="sub">42 strategies, all scored on the same 50 dev clips with the same labels (team labels v1 (5 categories, before Inditex&#x27;s Dec 2026 review)).
+Cost and time are per 10 s of video (these clips average 13.0 s), so clip length does not favour any strategy.
+50 clips: one clip = 0.02 accuracy, so small gaps are noise. Results of D vary by about 0.02 between reruns.</p>
+<h2>Shortlist (10)</h2>
+<table><thead><tr><th>Strategy</th><th>What it does</th><th>Accuracy</th><th>Macro-F1</th><th>USD per 10 s</th><th>USD per hour</th><th>Time per 10 s</th><th>On front</th></tr></thead><tbody><tr><td><b>MD</b></td><td class='l'>Modular pipeline: local YOLO pose / tracking / keyframes, then Gemini Decision 1 on up to 4 keyframes (no audio)<br><span>Modular pipeline: local YOLO pose / tracking / keyframes, then Gemini Decision 1 on up to 4 keyframes (no audio)</span></td><td>0.76</td><td>0.67</td><td>0.00017</td><td>0.061</td><td>2.16 s</td><td>cost time F1</td></tr><tr><td><b>E12</b></td><td class='l'>Decisions API (13 questions), unsure clips (confidence &lt; 0.6) go to Gemini Flash 1 fps<br><span>E8, conf &lt; 0.6 -&gt; gemini_static (2026-11-23_dev_baseline)</span></td><td>0.76</td><td>0.70</td><td>0.00103</td><td>0.371</td><td>2.23 s</td><td> F1</td></tr><tr><td><b>MG</b></td><td class='l'>Modular pipeline: local YOLO pose / tracking / keyframes, then Gemini 3.8 Flash on up to 4 keyframes (no audio)<br><span>Modular pipeline: local YOLO pose / tracking / keyframes, then Gemini 3.8 Flash on up to 4 keyframes (no audio)</span></td><td>0.76</td><td>0.75</td><td>0.00204</td><td>0.735</td><td>4.47 s</td><td> F1</td></tr><tr><td><b>L1</b></td><td class='l'>Decisions API, 20 s at 1 frame/s, no audio, full question<br><span>Decisions API, 20 s at 1 frame/s, no audio, full question</span></td><td>0.74</td><td>0.61</td><td>0.00012</td><td>0.044</td><td>0.77 s</td><td>cost time</td></tr><tr><td><b>D</b></td><td class='l'>Decisions API, 1 question<br><span>Gemini Decision 1 (Decisions API), calibrated probabilities</span></td><td>0.72</td><td>0.60</td><td>0.00015</td><td>0.053</td><td>1.46 s</td><td></td></tr><tr><td><b>B</b></td><td class='l'>Gemini Flash, 1 frame/s<br><span>Gemini 3.8 Flash, static processing at 1 fps</span></td><td>0.72</td><td>0.67</td><td>0.00173</td><td>0.624</td><td>3.62 s</td><td></td></tr><tr><td><b>L8</b></td><td class='l'>Decisions API, 20 s at 0.1 frame/s, no audio, full question<br><span>Decisions API, 20 s at 0.1 frame/s, no audio, full question</span></td><td>0.70</td><td>0.61</td><td>0.00005</td><td>0.019</td><td>0.69 s</td><td>cost time F1</td></tr><tr><td><b>L7</b></td><td class='l'>Decisions API, 20 s at 0.25 frame/s, no audio, full question<br><span>Decisions API, 20 s at 0.25 frame/s, no audio, full question</span></td><td>0.70</td><td>0.66</td><td>0.00007</td><td>0.025</td><td>0.85 s</td><td> F1</td></tr><tr><td><b>L12</b></td><td class='l'>Decisions API, 20 s at 0.1 frame/s, no audio, short question<br><span>Decisions API, 20 s at 0.1 frame/s, no audio, short question</span></td><td>0.64</td><td>0.54</td><td>0.00002</td><td>0.008</td><td>0.46 s</td><td>cost time F1</td></tr><tr><td><b>L11</b></td><td class='l'>Decisions API, 20 s at 0.25 frame/s, no audio, short question<br><span>Decisions API, 20 s at 0.25 frame/s, no audio, short question</span></td><td>0.64</td><td>0.57</td><td>0.00003</td><td>0.011</td><td>0.54 s</td><td> F1</td></tr></tbody></table>
+<p class="sub">Selected: every strategy on a Pareto front (cost-accuracy, cost-macro-F1, time-accuracy), best accuracy first,
+plus the plain baselines D and B for reference. Labelled dots in the charts are the shortlist.</p>
+<h2>Cost against accuracy</h2><svg viewBox="0 0 980 520" width="100%" role="img" aria-label="Cost against accuracy">
+<line x1="70" x2="950" y1="468.0" y2="468.0" stroke="#e7e7e7"/><text x="62" y="472.0" text-anchor="end" class="tick">0.55</text>
+<line x1="70" x2="950" y1="377.6" y2="377.6" stroke="#e7e7e7"/><text x="62" y="381.6" text-anchor="end" class="tick">0.60</text>
+<line x1="70" x2="950" y1="287.2" y2="287.2" stroke="#e7e7e7"/><text x="62" y="291.2" text-anchor="end" class="tick">0.65</text>
+<line x1="70" x2="950" y1="196.8" y2="196.8" stroke="#e7e7e7"/><text x="62" y="200.8" text-anchor="end" class="tick">0.70</text>
+<line x1="70" x2="950" y1="106.4" y2="106.4" stroke="#e7e7e7"/><text x="62" y="110.4" text-anchor="end" class="tick">0.75</text>
+<line x1="70" x2="950" y1="16.0" y2="16.0" stroke="#e7e7e7"/><text x="62" y="20.0" text-anchor="end" class="tick">0.80</text>
+<line x1="138.4" x2="138.4" y1="16" y2="468" stroke="#e7e7e7"/><text x="138.4" y="486" text-anchor="middle" class="tick">$0.01</text>
+<line x1="227.9" x2="227.9" y1="16" y2="468" stroke="#e7e7e7"/><text x="227.9" y="486" text-anchor="middle" class="tick">$0.02</text>
+<line x1="346.2" x2="346.2" y1="16" y2="468" stroke="#e7e7e7"/><text x="346.2" y="486" text-anchor="middle" class="tick">$0.05</text>
+<line x1="435.6" x2="435.6" y1="16" y2="468" stroke="#e7e7e7"/><text x="435.6" y="486" text-anchor="middle" class="tick">$0.1</text>
+<line x1="525.1" x2="525.1" y1="16" y2="468" stroke="#e7e7e7"/><text x="525.1" y="486" text-anchor="middle" class="tick">$0.2</text>
+<line x1="643.4" x2="643.4" y1="16" y2="468" stroke="#e7e7e7"/><text x="643.4" y="486" text-anchor="middle" class="tick">$0.5</text>
+<line x1="732.9" x2="732.9" y1="16" y2="468" stroke="#e7e7e7"/><text x="732.9" y="486" text-anchor="middle" class="tick">$1</text>
+<line x1="822.4" x2="822.4" y1="16" y2="468" stroke="#e7e7e7"/><text x="822.4" y="486" text-anchor="middle" class="tick">$2</text>
+<line x1="940.6" x2="940.6" y1="16" y2="468" stroke="#e7e7e7"/><text x="940.6" y="486" text-anchor="middle" class="tick">$5</text>
+<line x1="70" x2="950" y1="468" y2="468" stroke="#c2c2c2"/><text x="510.0" y="512" text-anchor="middle" class="axis">USD per hour of video (log scale)</text><text x="16" y="242.0" text-anchor="middle" class="axis" transform="rotate(-90 16 242.0)">Video type accuracy (50 dev clips)</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="114.6,305.3 224.0,196.8 330.7,124.5 371.8,88.3"/>
+<g><title>A: Gemini Flash, agentic | Gemini Flash | accuracy 0.74 | macro-F1 0.69 | $1.38044</title><circle cx="774.5" cy="124.5" r="5" fill="#c8453d" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>AG: Gemini Flash, agentic + garments | Gemini Flash | accuracy 0.72 | macro-F1 0.61 | $2.69436</title><circle cx="860.8" cy="160.6" r="5" fill="#c8453d" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>BG: Gemini Flash, 1 frame/s + garments | Gemini Flash | accuracy 0.72 | macro-F1 0.67 | $0.875944</title><circle cx="715.8" cy="160.6" r="5" fill="#c8453d" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>DG: Decisions API, 1 question + garment questions | Whole video, Decisions API | accuracy 0.72 | macro-F1 0.61 | $0.130283</title><circle cx="469.8" cy="160.6" r="5" fill="#257de0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L2: Decisions API, 20 s at 1 frame/s, audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.66 | macro-F1 0.53 | $0.0415796</title><circle cx="322.4" cy="269.1" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L3: Decisions API, 20 s at 1 frame/s, no audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.62 | macro-F1 0.50 | $0.0304917</title><circle cx="282.3" cy="341.4" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L4: Decisions API, first 10 s at 1 frame/s, audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.68 | macro-F1 0.58 | $0.0388077</title><circle cx="313.4" cy="233.0" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L5: Decisions API, first 5 s at 1 frame/s, audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.64 | macro-F1 0.46 | $0.0304917</title><circle cx="282.3" cy="305.3" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L6: Decisions API, 20 s at 0.5 frame/s, no audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.70 | macro-F1 0.60 | $0.0304917</title><circle cx="282.3" cy="196.8" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L9: Decisions API, 20 s at 0.5 frame/s, audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.70 | macro-F1 0.56 | $0.0360357</title><circle cx="303.9" cy="196.8" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L10: Decisions API, first 10 s at 1 frame/s, no audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.62 | macro-F1 0.50 | $0.0221758</title><circle cx="241.2" cy="341.4" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>DE: Gemini Decision 1 (Decisions API), 13 questions in 1 call | Several questions, Decisions API | accuracy 0.70 | macro-F1 0.58 | $0.141371</title><circle cx="480.3" cy="196.8" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E1: mean of 5 wordings | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.0970192</title><circle cx="431.7" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E2: 5 wordings, confidence-weighted | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.0970192</title><circle cx="431.7" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E3: product of 5 wordings | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.0970192</title><circle cx="431.7" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E4: soft two-step (fashion? x type) | Several questions, Decisions API | accuracy 0.72 | macro-F1 0.60 | $0.0554395</title><circle cx="359.5" cy="160.6" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E5: 5 wordings + soft two-step | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.116423</title><circle cx="455.3" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E6: one yes/no question per class | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.0609835</title><circle cx="371.8" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E7: 5 wordings + yes/no per class | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.119195</title><circle cx="458.3" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E8: mean of all (wordings, two-step, yes/no) | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.141371</title><circle cx="480.3" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E9: E8 + OUTFIT vs COMMENTARY tie-break | Several questions, Decisions API | accuracy 0.60 | macro-F1 0.51 | $0.146915</title><circle cx="485.3" cy="377.6" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E10: E8 + per-class bias, 5-fold CV | Several questions, Decisions API | accuracy 0.64 | macro-F1 0.51 | $0.141371</title><circle cx="480.3" cy="305.3" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E11: logistic regression on all answers, 5-fold CV | Several questions, Decisions API | accuracy 0.70 | macro-F1 0.37 | $0.146915</title><circle cx="485.3" cy="196.8" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E13: Decisions API (13 questions), unsure clips (confidence &lt; 0.7) go to Gemini Flash agentic | Routing to Gemini | accuracy 0.76 | macro-F1 0.70 | $0.920296</title><circle cx="722.2" cy="88.3" r="5" fill="#6b6b6b" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E14: D&#x27;s question, NOT_FASHION if P &gt;= 0.3 (jcm) | Several questions, Decisions API | accuracy 0.70 | macro-F1 0.58 | $0.0554395</title><circle cx="359.5" cy="196.8" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E15: D first; conf &lt; 0.7 -&gt; 2nd call, E8 | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.0997911</title><circle cx="435.4" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E16: D first; top-2 gap &lt; 0.2 -&gt; 2nd call, E8 | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.0665274</title><circle cx="383.0" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>D2: Decisions API, 2 questions | Several questions, Decisions API | accuracy 0.72 | macro-F1 0.60 | $0.0582115</title><circle cx="365.8" cy="160.6" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>D2-lean: Decisions API, 2 questions (short) | Several questions, Decisions API | accuracy 0.72 | macro-F1 0.60 | $0.0554395</title><circle cx="359.5" cy="160.6" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>BF: Gemini Flash, 1 frame/s, FULL-length video | Gemini Flash | accuracy 0.76 | macro-F1 0.70 | $0.441002</title><circle cx="627.2" cy="88.3" r="5" fill="#c8453d" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>DF: Decisions API, 1 question, FULL-length video | Whole video, Decisions API | accuracy 0.68 | macro-F1 0.55 | $0.0463426</title><circle cx="336.3" cy="233.0" r="5" fill="#257de0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>DGF: Decisions API, 1 question + garment questions, FULL-length video | Whole video, Decisions API | accuracy 0.68 | macro-F1 0.55 | $0.0867054</title><circle cx="417.2" cy="233.0" r="5" fill="#257de0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>B: Gemini Flash, 1 frame/s | Gemini Flash | accuracy 0.72 | macro-F1 0.67 | $0.623695</title><circle cx="671.9" cy="160.6" r="6" fill="#c8453d" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="679.9" y="150.6" class="lab">B</text>
+</g>
+<g><title>D: Decisions API, 1 question | Whole video, Decisions API | accuracy 0.72 | macro-F1 0.60 | $0.0526675</title><circle cx="352.9" cy="160.6" r="6" fill="#257de0" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="360.9" y="150.6" class="lab">D</text>
+</g>
+<g><title>L1: Decisions API, 20 s at 1 frame/s, no audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.74 | macro-F1 0.61 | $0.0443516</title><circle cx="330.7" cy="124.5" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="338.7" y="114.5" class="lab front">L1</text>
+</g>
+<g><title>L7: Decisions API, 20 s at 0.25 frame/s, no audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.70 | macro-F1 0.66 | $0.0249478</title><circle cx="256.4" cy="196.8" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="264.4" y="186.8" class="lab">L7</text>
+</g>
+<g><title>L8: Decisions API, 20 s at 0.1 frame/s, no audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.70 | macro-F1 0.61 | $0.0194038</title><circle cx="224.0" cy="196.8" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="232.0" y="174.8" class="lab front">L8</text>
+</g>
+<g><title>L11: Decisions API, 20 s at 0.25 frame/s, no audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.64 | macro-F1 0.57 | $0.0110879</title><circle cx="151.7" cy="305.3" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="159.7" y="295.3" class="lab">L11</text>
+</g>
+<g><title>L12: Decisions API, 20 s at 0.1 frame/s, no audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.64 | macro-F1 0.54 | $0.00831593</title><circle cx="114.6" cy="305.3" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="122.6" y="283.3" class="lab front">L12</text>
+</g>
+<g><title>MD: Modular pipeline: local YOLO pose / tracking / keyframes, then Gemini Decision 1 on up to 4 keyframes (no audio) | Key frames (modular pipeline) | accuracy 0.76 | macro-F1 0.67 | $0.0609835</title><circle cx="371.8" cy="88.3" r="6" fill="#d98a1f" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="379.8" y="78.3" class="lab front">MD</text>
+</g>
+<g><title>MG: Modular pipeline: local YOLO pose / tracking / keyframes, then Gemini 3.8 Flash on up to 4 keyframes (no audio) | Key frames (modular pipeline) | accuracy 0.76 | macro-F1 0.75 | $0.734574</title><circle cx="693.1" cy="88.3" r="6" fill="#d98a1f" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="701.1" y="78.3" class="lab">MG</text>
+</g>
+<g><title>E12: Decisions API (13 questions), unsure clips (confidence &lt; 0.6) go to Gemini Flash 1 fps | Routing to Gemini | accuracy 0.76 | macro-F1 0.70 | $0.371445</title><circle cx="605.0" cy="88.3" r="6" fill="#6b6b6b" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="613.0" y="78.3" class="lab">E12</text>
+</g>
+</svg>
+<h2>Time against accuracy</h2><svg viewBox="0 0 980 520" width="100%" role="img" aria-label="Time against accuracy">
+<line x1="70" x2="950" y1="468.0" y2="468.0" stroke="#e7e7e7"/><text x="62" y="472.0" text-anchor="end" class="tick">0.55</text>
+<line x1="70" x2="950" y1="377.6" y2="377.6" stroke="#e7e7e7"/><text x="62" y="381.6" text-anchor="end" class="tick">0.60</text>
+<line x1="70" x2="950" y1="287.2" y2="287.2" stroke="#e7e7e7"/><text x="62" y="291.2" text-anchor="end" class="tick">0.65</text>
+<line x1="70" x2="950" y1="196.8" y2="196.8" stroke="#e7e7e7"/><text x="62" y="200.8" text-anchor="end" class="tick">0.70</text>
+<line x1="70" x2="950" y1="106.4" y2="106.4" stroke="#e7e7e7"/><text x="62" y="110.4" text-anchor="end" class="tick">0.75</text>
+<line x1="70" x2="950" y1="16.0" y2="16.0" stroke="#e7e7e7"/><text x="62" y="20.0" text-anchor="end" class="tick">0.80</text>
+<line x1="152.6" x2="152.6" y1="16" y2="468" stroke="#e7e7e7"/><text x="152.6" y="486" text-anchor="middle" class="tick">0.5 s</text>
+<line x1="287.5" x2="287.5" y1="16" y2="468" stroke="#e7e7e7"/><text x="287.5" y="486" text-anchor="middle" class="tick">1 s</text>
+<line x1="422.3" x2="422.3" y1="16" y2="468" stroke="#e7e7e7"/><text x="422.3" y="486" text-anchor="middle" class="tick">2 s</text>
+<line x1="600.6" x2="600.6" y1="16" y2="468" stroke="#e7e7e7"/><text x="600.6" y="486" text-anchor="middle" class="tick">5 s</text>
+<line x1="735.5" x2="735.5" y1="16" y2="468" stroke="#e7e7e7"/><text x="735.5" y="486" text-anchor="middle" class="tick">10 s</text>
+<line x1="870.4" x2="870.4" y1="16" y2="468" stroke="#e7e7e7"/><text x="870.4" y="486" text-anchor="middle" class="tick">20 s</text>
+<line x1="70" x2="950" y1="468" y2="468" stroke="#c2c2c2"/><text x="510.0" y="512" text-anchor="middle" class="axis">API time per 10 s of video, seconds (log scale)</text><text x="16" y="242.0" text-anchor="middle" class="axis" transform="rotate(-90 16 242.0)">Video type accuracy (50 dev clips)</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="137.2,305.3 216.1,196.8 236.6,124.5 436.9,88.3"/>
+<g><title>A: Gemini Flash, agentic | Gemini Flash | accuracy 0.74 | macro-F1 0.69 | 8.39293 s</title><circle cx="701.4" cy="124.5" r="5" fill="#c8453d" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>AG: Gemini Flash, agentic + garments | Gemini Flash | accuracy 0.72 | macro-F1 0.61 | 15.0919 s</title><circle cx="815.6" cy="160.6" r="5" fill="#c8453d" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>BG: Gemini Flash, 1 frame/s + garments | Gemini Flash | accuracy 0.72 | macro-F1 0.67 | 4.54296 s</title><circle cx="582.0" cy="160.6" r="5" fill="#c8453d" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>DG: Decisions API, 1 question + garment questions | Whole video, Decisions API | accuracy 0.72 | macro-F1 0.61 | 1.07799 s</title><circle cx="302.1" cy="160.6" r="5" fill="#257de0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L2: Decisions API, 20 s at 1 frame/s, audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.66 | macro-F1 0.53 | 0.846993 s</title><circle cx="255.1" cy="269.1" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L3: Decisions API, 20 s at 1 frame/s, no audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.62 | macro-F1 0.50 | 0.846993 s</title><circle cx="255.1" cy="341.4" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L4: Decisions API, first 10 s at 1 frame/s, audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.68 | macro-F1 0.58 | 1.15499 s</title><circle cx="315.5" cy="233.0" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L5: Decisions API, first 5 s at 1 frame/s, audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.64 | macro-F1 0.46 | 0.615995 s</title><circle cx="193.2" cy="305.3" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L6: Decisions API, 20 s at 0.5 frame/s, no audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.70 | macro-F1 0.60 | 1.00099 s</title><circle cx="287.7" cy="196.8" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L9: Decisions API, 20 s at 0.5 frame/s, audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.70 | macro-F1 0.56 | 0.769993 s</title><circle cx="236.6" cy="196.8" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>L10: Decisions API, first 10 s at 1 frame/s, no audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.62 | macro-F1 0.50 | 0.692994 s</title><circle cx="216.1" cy="341.4" r="5" fill="#1baa8c" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>DE: Gemini Decision 1 (Decisions API), 13 questions in 1 call | Several questions, Decisions API | accuracy 0.70 | macro-F1 0.58 | 0.923992 s</title><circle cx="272.1" cy="196.8" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E1: mean of 5 wordings | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E2: 5 wordings, confidence-weighted | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E3: product of 5 wordings | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E4: soft two-step (fashion? x type) | Several questions, Decisions API | accuracy 0.72 | macro-F1 0.60 | 0.923992 s</title><circle cx="272.1" cy="160.6" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E5: 5 wordings + soft two-step | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E6: one yes/no question per class | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E7: 5 wordings + yes/no per class | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E8: mean of all (wordings, two-step, yes/no) | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E9: E8 + OUTFIT vs COMMENTARY tie-break | Several questions, Decisions API | accuracy 0.60 | macro-F1 0.51 | 0.923992 s</title><circle cx="272.1" cy="377.6" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E10: E8 + per-class bias, 5-fold CV | Several questions, Decisions API | accuracy 0.64 | macro-F1 0.51 | 0.923992 s</title><circle cx="272.1" cy="305.3" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E11: logistic regression on all answers, 5-fold CV | Several questions, Decisions API | accuracy 0.70 | macro-F1 0.37 | 0.923992 s</title><circle cx="272.1" cy="196.8" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E13: Decisions API (13 questions), unsure clips (confidence &lt; 0.7) go to Gemini Flash agentic | Routing to Gemini | accuracy 0.76 | macro-F1 0.70 | 5.69795 s</title><circle cx="626.1" cy="88.3" r="5" fill="#6b6b6b" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E14: D&#x27;s question, NOT_FASHION if P &gt;= 0.3 (jcm) | Several questions, Decisions API | accuracy 0.70 | macro-F1 0.58 | 0.923992 s</title><circle cx="272.1" cy="196.8" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E15: D first; conf &lt; 0.7 -&gt; 2nd call, E8 | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>E16: D first; top-2 gap &lt; 0.2 -&gt; 2nd call, E8 | Several questions, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.923992 s</title><circle cx="272.1" cy="124.5" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>D2: Decisions API, 2 questions | Several questions, Decisions API | accuracy 0.72 | macro-F1 0.60 | 0.923992 s</title><circle cx="272.1" cy="160.6" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>D2-lean: Decisions API, 2 questions (short) | Several questions, Decisions API | accuracy 0.72 | macro-F1 0.60 | 0.923992 s</title><circle cx="272.1" cy="160.6" r="5" fill="#8a5cd0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>BF: Gemini Flash, 1 frame/s, FULL-length video | Gemini Flash | accuracy 0.76 | macro-F1 0.70 | 2.32543 s</title><circle cx="451.7" cy="88.3" r="5" fill="#c8453d" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>DF: Decisions API, 1 question, FULL-length video | Whole video, Decisions API | accuracy 0.68 | macro-F1 0.55 | 0.955088 s</title><circle cx="278.5" cy="233.0" r="5" fill="#257de0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>DGF: Decisions API, 1 question + garment questions, FULL-length video | Whole video, Decisions API | accuracy 0.68 | macro-F1 0.55 | 0.872037 s</title><circle cx="260.8" cy="233.0" r="5" fill="#257de0" fill-opacity="0.45" stroke="#fff" stroke-width="2"/>
+</g>
+<g><title>B: Gemini Flash, 1 frame/s | Gemini Flash | accuracy 0.72 | macro-F1 0.67 | 3.61897 s</title><circle cx="537.7" cy="160.6" r="6" fill="#c8453d" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="545.7" y="150.6" class="lab">B</text>
+</g>
+<g><title>D: Decisions API, 1 question | Whole video, Decisions API | accuracy 0.72 | macro-F1 0.60 | 1.46299 s</title><circle cx="361.5" cy="160.6" r="6" fill="#257de0" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="369.5" y="150.6" class="lab">D</text>
+</g>
+<g><title>L1: Decisions API, 20 s at 1 frame/s, no audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.74 | macro-F1 0.61 | 0.769993 s</title><circle cx="236.6" cy="124.5" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="244.6" y="114.5" class="lab front">L1</text>
+</g>
+<g><title>L7: Decisions API, 20 s at 0.25 frame/s, no audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.70 | macro-F1 0.66 | 0.846993 s</title><circle cx="255.1" cy="196.8" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="263.1" y="186.8" class="lab">L7</text>
+</g>
+<g><title>L8: Decisions API, 20 s at 0.1 frame/s, no audio, full question | Fewer frames / no audio, Decisions API | accuracy 0.70 | macro-F1 0.61 | 0.692994 s</title><circle cx="216.1" cy="196.8" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="224.1" y="174.8" class="lab front">L8</text>
+</g>
+<g><title>L11: Decisions API, 20 s at 0.25 frame/s, no audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.64 | macro-F1 0.57 | 0.538995 s</title><circle cx="167.2" cy="305.3" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="175.2" y="295.3" class="lab">L11</text>
+</g>
+<g><title>L12: Decisions API, 20 s at 0.1 frame/s, no audio, short question | Fewer frames / no audio, Decisions API | accuracy 0.64 | macro-F1 0.54 | 0.461996 s</title><circle cx="137.2" cy="305.3" r="6" fill="#1baa8c" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="145.2" y="283.3" class="lab front">L12</text>
+</g>
+<g><title>MD: Modular pipeline: local YOLO pose / tracking / keyframes, then Gemini Decision 1 on up to 4 keyframes (no audio) | Key frames (modular pipeline) | accuracy 0.76 | macro-F1 0.67 | 2.15598 s</title><circle cx="436.9" cy="88.3" r="6" fill="#d98a1f" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="444.9" y="78.3" class="lab front">MD</text>
+</g>
+<g><title>MG: Modular pipeline: local YOLO pose / tracking / keyframes, then Gemini 3.8 Flash on up to 4 keyframes (no audio) | Key frames (modular pipeline) | accuracy 0.76 | macro-F1 0.75 | 4.46596 s</title><circle cx="578.7" cy="88.3" r="6" fill="#d98a1f" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="586.7" y="78.3" class="lab">MG</text>
+</g>
+<g><title>E12: Decisions API (13 questions), unsure clips (confidence &lt; 0.6) go to Gemini Flash 1 fps | Routing to Gemini | accuracy 0.76 | macro-F1 0.70 | 2.23298 s</title><circle cx="443.8" cy="88.3" r="6" fill="#6b6b6b" fill-opacity="1" stroke="#fff" stroke-width="2"/>
+<text x="451.8" y="66.3" class="lab">E12</text>
+</g>
+</svg>
+<p class="sub">Line = Pareto front. Dot size will show garment accuracy once the garment ground truth exists (not measured yet: all dots equal). Hover a dot for the details.</p>
+<ul class="leg"><li><i style="background:#257de0"></i><b>Whole video, Decisions API</b>: The Decisions API gets the whole 20 s clip (video + audio) and one question.</li><li><i style="background:#1baa8c"></i><b>Fewer frames / no audio, Decisions API</b>: Same question, but cheaper input: fewer frames, no audio, first seconds only, or a shorter question.</li><li><i style="background:#8a5cd0"></i><b>Several questions, Decisions API</b>: Several questions or wordings in one call, combined offline (ensembles, two-step).</li><li><i style="background:#d98a1f"></i><b>Key frames (modular pipeline)</b>: Local YOLO pose / tracking picks up to 4 key frames; only those are sent, no audio.</li><li><i style="background:#c8453d"></i><b>Gemini Flash</b>: Gemini 3.8 Flash: static 1 fps, or agentic (it chooses what to look at).</li><li><i style="background:#6b6b6b"></i><b>Routing to Gemini</b>: Decisions API first; the clips it is unsure about are sent to Gemini Flash.</li></ul>
+<h2>What the metrics mean</h2><dl><dt>Accuracy</dt><dd>Share of the 50 dev clips whose video type matches the team label. One clip = 0.02, so differences of 0.02-0.04 are noise.</dd><dt>Macro-F1</dt><dd>Accuracy that gives each of the 5 video types the same weight (rare types count as much as common ones). Lower than accuracy when a small type is often missed.</dd><dt>Cost per 10 s of video</dt><dd>API cost in USD divided by the seconds of video, times 10. Local compute (YOLO, key frames) is not priced. Ensemble strategies use the cost of the questions they actually need.</dd><dt>USD per hour of video</dt><dd>The same cost per 10 s multiplied by 360: what one hour of video would cost.</dd><dt>Time per 10 s of video</dt><dd>Mean API response time divided by the seconds of video, times 10. One request at a time; local processing time for key frames is not included.</dd><dt>Pareto front</dt><dd>A strategy is on the front if no other strategy is cheaper (or faster) AND at least as accurate.</dd><dt>Garment accuracy (dot size)</dt><dd>Not measured yet: waiting for the garment ground truth (step 2). All dots are the same size until then.</dd></dl>
+<p class="sub">Not included: strategies scored on other clips (the 60-clip sampling experiment, the 100-clip test
+D vs D2-lean), Video Intelligence (C, CG: 10 clips only). Source: bench/experiments/*/benchmark.csv.
+Local key-frame compute is not priced.</p>
+</body></html>

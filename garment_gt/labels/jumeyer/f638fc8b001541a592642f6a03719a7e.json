@@ -1,0 +1,323 @@
+{
+ "clip_id": "f638fc8b001541a592642f6a03719a7e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:16:52",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "HEAD ACCESSORIES",
+  "JEWELRY",
+  "SHIRTS",
+  "SHORTS & BERMUDAS",
+  "TOPS"
+ ],
+ "unsure": true,
+ "notes": "many garments worn by mannequins",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "HEAD ACCESSORIES",
+   "JEWELRY",
+   "SHIRTS",
+   "SHORTS & BERMUDAS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:BERET"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "Loro Piana",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ribbed texture",
+      "The hat has a ribbed knitted texture."
+     ],
+     [
+      "rolled edge",
+      "The bottom edge of the hat is rolled upwards."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D49A44",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 85,
+    "list_of_tags": [
+     "COLLAR TYPE:LAPEL",
+     "DETAILS:EMBROIDERY",
+     "FIT:REGULAR",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SHORT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "Loro Piana",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral embroidery",
+      "The shirt features floral embroidery on the lapels."
+     ],
+     [
+      "structured fit",
+      "The shirt has a structured, jacket-like fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5F5",
+      "pct": 90.0
+     },
+     {
+      "hex": "#2E5C6E",
+      "pct": 5.0
+     },
+     {
+      "hex": "#8B2E2E",
+      "pct": 5.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 75,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:BERMUDA",
+     "TYPE:BERMUDA"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "Loro Piana",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front crease",
+      "The shorts feature a sharp crease down the front of the legs."
+     ],
+     [
+      "tailored look",
+      "The shorts have a clean, tailored appearance."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2C5B3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "DETAILS:SHOULDER STRAP",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "Loro Piana",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "padlock detail",
+      "The bag has a padlock hardware detail on the front closure."
+     ],
+     [
+      "vanity case style",
+      "The bag's shape resembles a classic vanity case."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#BCAEA3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:PLEATED",
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:SHIRT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "Loro Piana",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "shirt dress style",
+      "The dress is styled like a classic button-down shirt on the top half."
+     ],
+     [
+      "finely pleated skirt",
+      "The skirt portion of the dress features fine, narrow pleats."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F4E1E1",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 85,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:SQUARE",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "Loro Piana",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gathered neckline",
+      "The fabric is gathered along the square neckline."
+     ],
+     [
+      "voluminous sleeves",
+      "The sleeves have a voluminous, puffed shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D5CFC4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "Loro Piana",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "rectangular pendant",
+      "The necklace features a large, flat rectangular pendant."
+     ],
+     [
+      "long chain",
+      "The pendant hangs from a long, thin chain."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A33B3B",
+      "pct": 80.0
+     },
+     {
+      "hex": "#D4AF37",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:ZIP CLOSURE",
+     "SHAPE:STRUCTURED",
+     "TYPE:CROSSBODY"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "QUIET LUXURY"
+    ],
+    "brand": "Loro Piana",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "box shape",
+      "The bag has a rigid, box-like structure."
+     ],
+     [
+      "contrast corners",
+      "The bottom corners of the bag feature contrasting material or color."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D9B03D",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

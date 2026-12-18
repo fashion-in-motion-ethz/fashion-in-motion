@@ -1,0 +1,17 @@
+{
+ "clip_id": "31a22cabd7f74f44b30d1e99aa74869f",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:31:12",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 27,
+ "sampling_fps": 2,
+ "notes": "line dance POV"
+}

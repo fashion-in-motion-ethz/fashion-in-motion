@@ -1,0 +1,46 @@
+{
+ "video_id": "a0be500a20d34365b06cb9b960d01f30",
+ "post_id": "4000708331223699587",
+ "row_index": 84972,
+ "source": "https://static.inditex.com/assets/public/a0be/500a/20d34365b06c/b9b960d01f30/outlandermagazine_4000708331223699587_2026-10-04T19_20_19_6.mp4",
+ "username": "outlandermagazine",
+ "role": "overlap",
+ "start_s": 0,
+ "duration_s": 4.27,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:43:11",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "model",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

@@ -1,0 +1,258 @@
+{
+ "clip_id": "81be42ce190842e084438ebcfe2b2042",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:25:09",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "GLASSES",
+  "JEWELRY",
+  "SKIRTS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "GLASSES",
+   "JEWELRY",
+   "SKIRTS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:OVAL",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tortoiseshell frame",
+      "The sunglasses feature a tortoiseshell pattern on the frame."
+     ],
+     [
+      "thick frame",
+      "The sunglasses have a relatively thick frame."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:V-NECK"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front seam",
+      "The dress has a visible seam running down the front."
+     ],
+     [
+      "halter style",
+      "The neckline gives the appearance of a halter style."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EAE4D3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:WOVEN TEXTURE",
+     "SHAPE:MINI",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "knot details",
+      "The bag features knot details on the sides."
+     ],
+     [
+      "intrecciato weave",
+      "The bag has a woven leather design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A252A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 90.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "green stone",
+      "The pendant features a green gemstone."
+     ],
+     [
+      "delicate chain",
+      "The necklace has a thin, delicate gold chain."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 90.0
+     },
+     {
+      "hex": "#006400",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:OVERSIZED",
+     "LENGTH:REGULAR",
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:CAPE",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "poncho drape",
+      "The sweater drapes over the shoulders like a poncho."
+     ],
+     [
+      "marl knit",
+      "The knit fabric has a slightly mottled or marl appearance."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#707070",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "TYPE:SLIP"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "smooth finish",
+      "The fabric has a smooth, lustrous finish."
+     ],
+     [
+      "fluid drape",
+      "The skirt falls with a fluid, soft drape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

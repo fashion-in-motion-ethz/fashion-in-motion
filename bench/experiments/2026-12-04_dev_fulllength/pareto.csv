@@ -1,0 +1,10 @@
+alias,source,approach,usd_per_1000,accuracy,on_front
+D,2026-11-23_dev_baseline,"Gemini Decision 1 (Decisions API), calibrated probabilities",0.19,0.72,True
+DF,this experiment,Gemini Decision 1 (Decisions API) on the full-length video,0.31,0.68,False
+DG,this experiment,"Gemini Decision 1 (Decisions API), calibrated probabilities",0.47,0.7,False
+DGF,this experiment,Gemini Decision 1 (Decisions API) on the full-length video,0.58,0.68,False
+B,2026-11-23_dev_baseline,"Gemini 3.8 Flash, static processing at 1 fps",2.25,0.72,False
+BF,this experiment,"Gemini 3.8 Flash, static processing at 1 fps, on the full-length video",2.95,0.76,True
+BG,2026-11-23_dev_baseline,"Gemini 3.8 Flash, static processing at 1 fps",3.16,0.72,False
+A,2026-11-23_dev_baseline,"Gemini 3.8 Flash, agentic processing",4.98,0.74,False
+AG,2026-11-23_dev_baseline,"Gemini 3.8 Flash, agentic processing",9.72,0.72,False

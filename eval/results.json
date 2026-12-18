@@ -1,0 +1,42 @@
+{
+ "thr": 0.5,
+ "skipped": [],
+ "results": {
+  "pipeline vs chatoum": {
+   "useful": "20/28 = 71%",
+   "n_protagonists": "10/13 = 77%",
+   "visible:upper_body": "13/13 = 100%",
+   "visible:arms": "13/13 = 100%",
+   "visible:lower_body": "10/13 = 77%",
+   "visible:feet": "8/13 = 62%",
+   "seen:upper_body_front": "13/13 = 100%",
+   "seen:upper_body_back": "13/13 = 100%",
+   "seen:lower_body_front": "10/13 = 77%",
+   "seen:lower_body_back": "12/13 = 92%"
+  },
+  "pipeline vs jumeyer": {
+   "useful": "25/28 = 89%",
+   "n_protagonists": "13/20 = 65%",
+   "visible:upper_body": "20/20 = 100%",
+   "visible:arms": "20/20 = 100%",
+   "visible:lower_body": "17/20 = 85%",
+   "visible:feet": "15/20 = 75%",
+   "seen:upper_body_front": "19/20 = 95%",
+   "seen:upper_body_back": "17/20 = 85%",
+   "seen:lower_body_front": "16/20 = 80%",
+   "seen:lower_body_back": "17/20 = 85%"
+  },
+  "human chatoum vs jumeyer": {
+   "useful": "3/3 = 100%",
+   "n_protagonists": "2/3 = 67%",
+   "visible:upper_body": "3/3 = 100%",
+   "visible:arms": "3/3 = 100%",
+   "visible:lower_body": "3/3 = 100%",
+   "visible:feet": "3/3 = 100%",
+   "seen:upper_body_front": "3/3 = 100%",
+   "seen:upper_body_back": "2/3 = 67%",
+   "seen:lower_body_front": "3/3 = 100%",
+   "seen:lower_body_back": "2/3 = 67%"
+  }
+ }
+}

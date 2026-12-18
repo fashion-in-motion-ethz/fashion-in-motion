@@ -1,0 +1,26 @@
+{
+ "alias": "E12",
+ "approach": "E8, conf < 0.6 -> gemini_static (2026-11-23_dev_baseline)",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "video_type",
+  "intent",
+  "retailer",
+  "contrastive",
+  "examples",
+  "is_fashion",
+  "fashion_type",
+  "is_haul",
+  "is_shopping_discovery",
+  "is_outfit_styling",
+  "is_fashion_commentary",
+  "is_not_fashion"
+ ],
+ "production_question_tokens": 3821,
+ "escalation": {
+  "config": "gemini_static",
+  "below_confidence": 0.6,
+  "answers_from": "2026-11-23_dev_baseline"
+ }
+}

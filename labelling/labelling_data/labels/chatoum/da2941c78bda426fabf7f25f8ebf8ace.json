@@ -1,0 +1,46 @@
+{
+ "video_id": "da2941c78bda426fabf7f25f8ebf8ace",
+ "post_id": "3950591541631069809",
+ "row_index": 73519,
+ "source": "https://static.inditex.com/assets/public/da29/41c7/8bda426fabf7/f25f8ebf8ace/justineskye_3950591541631069809_2026-07-27T15_47_12_2.mp4",
+ "username": "justineskye",
+ "role": "overlap",
+ "start_s": 0,
+ "duration_s": 14.43,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:40:28",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

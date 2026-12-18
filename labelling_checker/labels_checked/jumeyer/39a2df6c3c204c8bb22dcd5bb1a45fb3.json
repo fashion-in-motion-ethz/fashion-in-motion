@@ -1,0 +1,21 @@
+{
+ "clip_id": "39a2df6c3c204c8bb22dcd5bb1a45fb3",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:22",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 27,
+ "sampling_fps": 2,
+ "notes": "people in a line",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:19:22",
+ "check_note": "",
+ "changed": []
+}

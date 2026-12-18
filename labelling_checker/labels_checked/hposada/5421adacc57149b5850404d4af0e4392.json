@@ -1,0 +1,54 @@
+{
+ "clip_id": "5421adacc57149b5850404d4af0e4392",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:50:41",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "extract garments of people clothes or shown clothes?",
+ "keyframes": [
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 120
+  },
+  {
+   "frame_number": 17,
+   "timestamp_s": 8.0,
+   "source_frame_index": 240
+  },
+  {
+   "frame_number": 35,
+   "timestamp_s": 17.0,
+   "source_frame_index": 510
+  },
+  {
+   "frame_number": 37,
+   "timestamp_s": 18.0,
+   "source_frame_index": 540
+  },
+  {
+   "frame_number": 38,
+   "timestamp_s": 18.5,
+   "source_frame_index": 555
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "woman talking about clothes in a shop",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:43:08",
+ "check_note": "",
+ "changed": [
+  "difficult"
+ ]
+}

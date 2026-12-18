@@ -1,0 +1,8 @@
+**VIDEO INPUT (read this first).** The instructions below were written for a single image. Here the input is a VIDEO: the first 20 seconds of one social-media post, sometimes with a few still frames taken from it. Read the instructions as follows:
+- Wherever they say "image" or "photo", apply the rule to each moment of the video (and to each still frame). A blurry, dark or otherwise excluded moment only removes that moment, not the whole video.
+- Tag every item that passes the filters at any moment of the video. The same physical item seen at several moments or in several frames is ONE item: list it once. Different items of the same family (e.g. several sweaters shown one after another) are separate items.
+- Decide MAIN_SUBJECT vs BYSTANDER from the video as a whole: the people (or items) the video is about.
+- The video was posted by a brand, magazine or creator. Campaign, runway, editorial, try-on and creator videos are the content to tag, NOT advertisements to exclude. Still exclude ad graphics, banners or collages shown inside the video.
+- There is no text description: ignore the parts about input text.
+The original instructions follow.
+

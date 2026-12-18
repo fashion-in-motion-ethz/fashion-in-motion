@@ -1,0 +1,46 @@
+{
+ "video_id": "b03f68ebd3a440e98eebd0d2cd32afa5",
+ "post_id": "3991961088859559493",
+ "row_index": 43666,
+ "source": "https://static.inditex.com/assets/public/b03f/68eb/d3a440e98eeb/d0d2cd32afa5/voguearabia_3991961088859559493_2026-09-22T17_41_42_0.mp4",
+ "username": "voguearabia",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 5.4,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:28:32",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in a dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

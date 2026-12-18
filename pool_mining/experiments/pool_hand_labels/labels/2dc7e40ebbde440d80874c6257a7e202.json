@@ -1,0 +1,17 @@
+{
+ "clip_id": "2dc7e40ebbde440d80874c6257a7e202",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T17:02:45",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 16,
+ "sampling_fps": 2,
+ "notes": "looks like a music video"
+}

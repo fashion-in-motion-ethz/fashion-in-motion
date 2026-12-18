@@ -1,0 +1,111 @@
+{
+ "clip_id": "6df1a11355de4af38879bb5eda30121f",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:11:54",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "PANTIES",
+  "TOPS"
+ ],
+ "unsure": true,
+ "notes": "don't understand the type of garments",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "PANTIES",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 50.0
+     },
+     {
+      "material": "MESH",
+      "pct": 50.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The top is made of a sheer, see-through fabric."
+     ],
+     [
+      "two-tone design",
+      "The top features a floral upper section and a black mesh lower section."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#F5F5DC",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "PANTIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "RISE:HIGH WAIST",
+     "TYPE:HIGH-WAIST BRIEF"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "high cut",
+      "The panties have a high cut on the legs."
+     ],
+     [
+      "solid colour",
+      "The panties are a solid white colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

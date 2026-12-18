@@ -1,0 +1,7 @@
+# Python 3.10+. Also needs ffmpeg + ffprobe on PATH (only for `prepare`).
+google-genai              # a version with types.MediaProcessing and Client(enterprise=True)
+google-cloud-videointelligence
+google-cloud-storage
+pandas                    # only metrics.py
+mlflow                    # optional: only mlflow_export.py (local viewer)
+plotly                    # optional: only pareto.py (interactive Pareto charts in MLflow)

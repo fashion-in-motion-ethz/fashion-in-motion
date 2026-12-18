@@ -1,0 +1,158 @@
+{
+ "clip_id": "27e78533200d493aa70f4bd64ca59909",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:30:05",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "SANDALS",
+  "SKIRTS",
+  "TRENCHES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "SANDALS",
+   "SKIRTS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "TRENCHES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:STORM FLAP",
+     "FIT:OVERSIZED",
+     "LENGTH:HIP",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:CLASSIC TRENCH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "high collar",
+      "The garment features a very high, structured collar."
+     ],
+     [
+      "asymmetric color panel",
+      "There is an asymmetric black panel on the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C19A6B",
+      "pct": 80.0
+     },
+     {
+      "hex": "#1A1A1A",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:PLEATED",
+     "FIT:FLARED",
+     "LENGTH:ANKLE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "CHIFFON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The skirt is made of a slightly sheer, flowing material."
+     ],
+     [
+      "fine pleats",
+      "The skirt features fine, narrow pleats throughout."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "DETAILS:TIE-UP",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:GLADIATOR"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thin straps",
+      "The sandals feature very thin, delicate straps."
+     ],
+     [
+      "ankle tie",
+      "The straps tie around the ankle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F0F0F0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

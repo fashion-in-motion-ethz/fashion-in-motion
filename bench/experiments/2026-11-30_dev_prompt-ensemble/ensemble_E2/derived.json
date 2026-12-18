@@ -1,0 +1,15 @@
+{
+ "alias": "E2",
+ "approach": "5 wordings, confidence-weighted",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "video_type",
+  "intent",
+  "retailer",
+  "contrastive",
+  "examples"
+ ],
+ "production_question_tokens": 2225,
+ "escalation": null
+}

@@ -1,0 +1,217 @@
+{
+ "clip_id": "eb5fe282fc42442ab35c149a6c77755d",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:20:06",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "HEELS",
+  "PANTIES",
+  "PANTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "HEELS",
+   "PANTIES",
+   "PANTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:MOCKNECK",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The top is made of a sheer lace fabric."
+     ],
+     [
+      "matching set",
+      "The top is part of a matching set with the pants."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "FIT:SLIM FIT",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:LEGGINGS"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The pants are made of a sheer lace fabric."
+     ],
+     [
+      "matching set",
+      "The pants are part of a matching set with the top."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "RISE:HIGH WAIST",
+     "TYPE:HIGH-WAIST BRIEF"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "visible underwear",
+      "The panties are visible under the sheer pants."
+     ],
+     [
+      "solid colour",
+      "The panties are a solid black colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "SHAPE:STRUCTURED",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "horsebit detail",
+      "The bag features a prominent gold horsebit detail on the front."
+     ],
+     [
+      "smooth finish",
+      "The bag has a smooth leather finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic toe",
+      "The shoes appear to have a metallic detail on the pointed toe."
+     ],
+     [
+      "classic silhouette",
+      "The shoes have a classic pump silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "clip_id": "d4309d0f5369493592e8585e1c53dd23",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:12:13",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BOOTS & ANKLE BOOTS",
+  "JACKETS",
+  "JEWELRY",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "boots mistaken as shoes",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JACKETS",
+   "JEWELRY",
+   "SHOES",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:TWISTED FRONT",
+     "FIT:SLIM FIT",
+     "LENGTH:CROPPED",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching set",
+      "The top is part of a matching two-piece set."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3C31",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DOUBLE WAISTBAND",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "RISE:LOW"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching set",
+      "The skirt is part of a matching two-piece set."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3C31",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "coral pendant",
+      "The necklace features a red, branch-like pendant."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 80.0
+     },
+     {
+      "hex": "#FF4500",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SHOES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:PLATFORM",
+     "TOE SHAPE:ROUND",
+     "TYPE:CLOGS"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "DETAILS:OPEN FRONT",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 80.0
+     },
+     {
+      "material": "SHEARLING",
+      "pct": 20.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GEOMETRIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "palm tree motif",
+      "The jacket features a palm tree design within its pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 50.0
+     },
+     {
+      "hex": "#3E2723",
+      "pct": 30.0
+     },
+     {
+      "hex": "#8B4513",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "video_id": "52ee74c92da849059be48233bd359d46",
+ "post_id": "3994020174327503778",
+ "row_index": 50897,
+ "source": "https://static.inditex.com/assets/public/52ee/74c9/2da849059be4/8233bd359d46/suzymenkes_3994020174327503778_2026-09-25T13_52_09_0.mp4",
+ "username": "suzymenkes",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.09,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:25:28",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "man in a suit",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": false,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

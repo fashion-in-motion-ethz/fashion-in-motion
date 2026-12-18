@@ -1,0 +1,143 @@
+{
+ "clip_id": "63ebe3a2db774dc3a95e81003d326466",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:10:56",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "PANTS",
+  "SHIRTS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "PANTS",
+   "SHIRTS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "SWEATERS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:SOFT TOUCH",
+     "FIT:REGULAR",
+     "NECKLINE:MOCKNECK",
+     "SLEEVES:LONG",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fuzzy texture",
+      "The sweater has a fuzzy, brushed texture"
+     ],
+     [
+      "ribbed neckline",
+      "The sweater features a ribbed mock neckline"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B85D19",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 10,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUCKLE",
+     "DETAILS:CONTRAST STITCHING",
+     "DETAILS:DOUBLE HANDLE",
+     "DETAILS:HARDWARE",
+     "SHAPE:MEDIUM",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 80.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Tod's",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "letter hardware",
+      "The bag features metal letters on the front strap"
+     ],
+     [
+      "leather trim",
+      "The bag has contrasting leather trims and handles"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A4643",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

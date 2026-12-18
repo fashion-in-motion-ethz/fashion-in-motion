@@ -1,0 +1,21 @@
+{
+ "clip_id": "3819e74522124e66831bdbbf916a4e4c",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:23",
+ "category": "HAUL",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "there is no people and no sound but there is a caption in Portuguese",
+ "keyframes": [],
+ "n_frames_available": 18,
+ "sampling_fps": 2,
+ "notes": "video of a bag, caption describes the bag",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:16:51",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,17 @@
+{
+ "clip_id": "421909667c4249f68c60faa4100432ce",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:33:29",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 15,
+ "sampling_fps": 2,
+ "notes": "dancing in a lab in an olive top and denim skirt; caption unreadable, could be an outfit video"
+}

@@ -1,0 +1,240 @@
+{
+ "clip_id": "3722bb851767458e8cf0fb0abc8a70a1",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:19:23",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "BAGS",
+  "PANTS",
+  "T-SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "PANTS",
+   "T-SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE",
+     "TYPE:TRAVEL"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 90.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 10.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LETTER",
+      "pct": 40.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Longchamp",
+    "model": "Le Pliage",
+    "candidate_tags": [
+     [
+      "customized",
+      "The bag has customized letters on it"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C2E3B",
+      "pct": 60.0
+     },
+     {
+      "hex": "#F0E68C",
+      "pct": 30.0
+     },
+     {
+      "hex": "#8B4513",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE",
+     "TYPE:TRAVEL"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 90.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 10.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LETTER",
+      "pct": 30.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Longchamp",
+    "model": "Le Pliage",
+    "candidate_tags": [
+     [
+      "customized",
+      "The bag has customized letters on it"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5C2E3B",
+      "pct": 70.0
+     },
+     {
+      "hex": "#2E8B57",
+      "pct": 20.0
+     },
+     {
+      "hex": "#8B4513",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE",
+     "TYPE:TRAVEL"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 90.0
+     },
+     {
+      "material": "LEATHER",
+      "pct": 10.0
+     }
+    ],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 30.0
+     },
+     {
+      "print": "GRAPHIC",
+      "pct": 10.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Longchamp",
+    "model": "Le Pliage",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#191970",
+      "pct": 60.0
+     },
+     {
+      "hex": "#F5F5DC",
+      "pct": 20.0
+     },
+     {
+      "hex": "#B22222",
+      "pct": 10.0
+     },
+     {
+      "hex": "#8B4513",
+      "pct": 10.0
+     }
+    ]
+   }
+  ]
+ }
+}

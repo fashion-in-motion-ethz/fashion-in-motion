@@ -1,0 +1,37 @@
+{
+ "clip_id": "35ea3477fb6c4fcc9d15ee22a1360887",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:47:30",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 3,
+   "timestamp_s": 1.0,
+   "source_frame_index": 30
+  },
+  {
+   "frame_number": 24,
+   "timestamp_s": 11.5,
+   "source_frame_index": 345
+  },
+  {
+   "frame_number": 39,
+   "timestamp_s": 19.0,
+   "source_frame_index": 570
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "runway, colourful knit looks",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:07:53",
+ "check_note": "",
+ "changed": []
+}

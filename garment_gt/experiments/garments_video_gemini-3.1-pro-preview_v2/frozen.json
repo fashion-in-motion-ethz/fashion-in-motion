@@ -1,0 +1,187 @@
+{
+ "sha256": "ae42be3448700f1fbeecbd7d251380f43e33abb0b83b54f1b542dabd5093ac29",
+ "frozen_at_utc": "2026-12-02T18:59:24+00:00",
+ "git": "4b94da05e40368328b9c4760e9a61f2053d41e95",
+ "versions": {
+  "google-genai": "3.6.1"
+ },
+ "frozen": {
+  "model": "gemini-3.1-pro-preview",
+  "api_version": "v1beta1",
+  "endpoint": "Vertex AI, global",
+  "temperature": 0.0,
+  "source": "video",
+  "prompt_version": "v2",
+  "video_note": "**VIDEO INPUT (read this first).** The instructions below were written for a single image. Here the input is a VIDEO: the first 20 seconds of one social-media post, sometimes with a few still frames taken from it. Read the instructions as follows:\n- Wherever they say \"image\" or \"photo\", apply the rule to each moment of the video (and to each still frame). A blurry, dark or otherwise excluded moment only removes that moment, not the whole video.\n- Tag every item that passes the filters at any moment of the video. The same physical item seen at several moments or in several frames is ONE item: list it once. Different items of the same family (e.g. several sweaters shown one after another) are separate items.\n- Decide MAIN_SUBJECT vs BYSTANDER from the video as a whole: the people (or items) the video is about.\n- The video was posted by a brand, magazine or creator. Campaign, runway, editorial, try-on and creator videos are the content to tag, NOT advertisements to exclude. Still exclude ad graphics, banners or collages shown inside the video.\n- There is no text description: ignore the parts about input text.\nThe original instructions follow.\n\n",
+  "inditex_prompt_sha256": "091f0691fa4901b7ce09462a10c89290562fe45fb0c137b86b2ff0f7eee012a3",
+  "inditex_prompt_file": "secrets/inditex_tagging_prompt.json + secrets/itx_clothing_woman_taxonomy.csv (families minus ['HAIR', 'HOME', 'MAKE UP & SKINCARE', 'PERFUMES & FRAGRANCES'])",
+  "preface": "The input: {what}.\nContext: a person classified this video as {category}: \"{question}\" {definition} This is context only. Tag only items you can actually see; never add an item because it is typical for this kind of video.",
+  "what": "the first 20 seconds of one social-media video",
+  "final_text": "Analyze and classify tags given the content in the previous message",
+  "definitions": {
+   "HAUL": [
+    "What have I bought / received?",
+    "Videos whose main focus is showing clothing, accessories, or other fashion products that the person has recently bought or received. They may show them, try them on, or comment on them. The key point is that the narrative revolves around products they have already acquired."
+   ],
+   "SHOPPING_DISCOVERY": [
+    "What can I find / buy?",
+    "Videos whose main focus is discovering or exploring fashion products that are available to buy. They usually take place during the shopping process, whether in a physical store, on a website, or in an app."
+   ],
+   "OUTFIT_STYLING": [
+    "What should I wear / how should I style it?",
+    "Videos whose main focus is showing, building, or inspiring looks and ways of wearing garments. This includes OOTDs, fit checks, clothing-focused GRWMs, outfit inspiration, transitions, and \"how to style\" videos."
+   ],
+   "FASHION_COMMENTARY": [
+    "What do I think / know / observe about fashion?",
+    "Videos whose main value comes from talking about fashion: giving opinions, analyzing, reacting, recommending, evaluating, explaining, or informing. This includes commentary on looks and runway shows, reviews, trends, fashion news, and educational content. Runway videos, even with no one commenting, are in this category."
+   ]
+  },
+  "schema": {
+   "type": "object",
+   "properties": {
+    "list_of_items": {
+     "type": "array",
+     "items": {
+      "properties": {
+       "family": {
+        "title": "Family",
+        "type": "string"
+       },
+       "visible_pct": {
+        "title": "Visible Pct",
+        "type": "integer"
+       },
+       "list_of_tags": {
+        "items": {
+         "type": "string"
+        },
+        "title": "List Of Tags",
+        "type": "array"
+       },
+       "material": {
+        "items": {
+         "description": "Material detected on the garment with its area-coverage percentage.",
+         "properties": {
+          "material": {
+           "title": "Material",
+           "type": "string"
+          },
+          "pct": {
+           "title": "Pct",
+           "type": "number"
+          }
+         },
+         "required": [
+          "material",
+          "pct"
+         ],
+         "title": "MaterialDetail",
+         "type": "object"
+        },
+        "title": "Material",
+        "type": "array"
+       },
+       "print": {
+        "items": {
+         "description": "Print/pattern detected on the garment with its area-coverage percentage.",
+         "properties": {
+          "print": {
+           "title": "Print",
+           "type": "string"
+          },
+          "pct": {
+           "title": "Pct",
+           "type": "number"
+          }
+         },
+         "required": [
+          "print",
+          "pct"
+         ],
+         "title": "PrintDetail",
+         "type": "object"
+        },
+        "title": "Print",
+        "type": "array"
+       },
+       "style_look": {
+        "items": {
+         "type": "string"
+        },
+        "title": "Style Look",
+        "type": "array"
+       },
+       "brand": {
+        "title": "Brand",
+        "type": "string"
+       },
+       "model": {
+        "title": "Model",
+        "type": "string"
+       },
+       "candidate_tags": {
+        "items": {
+         "maxItems": 2,
+         "minItems": 2,
+         "prefixItems": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "string"
+          }
+         ],
+         "type": "array"
+        },
+        "title": "Candidate Tags",
+        "type": "array"
+       },
+       "colour_hex": {
+        "items": {
+         "description": "Detailed representation of a dominant colour detected on the garment.\n\nOnly ``hex`` and ``pct`` are requested from the LLM. Any derived colour\nspace (``rgb``, ``cielab``) is computed downstream in an external flow.",
+         "properties": {
+          "hex": {
+           "title": "Hex",
+           "type": "string"
+          },
+          "pct": {
+           "title": "Pct",
+           "type": "number"
+          }
+         },
+         "required": [
+          "hex",
+          "pct"
+         ],
+         "title": "ColourHexDetail",
+         "type": "object"
+        },
+        "title": "Colour Hex",
+        "type": "array"
+       }
+      },
+      "required": [
+       "family",
+       "visible_pct",
+       "list_of_tags",
+       "material",
+       "print",
+       "style_look",
+       "brand",
+       "model",
+       "candidate_tags",
+       "colour_hex"
+      ],
+      "title": "Information",
+      "type": "object"
+     }
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "list_of_items"
+   ]
+  },
+  "input": "labelling/clips/<id>.mp4 (first 20 s), Gemini default fps and media resolution"
+ }
+}

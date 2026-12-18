@@ -1,0 +1,46 @@
+{
+ "video_id": "e63840ea16a544269efc491a29290bb7",
+ "post_id": "4001318796568816944",
+ "row_index": 37596,
+ "source": "https://static.inditex.com/assets/public/e638/40ea/16a544269efc/491a29290bb7/hypebeaststyle_4001318796568816944_2026-10-05T15_33_27_2.mp4",
+ "username": "hypebeaststyle",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 6.87,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:51:47",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Multiple protagonist walking the runway",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "Edge Case Fashion Walk",
+ "notes": ""
+}

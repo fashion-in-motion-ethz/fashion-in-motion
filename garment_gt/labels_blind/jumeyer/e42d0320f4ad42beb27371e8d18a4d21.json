@@ -1,0 +1,19 @@
+{
+ "clip_id": "e42d0320f4ad42beb27371e8d18a4d21",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:50:48",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "GLASSES",
+  "JEWELRY",
+  "PANTS",
+  "SNEAKERS",
+  "SWEATSHIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

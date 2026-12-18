@@ -1,0 +1,46 @@
+{
+ "video_id": "a1726c7954e0416d92000a6804b8bdc0",
+ "post_id": "3989690945003646523",
+ "row_index": 11395,
+ "source": "https://static.inditex.com/assets/public/a172/6c79/54e0416d9200/0a6804b8bdc0/numero_netherlands_3989690945003646523_2026-09-19T14_30_03_9.mp4",
+ "username": "numero_netherlands",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 14.23,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:26:05",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "man in white shirt and black shorts",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "It is clear that the protagonist is Federer but there are many people in the background who take up similar amount of space in the image",
+ "notes": "too many people in the background as clearly seen as the protagonist"
+}

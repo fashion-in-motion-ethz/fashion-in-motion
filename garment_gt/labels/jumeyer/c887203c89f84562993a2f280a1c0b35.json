@@ -1,0 +1,109 @@
+{
+ "clip_id": "c887203c89f84562993a2f280a1c0b35",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:08:51",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "DRESSES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "DRESSES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "DETAILS:OPEN BACK",
+     "DETAILS:RUCHED",
+     "FIT:FLARED",
+     "LENGTH:MINI",
+     "NECKLINE:HALTER",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:HALTER"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "open back design",
+      "The dress features a completely open back."
+     ],
+     [
+      "back bow detail",
+      "There is a large bow or draped fabric detail on the lower back."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6CA0DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:STUDS",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather blazer",
+      "The blazer is made of black leather."
+     ],
+     [
+      "studded lapels",
+      "The lapels of the blazer feature studded detailing."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

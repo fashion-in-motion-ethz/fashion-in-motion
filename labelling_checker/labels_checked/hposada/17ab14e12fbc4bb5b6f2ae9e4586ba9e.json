@@ -1,0 +1,54 @@
+{
+ "clip_id": "17ab14e12fbc4bb5b6f2ae9e4586ba9e",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:11:52",
+ "category": "SHOPPING_DISCOVERY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "multiple people clearly visible, only one protagonist",
+ "keyframes": [
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 48
+  },
+  {
+   "frame_number": 8,
+   "timestamp_s": 3.5,
+   "source_frame_index": 84
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 96
+  },
+  {
+   "frame_number": 14,
+   "timestamp_s": 6.5,
+   "source_frame_index": 156
+  },
+  {
+   "frame_number": 20,
+   "timestamp_s": 9.5,
+   "source_frame_index": 228
+  },
+  {
+   "frame_number": 29,
+   "timestamp_s": 14.0,
+   "source_frame_index": 336
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "woman trying dress",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:52:06",
+ "check_note": "",
+ "changed": [
+  "difficult"
+ ]
+}

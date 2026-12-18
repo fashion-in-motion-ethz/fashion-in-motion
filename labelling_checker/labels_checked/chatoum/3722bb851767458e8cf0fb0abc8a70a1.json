@@ -1,0 +1,27 @@
+{
+ "clip_id": "3722bb851767458e8cf0fb0abc8a70a1",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:48:38",
+ "category": "HAUL",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "tote bags are the subject",
+ "keyframes": [
+  {
+   "frame_number": 5,
+   "timestamp_s": 2.0,
+   "source_frame_index": 60
+  }
+ ],
+ "n_frames_available": 21,
+ "sampling_fps": 2,
+ "notes": "women revealing logo tote bags; could be PR gifts or a brand event",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:08:28",
+ "check_note": "",
+ "changed": []
+}

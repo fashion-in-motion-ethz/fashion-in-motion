@@ -1,0 +1,21 @@
+{
+ "clip_id": "b6e06b3150ea4ebb93242e9d7e32d153",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:40:36",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "brand-style promo with football costume; could be a fashion campaign",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:03:10",
+ "check_note": "",
+ "changed": []
+}

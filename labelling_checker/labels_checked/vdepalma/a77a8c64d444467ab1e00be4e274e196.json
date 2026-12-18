@@ -1,0 +1,23 @@
+{
+ "clip_id": "a77a8c64d444467ab1e00be4e274e196",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:43:30",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "no people but about fashion",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:31:29",
+ "check_note": "",
+ "changed": [
+  "category_unsure"
+ ]
+}

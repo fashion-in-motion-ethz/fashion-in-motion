@@ -1,0 +1,67 @@
+{
+ "video_id": "fd4a82123d654e86aba4a2b7156b9b6c",
+ "post_id": "3971010513090158368",
+ "row_index": 80069,
+ "source": "https://static.inditex.com/assets/public/fd4a/8212/3d654e86aba4/a2b7156b9b6c/narrinanatasha_3971010513090158368_2026-08-24T19_56_03_3.mp4",
+ "username": "narrinanatasha",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 13.9,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:28:23",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 2,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in read dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "woman in brwon top",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

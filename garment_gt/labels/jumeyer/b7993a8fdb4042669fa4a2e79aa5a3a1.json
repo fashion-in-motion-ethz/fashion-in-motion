@@ -1,0 +1,238 @@
+{
+ "clip_id": "b7993a8fdb4042669fa4a2e79aa5a3a1",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:56:03",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "BLAZERS",
+  "HEAD ACCESSORIES",
+  "JEANS",
+  "PANTS",
+  "T-SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "BLAZERS",
+   "HEAD ACCESSORIES",
+   "JEANS",
+   "PANTS",
+   "T-SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT",
+     "TYPE:RINGER"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LETTER",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "graphic text",
+      "The t-shirt features text printed on the front."
+     ],
+     [
+      "contrast trim",
+      "The collar and sleeve hems have a contrasting white trim."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C82323",
+      "pct": 90.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "FIT:STRAIGHT",
+     "RISE:MID"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front pockets",
+      "The jeans have standard front pockets."
+     ],
+     [
+      "belt loops",
+      "The waistband features belt loops."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6A8CAF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold buckle",
+      "The belt fastens with a gold-tone metal buckle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG LINE",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MASCULINE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chest pocket detail",
+      "There is a dark detail or pocket square in the chest pocket."
+     ],
+     [
+      "structured shoulders",
+      "The blazer has structured, slightly padded shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D5C4A1",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "baggy fit",
+      "The pants have a very loose and baggy silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B22222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:BUCKET HAT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front logo",
+      "There is a small logo embroidered on the front of the hat."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A24",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

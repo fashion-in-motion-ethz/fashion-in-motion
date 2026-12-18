@@ -1,0 +1,375 @@
+{
+ "clip_id": "39697a5c997340359c7e3dbfc1fb26c9",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:38:58",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "DRESSES",
+  "HEELS",
+  "JACKETS",
+  "JEANS",
+  "OTHER ACCESSORIES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "DRESSES",
+   "HEELS",
+   "JACKETS",
+   "JEANS",
+   "OTHER ACCESSORIES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:TAILORED",
+     "LENGTH:MINI",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:BLAZER DRESS"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "plaid pattern",
+      "The blazer dress features a subtle plaid pattern"
+     ],
+     [
+      "double breasted",
+      "The dress has a double breasted button closure"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#808080",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SHAPE:MEDIUM",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "CROCODILE",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "crocodile embossed",
+      "The bag has a crocodile embossed texture"
+     ],
+     [
+      "structured shape",
+      "The clutch has a structured, elongated shape"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#800020",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:HOSIERY"
+    ],
+    "material": [
+     {
+      "material": "POLYAMIDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer",
+      "The tights are sheer"
+     ],
+     [
+      "black tights",
+      "The person is wearing black sheer tights"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "HEEL HEIGHT:HIGH",
+     "HEEL TYPE:STILETTO",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "classic pumps",
+      "The shoes are classic pointed-toe pumps"
+     ],
+     [
+      "stiletto heel",
+      "The pumps feature a thin stiletto heel"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:SIDE POCKETS",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG",
+     "TYPE:CARDIGAN"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "PREPPY"
+    ],
+    "brand": "Chanel",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrast trim",
+      "The cardigan has black contrast trim along the edges"
+     ],
+     [
+      "logo pockets",
+      "The front pockets feature a prominent logo"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#808080",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DENIM WASH:LIGHT WASH",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "faded wash",
+      "The jeans have a faded wash down the front of the legs"
+     ],
+     [
+      "relaxed fit",
+      "The jeans have a relaxed, slightly wide-leg fit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#ADD8E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:MINI",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The bag has a shiny metallic finish"
+     ],
+     [
+      "mini size",
+      "The bag is a very small, mini size"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:SLINGBACK STRAP",
+     "DETAILS:TOE CAP",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:BLOCK",
+     "TOE SHAPE:ALMOND",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL",
+     "PREPPY"
+    ],
+    "brand": "Chanel",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cap toe",
+      "The shoes feature a contrasting black cap toe"
+     ],
+     [
+      "slingback",
+      "The shoes have a slingback strap around the heel"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 70.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 30.0
+     }
+    ]
+   }
+  ]
+ }
+}

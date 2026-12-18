@@ -1,0 +1,67 @@
+{
+ "video_id": "1365d7d3b64440f8841f72c99f1ce871",
+ "post_id": "3991971008277156956",
+ "row_index": 12156,
+ "source": "https://static.inditex.com/assets/public/1365/d7d3/b64440f8841f/72c99f1ce871/hypebeast_3991971008277156956_2026-09-22T18_00_10_0.mp4",
+ "username": "hypebeast",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:32:55",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 2,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "male protagonist",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "woman in blue",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

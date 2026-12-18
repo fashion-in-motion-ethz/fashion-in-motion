@@ -1,0 +1,67 @@
+{
+ "video_id": "c0055dd1426041ceb454f25232d4749c",
+ "post_id": "3968050831213900973",
+ "row_index": 67399,
+ "source": "https://static.inditex.com/assets/public/c005/5dd1/426041ceb454/f25232d4749c/keke_3968050831213900973_2026-08-20T18_03_23_0.mp4",
+ "username": "keke",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.09,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:28:17",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 2,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in white dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "there are people in the background but their garments are not clearly seen"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-04_dev_prompt-fixes",
+ "split": "dev",
+ "created_utc": "2026-12-04T19:37:42.103+00:00",
+ "note": "Prompt fixes written from the 31 dev errors of the v5 baseline: official text + fixes 1-2 and 1-5, two-step by subject; 6 questions in one call",
+ "conclusion": "Control (official text, inside the call) 0.69, same as D alone. Official + fixes 1-2: 0.81 (fixed 15, broke 3). Official + fixes 1-5 (F2): 0.87 (fixed 21, broke 3; NOT_FASHION recall 0.52 -> 0.84; 2 fashion clips rejected). Two-step by subject with the fixed type question (F4): 0.88 (fixed 23, broke 4; NOT_FASHION recall 0.88). Second step only on close calls (F5): 0.79, it cannot reach the 12 confident mistakes. Confidence >= 0.8: F4 68/68 correct, F2 66/69. Rules were written from these dev clips: optimistic, confirm on test. Scored by bench/prompt_fixes.py (prompt_fixes_*.csv)",
+ "created_by_git": {
+  "commit": "b86d19b155be40d78b0e4cbbb2ef958565f46c4f",
+  "dirty": false
+ },
+ "commands": [
+  {
+   "utc": "2026-12-04T19:37:42.108+00:00",
+   "argv": "python -m bench.run score --exp prompt-fixes --split dev --note Prompt fixes written from the 31 dev errors of the v5 baseline: official text + fixes 1-2 and 1-5, two-step by subject; 6 questions in one call --config DF --runs 1",
+   "git": "b86d19b",
+   "configs": [
+    "gemini_decision_fixes"
+   ],
+   "clips": 100,
+   "clips_sha256": "e0ac494b7eaa61715de542d1d84582f00e6663e093652a5a25b4cd271b87d6a6"
+  }
+ ]
+}

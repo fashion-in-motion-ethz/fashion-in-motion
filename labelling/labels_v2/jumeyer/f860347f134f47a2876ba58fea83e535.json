@@ -1,0 +1,23 @@
+{
+ "clip_id": "f860347f134f47a2876ba58fea83e535",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:06",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  }
+ ],
+ "n_frames_available": 9,
+ "sampling_fps": 2,
+ "notes": "woman in photoshoot, not clear is falls into a category, no comments"
+}

@@ -1,0 +1,165 @@
+{
+ "clip_id": "314dd0b7c4d54a729dd9091690ff0acc",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:34:35",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "BOOTS & ANKLE BOOTS",
+  "PANTS",
+  "SCARVES & WRAPS"
+ ],
+ "unsure": false,
+ "notes": "one the of the blazer is unclear if it should be considered",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "BOOTS & ANKLE BOOTS",
+   "PANTS",
+   "SCARVES & WRAPS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SUIT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MASCULINE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#6E7378",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MASCULINE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#6E7378",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BOOTS & ANKLE BOOTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:TIE-UP",
+     "HEEL HEIGHT:FLAT",
+     "SHAFT SHAPE:MID-CALF",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:BIKER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MASCULINE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace-up",
+      "The boots feature a lace-up closure"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A1826",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 20,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:DOUBLE-BREASTED",
+     "FIT:TAILORED",
+     "TYPE:DOUBLE-BREASTED"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "Giorgio Armani",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pinstripe",
+      "The blazer features a pinstripe pattern"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6E7378",
+      "pct": 95.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 5.0
+     }
+    ]
+   }
+  ]
+ }
+}

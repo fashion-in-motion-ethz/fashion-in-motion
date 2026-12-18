@@ -1,0 +1,46 @@
+{
+ "video_id": "cb39bbd463bf46f7b97f99365c5ad98e",
+ "post_id": "3996321381188102869",
+ "row_index": 4207,
+ "source": "https://static.inditex.com/assets/public/cb39/bbd4/63bf46f7b97f/99365c5ad98e/10magazine_3996321381188102869_2026-09-28T18_05_15_0.mp4",
+ "username": "10magazine",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 4.37,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:34:35",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in black dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

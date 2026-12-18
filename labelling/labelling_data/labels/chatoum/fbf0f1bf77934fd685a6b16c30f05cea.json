@@ -1,0 +1,46 @@
+{
+ "video_id": "fbf0f1bf77934fd685a6b16c30f05cea",
+ "post_id": "4001017441915390474",
+ "row_index": 36255,
+ "source": "https://static.inditex.com/assets/public/fbf0/f1bf/77934fd685a6/b16c30f05cea/voguejapan_4001017441915390474_2026-10-05T07_00_27_0.mp4",
+ "username": "voguejapan",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.08,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:36:34",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "vogue product shoot",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "protagonist is clearly visiable and it could be useful"
+}

@@ -1,0 +1,28 @@
+{
+ "clip_id": "ee251a3aabe54837ad140ca284b98a1d",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:56",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": true,
+ "difficult_reason": "photoshoot, runway",
+ "keyframes": [
+  {
+   "frame_number": 28,
+   "timestamp_s": 13.5,
+   "source_frame_index": 405
+  },
+  {
+   "frame_number": 40,
+   "timestamp_s": 19.5,
+   "source_frame_index": 585
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "photoshoot, no comments"
+}

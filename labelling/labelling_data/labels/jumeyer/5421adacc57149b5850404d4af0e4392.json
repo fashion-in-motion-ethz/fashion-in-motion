@@ -1,0 +1,88 @@
+{
+ "video_id": "5421adacc57149b5850404d4af0e4392",
+ "post_id": "3967022641675887823",
+ "row_index": 3278,
+ "source": "https://static.inditex.com/assets/public/5421/adac/c57149b58504/04d4af0e4392/vogueindia_3967022641675887823_2026-08-19T07_54_23_0.mp4",
+ "username": "vogueindia",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:19:36",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 3,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman sitting down, denim jacket",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "woma in pink shirt",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 3,
+   "description": "woman in black shirt, golden pants",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "Multiple clothes are shown in the video but clothes are not worn by the protagonists"
+}

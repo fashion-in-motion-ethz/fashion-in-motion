@@ -1,0 +1,29 @@
+{
+ "clip_id": "fd4a82123d654e86aba4a2b7156b9b6c",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-19T13:12:40",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  }
+ ],
+ "n_frames_available": 28,
+ "sampling_fps": 2,
+ "notes": "protagonists  taking photos",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:15:01",
+ "check_note": "looked more a first person shot than someone reacting at it",
+ "changed": [
+  "category"
+ ]
+}

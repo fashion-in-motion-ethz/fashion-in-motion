@@ -1,0 +1,46 @@
+{
+ "video_id": "f463782dc6d54b1f99f6b9f6a3a53fd3",
+ "post_id": "3988894438469424642",
+ "row_index": 12676,
+ "source": "https://static.inditex.com/assets/public/f463/782d/c6d54b1f99f6/b9f6a3a53fd3/voguespain_3988894438469424642_2026-09-18T12_08_13_4.mp4",
+ "username": "voguespain",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 1.6,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:35:34",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "garments not clear",
+ "notes": ""
+}

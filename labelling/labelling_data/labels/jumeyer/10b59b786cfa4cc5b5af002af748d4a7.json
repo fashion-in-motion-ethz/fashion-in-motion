@@ -1,0 +1,24 @@
+{
+ "video_id": "10b59b786cfa4cc5b5af002af748d4a7",
+ "post_id": "3972779764495738629",
+ "row_index": 27224,
+ "source": "https://static.inditex.com/assets/public/10b5/9b78/6cfa4cc5b5af/002af748d4a7/eyesmag_3972779764495738629_2026-08-27T06_31_15_15.mp4",
+ "username": "eyesmag",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 1.37,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:29:43",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

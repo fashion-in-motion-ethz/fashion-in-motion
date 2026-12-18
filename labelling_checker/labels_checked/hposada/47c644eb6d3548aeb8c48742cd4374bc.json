@@ -1,0 +1,36 @@
+{
+ "clip_id": "47c644eb6d3548aeb8c48742cd4374bc",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:30:45",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  },
+  {
+   "frame_number": 18,
+   "timestamp_s": 8.5,
+   "source_frame_index": 255
+  }
+ ],
+ "n_frames_available": 20,
+ "sampling_fps": 2,
+ "notes": "man in photoshoot",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T17:58:41",
+ "check_note": "actor in photoshoot",
+ "changed": [
+  "category",
+  "difficult",
+  "keyframes"
+ ]
+}

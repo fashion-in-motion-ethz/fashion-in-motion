@@ -1,0 +1,46 @@
+{
+ "video_id": "eb5fe282fc42442ab35c149a6c77755d",
+ "post_id": "3994159377732625429",
+ "row_index": 48981,
+ "source": "https://static.inditex.com/assets/public/eb5f/e282/fc42442ab35c/149a6c77755d/romeestrijd_3994159377732625429_2026-09-25T18_28_43_2.mp4",
+ "username": "romeestrijd",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 9.0,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:54:40",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Woman with black shirt and shorts with",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

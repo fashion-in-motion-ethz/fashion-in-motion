@@ -1,0 +1,11 @@
+{
+ "alias": "E14",
+ "approach": "D's question, NOT_FASHION if P >= 0.3 (jcm)",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "video_type"
+ ],
+ "production_question_tokens": 713,
+ "escalation": null
+}

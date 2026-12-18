@@ -1,0 +1,186 @@
+{
+ "clip_id": "fbf8e4e30a2c42549e86410c2deb3195",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:18:14",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "HEELS",
+  "JACKETS",
+  "JEANS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "HEELS",
+   "JACKETS",
+   "JEANS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 90.0
+     },
+     {
+      "material": "SHEARLING",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "shearling collar",
+      "The jacket features a shearling collar."
+     ],
+     [
+      "denim jacket",
+      "The item is a classic denim jacket."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1C2841",
+      "pct": 90.0
+     },
+     {
+      "hex": "#E8E3D9",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DENIM WASH:DARK WASH",
+     "DETAILS:BUTTONS",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "RISE:LOW"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "low rise",
+      "The jeans sit low on the waist."
+     ],
+     [
+      "dark denim",
+      "The jeans are made of dark wash denim."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1C2841",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "SHAPE:MEDIUM",
+     "SHAPE:STRUCTURED",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "brown leather",
+      "The bag is made of brown leather."
+     ],
+     [
+      "rectangular shape",
+      "The bag has a rectangular shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3028",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "TOE SHAPE:POINTED"
+    ],
+    "material": [
+     {
+      "material": "PATENT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pointed toe",
+      "The shoes feature a pointed toe."
+     ],
+     [
+      "patent finish",
+      "The shoes have a shiny patent finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

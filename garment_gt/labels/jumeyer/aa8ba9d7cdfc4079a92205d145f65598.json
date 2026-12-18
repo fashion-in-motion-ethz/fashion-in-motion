@@ -1,0 +1,62 @@
+{
+ "clip_id": "aa8ba9d7cdfc4079a92205d145f65598",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:50:56",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS"
+  ],
+  "items": [
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUCKLE",
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:SHOULDER STRAP",
+     "DETAILS:STUDS",
+     "SHAPE:MEDIUM",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "Fendi",
+    "model": "Baguette",
+    "candidate_tags": [
+     [
+      "textured finish",
+      "The bag has a textured leather finish."
+     ],
+     [
+      "silver hardware",
+      "The bag features silver-toned hardware."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "clip_id": "91ed0f877af14983921082d303dac52d",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "new",
+ "round": "",
+ "labeled_at": "2026-11-30T16:31:28",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "runway, too many people, bad lighting",
+ "keyframes": [
+  {
+   "frame_number": 13,
+   "timestamp_s": 6.0,
+   "source_frame_index": 180
+  },
+  {
+   "frame_number": 17,
+   "timestamp_s": 8.0,
+   "source_frame_index": 240
+  },
+  {
+   "frame_number": 23,
+   "timestamp_s": 11.0,
+   "source_frame_index": 330
+  },
+  {
+   "frame_number": 24,
+   "timestamp_s": 11.5,
+   "source_frame_index": 345
+  },
+  {
+   "frame_number": 27,
+   "timestamp_s": 13.0,
+   "source_frame_index": 390
+  }
+ ],
+ "n_frames_available": 37,
+ "sampling_fps": 2,
+ "notes": ""
+}

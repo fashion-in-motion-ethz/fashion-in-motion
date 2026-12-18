@@ -1,0 +1,21 @@
+{
+ "clip_id": "dd8037ac71f04fc0b1931b78df92f410",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:44:04",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "home and cooking lifestyle",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:06:05",
+ "check_note": "",
+ "changed": []
+}

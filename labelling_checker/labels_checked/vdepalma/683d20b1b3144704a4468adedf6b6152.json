@@ -1,0 +1,23 @@
+{
+ "clip_id": "683d20b1b3144704a4468adedf6b6152",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:26:29",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "advertising for clothing company only possible to infer knowing she's an actress and showing the brand once",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:49:12",
+ "check_note": "",
+ "changed": [
+  "category_unsure"
+ ]
+}

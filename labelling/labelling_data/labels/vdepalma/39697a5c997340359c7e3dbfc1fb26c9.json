@@ -1,0 +1,46 @@
+{
+ "video_id": "39697a5c997340359c7e3dbfc1fb26c9",
+ "post_id": "4001414620562706021",
+ "row_index": 36155,
+ "source": "https://static.inditex.com/assets/public/3969/7a5c/997340359c7e/3dbfc1fb26c9/voguefrance_4001414620562706021_2026-10-05T18_46_19_0.mp4",
+ "username": "voguefrance",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 11.67,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:59:31",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Woman walking with black hils, grey dress and red leather purse",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

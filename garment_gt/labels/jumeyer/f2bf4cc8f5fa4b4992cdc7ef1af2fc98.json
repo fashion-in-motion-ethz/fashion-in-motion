@@ -1,0 +1,100 @@
+{
+ "clip_id": "f2bf4cc8f5fa4b4992cdc7ef1af2fc98",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:05:13",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "HAUL",
+ "families": [
+  "JEANS",
+  "T-SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JEANS",
+   "T-SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tucked in styling",
+      "The t-shirt is worn tucked into the waistband of the jeans."
+     ],
+     [
+      "opaque fabric",
+      "The white fabric of the t-shirt appears to be fully opaque."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:ANKLE-LENGTH",
+     "RISE:HIGH WAIST",
+     "TYPE:SKINNY"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC",
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "faded wash",
+      "The denim fabric has a slightly faded appearance, particularly on the thighs."
+     ],
+     [
+      "visible price tag",
+      "There is a price tag still attached to the front belt loop area."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5A7794",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

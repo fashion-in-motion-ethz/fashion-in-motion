@@ -1,0 +1,46 @@
+{
+ "video_id": "bdee56e2a22f4adaa5f764bf5a6f0d85",
+ "post_id": "4000476019877011039",
+ "row_index": 85048,
+ "source": "https://static.inditex.com/assets/public/bdee/56e2/a22f4adaa5f7/64bf5a6f0d85/voguethailand_4000476019877011039_2026-10-04T11_39_37_0.mp4",
+ "username": "voguethailand",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 18.23,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:26:52",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman",
+   "visible": {
+    "head": true,
+    "upper_body": false,
+    "arms": false,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "vogue product shots",
+ "notes": ""
+}

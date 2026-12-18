@@ -1,0 +1,17 @@
+{
+ "clip_id": "40b3dad795b241f38716c26ffd00c446",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:57:53",
+ "blind": true,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "GLASSES",
+  "SCARVES & WRAPS",
+  "SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": null
+}

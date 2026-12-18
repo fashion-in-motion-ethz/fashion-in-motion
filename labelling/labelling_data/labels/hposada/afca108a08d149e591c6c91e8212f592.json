@@ -1,0 +1,46 @@
+{
+ "video_id": "afca108a08d149e591c6c91e8212f592",
+ "post_id": "3986228598550875896",
+ "row_index": 30055,
+ "source": "https://static.inditex.com/assets/public/afca/108a/08d149e591c6/c91e8212f592/bellastovey_3986228598550875896_2026-09-14T19_53_50_0.mp4",
+ "username": "bellastovey",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 8.9,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:17:47",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman protagonist",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

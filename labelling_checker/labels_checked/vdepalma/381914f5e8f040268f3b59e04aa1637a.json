@@ -1,0 +1,21 @@
+{
+ "clip_id": "381914f5e8f040268f3b59e04aa1637a",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T16:15:17",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "makeup",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:40:59",
+ "check_note": "",
+ "changed": []
+}

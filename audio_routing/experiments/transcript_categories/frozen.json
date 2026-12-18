@@ -1,0 +1,60 @@
+{
+ "sha256": "7075a913f768539ebd2228183a097665039323a5adcfad1201b62774a61b52a8",
+ "frozen_at_utc": "2026-11-23T18:07:13+00:00",
+ "git": {
+  "commit": "e1d7285 (classify_transcripts.py as committed)",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.6.1"
+ },
+ "frozen": {
+  "model": "gemini-3.8-flash",
+  "endpoint": "Vertex AI, project itx-ethcolab-dev, location global",
+  "prompt_template": "You classify short Instagram fashion videos by their MAIN INTENT, using only what is said in the video\n(an automatic speech transcript, possibly in another language, possibly with errors). You do not see the video.\n\nCategories:\n- HAUL: what have I bought / received? (haul, unboxing, PR haul, try-on haul)\n- SHOPPING_DISCOVERY: what can I find / buy? (come shopping with me, new in store, store walkthrough, new arrivals)\n- OUTFIT_STYLING: what should I wear / how to style it? (outfit of the day, fit check, get ready with me about clothes, ways to style an item)\n- FASHION_COMMENTARY: what do I think / know about fashion? (comments on looks, runway shows, celebrity looks, trends, reviews, fashion news, interviews about fashion)\n- NOT_FASHION: fashion is not really the subject (storytime, dance, comedy, travel, podcasts, lifestyle)\n- CANNOT_TELL: the transcript is not enough to decide.\n\nTranscript:\n\"\"\"{text}\"\"\"\n",
+  "response_schema": {
+   "properties": {
+    "summary": {
+     "description": "what the speech is about, in English, 1-2 sentences",
+     "type": "STRING"
+    },
+    "category": {
+     "enum": [
+      "NOT_FASHION",
+      "FASHION_COMMENTARY",
+      "OUTFIT_STYLING",
+      "SHOPPING_DISCOVERY",
+      "HAUL",
+      "CANNOT_TELL"
+     ],
+     "type": "STRING"
+    },
+    "confidence": {
+     "description": "0 to 1",
+     "type": "NUMBER"
+    },
+    "reason": {
+     "description": "why this category and not a close one, one sentence",
+     "type": "STRING"
+    }
+   },
+   "property_ordering": [
+    "summary",
+    "category",
+    "confidence",
+    "reason"
+   ],
+   "required": [
+    "summary",
+    "category",
+    "confidence",
+    "reason"
+   ],
+   "type": "OBJECT"
+  },
+  "temperature": 0,
+  "response_mime_type": "application/json",
+  "thinking": "model default",
+  "input": "Whisper large-v3-turbo transcript text only (audio_routing/out/transcripts_large-v3-turbo.jsonl)"
+ }
+}

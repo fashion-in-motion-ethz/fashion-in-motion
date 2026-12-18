@@ -1,0 +1,468 @@
+{
+ "clip_id": "0fa0dd08d629419c8c9ef1492353a221",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:25:40",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BLAZERS",
+  "BRAS",
+  "DRESSES",
+  "JACKETS",
+  "JUMPSUITS",
+  "PANTS",
+  "SHORTS & BERMUDAS",
+  "TOPS",
+  "TRENCHES"
+ ],
+ "unsure": true,
+ "notes": "runway: too many outfits, not every outfit was extracted by model",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "BRAS",
+   "DRESSES",
+   "JACKETS",
+   "JUMPSUITS",
+   "PANTS",
+   "SHORTS & BERMUDAS",
+   "TOPS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:HIGH LOW",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:CAP",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "TULLE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The dress is made of a sheer fabric"
+     ],
+     [
+      "voluminous skirt",
+      "The skirt of the dress is voluminous"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4B895",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 50.0
+     },
+     {
+      "material": "LACE",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace neckline",
+      "The top has lace detailing at the neckline"
+     ],
+     [
+      "heavy fringe",
+      "The top is covered in heavy fringe"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SHORTS & BERMUDAS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:BERMUDA",
+     "TYPE:BERMUDA"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "knee length",
+      "The shorts reach the knee"
+     ],
+     [
+      "tailored fit",
+      "The shorts have a tailored fit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "peplum hem",
+      "The jacket has a ruffled peplum hem"
+     ],
+     [
+      "tie belt",
+      "The jacket is cinched with a tie belt"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#654321",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "deep v-neck",
+      "The blazer has a deep v-neckline"
+     ],
+     [
+      "tailored fit",
+      "The blazer has a tailored fit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide leg fit",
+      "The trousers have a wide leg fit"
+     ],
+     [
+      "tailored trousers",
+      "The trousers are tailored"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JUMPSUITS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "FIT:SLIM FIT",
+     "LENGTH OF LEG:MAXI",
+     "NECKLINE:HALTER",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral appliques",
+      "The jumpsuit is decorated with floral appliques"
+     ],
+     [
+      "form-fitting",
+      "The jumpsuit is form-fitting"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF6600",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "TULLE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The dress is made of a sheer fabric"
+     ],
+     [
+      "floral appliques",
+      "The dress is decorated with floral appliques"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BRAS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "FIT:MINIMAL COVERAGE",
+     "TYPE:BRALETTE"
+    ],
+    "material": [
+     {
+      "material": "METALLIC",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "crystal embellishments",
+      "The bra is embellished with crystals"
+     ],
+     [
+      "metallic structure",
+      "The bra has a metallic structure"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "TYPE:STRAIGHT"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "straight leg",
+      "The trousers have a straight leg fit"
+     ],
+     [
+      "tailored fit",
+      "The trousers are tailored"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TRENCHES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:TAILORED",
+     "LENGTH:LONG",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather material",
+      "The trench coat is made of leather"
+     ],
+     [
+      "tie belt",
+      "The trench coat is cinched with a tie belt"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

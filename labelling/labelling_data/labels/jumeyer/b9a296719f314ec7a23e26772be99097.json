@@ -1,0 +1,67 @@
+{
+ "video_id": "b9a296719f314ec7a23e26772be99097",
+ "post_id": "3960789427161054607",
+ "row_index": 86343,
+ "source": "https://static.inditex.com/assets/public/b9a2/9671/9f314ec7a23e/26772be99097/lotta_lavanti_3960789427161054607_2026-08-10T17_28_35_5.mp4",
+ "username": "lotta_lavanti",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 7.47,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:32:14",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 2,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in black dress and silver necklace",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "blond woman in white top",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": false,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "There are too many people in the video, the protagonists are mostly blocked by other people",
+ "notes": "hard to teel which is the protagonist, most garments are not visible enough"
+}

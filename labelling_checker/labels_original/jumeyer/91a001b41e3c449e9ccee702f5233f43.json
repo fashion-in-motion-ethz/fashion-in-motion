@@ -1,0 +1,17 @@
+{
+ "clip_id": "91a001b41e3c449e9ccee702f5233f43",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:49",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "no people only jewelry",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "multiple accessories shown in some type of Chanel museum"
+}

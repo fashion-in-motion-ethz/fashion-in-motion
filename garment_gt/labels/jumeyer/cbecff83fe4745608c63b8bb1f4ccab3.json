@@ -1,0 +1,212 @@
+{
+ "clip_id": "cbecff83fe4745608c63b8bb1f4ccab3",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:09:57",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "SANDALS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "SANDALS"
+  ],
+  "items": [
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "DETAILS:TOE POST",
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:WEDGE",
+     "TOE SHAPE:SQUARE",
+     "TYPE:MULE",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Balenciaga",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wedge heel",
+      "The sandals feature a wedge heel design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF69B4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "DETAILS:TOE POST",
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:WEDGE",
+     "TOE SHAPE:SQUARE",
+     "TYPE:MULE",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Balenciaga",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wedge heel",
+      "The sandals feature a wedge heel design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "DETAILS:TOE POST",
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:WEDGE",
+     "TOE SHAPE:SQUARE",
+     "TYPE:MULE",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Balenciaga",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wedge heel",
+      "The sandals feature a wedge heel design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5D3B3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "DETAILS:TOE POST",
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:WEDGE",
+     "TOE SHAPE:SQUARE",
+     "TYPE:MULE",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Balenciaga",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wedge heel",
+      "The sandals feature a wedge heel design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF8C00",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "DETAILS:TOE POST",
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:WEDGE",
+     "TOE SHAPE:SQUARE",
+     "TYPE:MULE",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Balenciaga",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wedge heel",
+      "The sandals feature a wedge heel design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8A2BE2",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

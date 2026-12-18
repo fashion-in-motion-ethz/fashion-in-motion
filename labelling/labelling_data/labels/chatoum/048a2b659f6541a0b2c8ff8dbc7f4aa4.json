@@ -1,0 +1,24 @@
+{
+ "video_id": "048a2b659f6541a0b2c8ff8dbc7f4aa4",
+ "post_id": "3974524840921632042",
+ "row_index": 53743,
+ "source": "https://static.inditex.com/assets/public/048a/2b65/9f6541a0b2c8/ff8dbc7f4aa4/chaaemonie_3974524840921632042_2026-08-29T16_18_24_9.mp4",
+ "username": "chaaemonie",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 3.62,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:35:32",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

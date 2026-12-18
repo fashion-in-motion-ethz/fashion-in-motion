@@ -1,0 +1,46 @@
+{
+ "video_id": "43a7bba6683044ef9219acc302c2d501",
+ "post_id": "3976717664382366142",
+ "row_index": 56554,
+ "source": "https://static.inditex.com/assets/public/43a7/bba6/683044ef9219/acc302c2d501/pixielott_3976717664382366142_2026-09-01T16_55_09_2.mp4",
+ "username": "pixielott",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 7.73,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:24:34",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "multipel people in the video, fans prob not to be considered protagonists",
+ "notes": "upper body from the side though"
+}

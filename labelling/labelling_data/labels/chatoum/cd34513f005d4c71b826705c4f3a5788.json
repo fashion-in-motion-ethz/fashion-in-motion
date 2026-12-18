@@ -1,0 +1,46 @@
+{
+ "video_id": "cd34513f005d4c71b826705c4f3a5788",
+ "post_id": "3997763418135788826",
+ "row_index": 7331,
+ "source": "https://static.inditex.com/assets/public/cd34/513f/005d4c71b826/705c4f3a5788/bazaarfrance_3997763418135788826_2026-09-30T17_49_18_8.mp4",
+ "username": "bazaarfrance",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 7.87,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:32:03",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "model walking",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

@@ -1,0 +1,338 @@
+{
+ "clip_id": "b5eda5c0a196441e97d003e829ee3279",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:54:48",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BELTS",
+  "DRESSES",
+  "OTHER ACCESSORIES",
+  "PANTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "DRESSES",
+   "OTHER ACCESSORIES",
+   "PANTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:SHORT"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace trim",
+      "The top features black lace trim along the neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E3DAC9",
+      "pct": 80.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "DETAILS:TIE-FRONT"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#6A0DAD",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:WIDE LEG",
+     "LENGTH:LONG",
+     "DETAILS:TIE-UP"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#E8E8E8",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:UMBRELLA"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "paper parasol",
+      "The accessory is a traditional-style paper parasol."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#EEDD82",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "LENGTH:MINI",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG",
+     "TYPE:SLIP",
+     "DETAILS:RUFFLES"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrast sleeves",
+      "The dress features contrasting purple patterned sleeves."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 70.0
+     },
+     {
+      "hex": "#9370DB",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "NECKLINE:V-NECK",
+     "SLEEVES:LONG",
+     "DETAILS:FRINGE"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tunic length",
+      "The top is long, resembling a tunic silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5F9EA0",
+      "pct": 70.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:WIDE LEG",
+     "LENGTH:LONG"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The pants are made of a sheer, textured lace material."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "layered look",
+      "The skirt is styled layered over a pair of trousers."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#708090",
+      "pct": 50.0
+     },
+     {
+      "hex": "#87CEEB",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "crinkled texture",
+      "The fabric of the pants appears to have a crinkled texture."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7FFF00",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

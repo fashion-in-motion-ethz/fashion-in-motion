@@ -1,0 +1,46 @@
+{
+ "video_id": "22439b31e83a4c199e27af9c2be1eb5f",
+ "post_id": "3963645086894229488",
+ "row_index": 851,
+ "source": "https://static.inditex.com/assets/public/2243/9b31/e83a4c199e27/af9c2be1eb5f/cosmopolitan_3963645086894229488_2026-08-14T18_02_14_0.mp4",
+ "username": "cosmopolitan",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:22:35",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

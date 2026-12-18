@@ -1,0 +1,395 @@
+{
+ "clip_id": "a99a8037e35e4647b7268f5f1d154318",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:17:05",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "BLAZERS",
+  "COATS",
+  "GLASSES",
+  "JACKETS",
+  "OTHER ACCESSORIES",
+  "SHIRTS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BLAZERS",
+   "COATS",
+   "GLASSES",
+   "JACKETS",
+   "OTHER ACCESSORIES",
+   "SHIRTS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 85,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 90.0
+     },
+     {
+      "material": "RESIN",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "LOEWE",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "rigid gradient collar",
+      "The jacket features a rigid, glossy collar with a red to yellow gradient."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#222222",
+      "pct": 80.0
+     },
+     {
+      "hex": "#DD1111",
+      "pct": 10.0
+     },
+     {
+      "hex": "#DDDD11",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "WOOL",
+      "pct": 90.0
+     },
+     {
+      "material": "RESIN",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "rigid blue collar",
+      "The coat features a rigid, glossy blue collar."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#222222",
+      "pct": 90.0
+     },
+     {
+      "hex": "#1111DD",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FRAME STYLE:OVAL",
+     "LENS COLOR:BLUE",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#1111DD",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "OTHER ACCESSORIES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:TIE"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#222222",
+      "pct": 70.0
+     },
+     {
+      "hex": "#DDAA11",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "COLLAR TYPE:POINTED",
+     "DETAILS:BUTTONS",
+     "NECKLINE:COLLARED"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#222222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:UTILITY POCKETS",
+     "DETAILS:ZIP FRONT",
+     "FIT:OVERSIZED",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG",
+     "TYPE:WIND BREAKER"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "LOEWE",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "drawstring details",
+      "The jacket has drawstrings at the waist and pockets."
+     ],
+     [
+      "velcro patch",
+      "The jacket has a velcro patch on the sleeve."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1111DD",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:UTILITY POCKETS",
+     "DETAILS:ZIP FRONT",
+     "FIT:OVERSIZED",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG",
+     "TYPE:BOMBER"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "LOEWE",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ribbed hem",
+      "The jacket features a ribbed hem."
+     ],
+     [
+      "chest loops",
+      "The jacket features small loops on the chest area."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#DDCBBA",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "NECKLINE:TURTLENECK"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "LOEWE",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#EEEE88",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:SIDE POCKETS",
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:BOMBER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "LOEWE",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ribbed hem",
+      "The jacket has a ribbed hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#332222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:SIDE POCKETS",
+     "FIT:REGULAR",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "SOPHISTICATED"
+    ],
+    "brand": "LOEWE",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "patch pockets",
+      "The blazer features large patch pockets on the front."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#BB8855",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

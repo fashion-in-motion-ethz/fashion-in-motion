@@ -1,0 +1,5 @@
+group,candidate,clips,failed,taxonomy_f1,f1_lo,f1_hi,precision,recall,grouped_f1,recall_clothing,recall_footwear,recall_accessories,n_clothing,n_footwear,n_accessories,families_per_video,gt_families_per_video,extra_on_empty_gt_clips,empty_gt_clips,usd_per_10s_intro,usd_per_10s_list,usd_per_10s_nocache,api_s_per_10s,no_call_clips,usd_per_hour_intro,what
+new,V,139,0,0.744,0.7,0.789,0.919,0.631,0.78,0.678,0.427,0.632,385,89,174,3.2,4.66,1,9,0.01409,0.02818,0.0182,19.64,0,5.07,"whole 20 s clip, Gemini default 1 frame/s + audio"
+new,P4,139,0,0.665,0.618,0.712,0.868,0.515,0.7,0.512,0.506,0.529,385,89,174,2.77,4.66,1,9,0.01466,0.02932,0.01845,19.19,2,5.28,"up to 4 keyframes from the modular pipeline (YOLO pose, tracking, protagonist, coverage), picked as in bench/configs/_modular_common.py"
+new,VP4,138,1,0.756,0.711,0.798,0.902,0.64,0.786,0.664,0.528,0.644,384,89,174,3.33,4.69,1,9,0.01613,0.03225,0.02001,21.1,2,5.81,whole clip + the same pipeline keyframes
+reference,PRO,139,0,0.968,0.942,0.988,0.983,0.986,0.981,0.99,0.944,1.0,385,89,174,4.68,4.66,0,9,,,,,0,,Gemini 3.1 Pro draft the GT was corrected from (biased upwards; reference only)

@@ -1,0 +1,17 @@
+{
+ "clip_id": "edf6c89744a94e9bbcef99b62e613adc",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:45",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "hard to infer the purpose is fashion without more context",
+ "keyframes": [],
+ "n_frames_available": 10,
+ "sampling_fps": 2,
+ "notes": "woman showing her outfit while walking"
+}

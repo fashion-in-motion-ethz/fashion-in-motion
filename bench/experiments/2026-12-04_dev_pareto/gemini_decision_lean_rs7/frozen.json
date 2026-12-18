@@ -1,0 +1,56 @@
+{
+ "sha256": "c2dfdc0fad913a4d9b4fd7a142b6d7229caf5dcf296b0ea9bad35de9fbbd8297",
+ "frozen_at_utc": "2026-12-05T14:59:29.093+00:00",
+ "git": {
+  "commit": "98d284309c0c6ba2fdb53e9d58aa2760f91ae2b0",
+  "dirty": true,
+  "diff_sha256": "981ef820581ac310320e2e764478f1c36588aa20de733e66d992c9e9e2ccb292",
+  "dirty_files": [
+   "bench/configs/_decision_common.py",
+   "bench/configs/gemini_decision_lean.py",
+   "bench/sweep.py"
+  ]
+ },
+ "versions": {
+  "google-genai": "3.7.0",
+  "google-cloud-videointelligence": "2.21.0",
+  "google-cloud-storage": "3.17.3"
+ },
+ "frozen": {
+  "model": "gemini-decision-1",
+  "api_version": "v1beta",
+  "task": "two_step_short",
+  "questions": {
+   "subject_short": {
+    "type": "choice",
+    "instructions": "What does this short Instagram video mainly show off, try on, sell or discuss?",
+    "criteria": {
+     "CLOTHING": "Clothing, shoes, bags, jewellery or accessories: worn or posed in as a look, tried on, displayed in a store or on mannequins, shown on a runway or red carpet, or talked about.",
+     "BRIDAL_COSTUME": "Bridalwear, costumes or cosplay.",
+     "BEAUTY_OTHER_PRODUCT": "Makeup, hair, perfume, food, merchandise or any other product that is not clothing.",
+     "PERFORMANCE_EVENT": "A concert, sports event, ceremony, party or seated audience, with no look being shown.",
+     "PERSON_PLACE_STORY": "A person, place or story; clothes are simply worn."
+    }
+   },
+   "fashion_type_short": {
+    "type": "choice",
+    "instructions": "This short Instagram video is about fashion. What is its main intent?",
+    "criteria": {
+     "HAUL": "What am I trying on / what have I bought?",
+     "SHOPPING_DISCOVERY": "What is available inside the store?",
+     "OUTFIT_STYLING": "How is an outfit worn, posed, or styled?",
+     "RUNWAYS_EVENTS": "What is being shown on runways, red carpets, or major events?",
+     "FASHION_COMMENTARY": "What is being said, analyzed, or predicted about fashion?"
+    }
+   }
+  },
+  "worn_threshold": 0.5,
+  "media": {
+   "seconds": null,
+   "speed": 4,
+   "audio": false,
+   "height": null,
+   "crop": null
+  }
+ }
+}

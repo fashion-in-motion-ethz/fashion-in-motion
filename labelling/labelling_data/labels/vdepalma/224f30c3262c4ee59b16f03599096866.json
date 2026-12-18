@@ -1,0 +1,46 @@
+{
+ "video_id": "224f30c3262c4ee59b16f03599096866",
+ "post_id": "3982397893957972127",
+ "row_index": 47728,
+ "source": "https://static.inditex.com/assets/public/224f/30c3/262c4ee59b16/f03599096866/jcrew_3982397893957972127_2026-09-09T13_00_45_3.mp4",
+ "username": "jcrew",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 8.68,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:57:08",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Woman moving and dancing with black boots, blue jeans, xyan shirt, brown camoscio jacket",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

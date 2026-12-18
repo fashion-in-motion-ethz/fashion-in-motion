@@ -1,0 +1,26 @@
+{
+ "model": "cascade (simulated from the paid runs, no extra calls)",
+ "definition": {
+  "stages": [
+   {
+    "model": "yolo_rule"
+   },
+   {
+    "model": "gemini",
+    "run": "u1",
+    "accept": "confidence_high"
+   },
+   {
+    "model": "gemini",
+    "run": "u4",
+    "accept": "confidence_high"
+   },
+   {
+    "model": "gemini",
+    "run": "u4+audio",
+    "accept": "always"
+   }
+  ]
+ },
+ "step0_rule": "no person box in any 2 fps frame -> NOT_FASHION (free, from yolo/clip_features.csv)"
+}

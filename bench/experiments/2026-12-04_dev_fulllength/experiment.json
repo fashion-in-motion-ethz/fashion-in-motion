@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-04_dev_fulllength",
+ "split": "dev",
+ "created_utc": "2026-12-04T13:25:29.828+00:00",
+ "note": "20 s vs full length: D and B on the original videos (step 6)",
+ "conclusion": "",
+ "created_by_git": {
+  "commit": "acd434406e2e511a0cb880891db4d0d15bb558c2",
+  "dirty": false
+ },
+ "commands": [
+  {
+   "utc": "2026-12-04T13:25:29.851+00:00",
+   "argv": "python -m bench.run score --exp fulllength --split dev --note 20 s vs full length: D and B on the original videos (step 6) --config DF,BF --runs 1",
+   "git": "acd4344",
+   "configs": [
+    "gemini_decision_full",
+    "gemini_static_full"
+   ],
+   "clips": 50,
+   "clips_sha256": "72c6989f2f3a1fcc8e9012c28e222724352cb9de8c719d491b770814f97154d4"
+  },
+  {
+   "utc": "2026-12-04T14:56:30.394+00:00",
+   "argv": "python -m bench.run score --exp fulllength --config BF --runs 1",
+   "git": "acd4344+dirty(cd4525b0)",
+   "configs": [
+    "gemini_static_full"
+   ],
+   "clips": 50,
+   "clips_sha256": "72c6989f2f3a1fcc8e9012c28e222724352cb9de8c719d491b770814f97154d4"
+  },
+  {
+   "utc": "2026-12-04T16:24:11.470+00:00",
+   "argv": "python -m bench.run score --exp fulllength --config DG,DGF --runs 1",
+   "git": "27239d3+dirty(ab789f23)",
+   "configs": [
+    "gemini_decision_garments",
+    "gemini_decision_garments_full"
+   ],
+   "clips": 50,
+   "clips_sha256": "72c6989f2f3a1fcc8e9012c28e222724352cb9de8c719d491b770814f97154d4"
+  }
+ ]
+}

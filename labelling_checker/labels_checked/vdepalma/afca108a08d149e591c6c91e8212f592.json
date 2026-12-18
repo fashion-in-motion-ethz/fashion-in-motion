@@ -1,0 +1,29 @@
+{
+ "clip_id": "afca108a08d149e591c6c91e8212f592",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "overlap",
+ "round": 1,
+ "labeled_at": "2026-11-19T15:37:51",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 15
+  }
+ ],
+ "n_frames_available": 18,
+ "sampling_fps": 2,
+ "notes": "woman showing outfit in the street",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:20:55",
+ "check_note": "hard to tell if its from a photoshoots or her own media",
+ "changed": [
+  "category"
+ ]
+}

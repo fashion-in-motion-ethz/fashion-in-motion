@@ -1,0 +1,88 @@
+{
+ "video_id": "c887203c89f84562993a2f280a1c0b35",
+ "post_id": "3997237019235902979",
+ "row_index": 9358,
+ "source": "https://static.inditex.com/assets/public/c887/203c/89f84562993a/2f280a1c0b35/mirandakerr_3997237019235902979_2026-09-30T00_23_26_14.mp4",
+ "username": "mirandakerr",
+ "role": "overlap",
+ "start_s": 0,
+ "duration_s": 5.57,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:34:25",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 3,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in black",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "man in blue shirt",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 3,
+   "description": "woman in blue dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

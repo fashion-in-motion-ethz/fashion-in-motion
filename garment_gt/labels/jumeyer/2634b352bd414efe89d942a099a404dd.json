@@ -1,0 +1,65 @@
+{
+ "clip_id": "2634b352bd414efe89d942a099a404dd",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:29:37",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [],
+ "unsure": true,
+ "notes": "would not count this as necklace",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:INTERLACED",
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "RESIN",
+      "pct": 80.0
+     },
+     {
+      "material": "COTTON",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "Loewe",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "whistle pendant",
+      "The item features a whistle acting as a pendant."
+     ],
+     [
+      "braided cord",
+      "The necklace has a braided, multi-coloured cord."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FCE205",
+      "pct": 80.0
+     },
+     {
+      "hex": "#1B4D3E",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "clip_id": "b6dc5ba8b0334fc6a3b8bff74903009c",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:22:13",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BELTS",
+  "FLATS & LOAFERS",
+  "HEAD ACCESSORIES",
+  "JEANS",
+  "JEWELRY",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BELTS",
+   "FLATS & LOAFERS",
+   "HEAD ACCESSORIES",
+   "JEANS",
+   "JEWELRY",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "JEANS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DENIM WASH:COLORED",
+     "DETAILS:BUTTONS",
+     "FIT:STRAIGHT",
+     "LENGTH:ANKLE-LENGTH",
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "white denim",
+      "The jeans are made of white denim."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT",
+     "TYPE:PULLOVER"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "khaki green",
+      "The top is a khaki green colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#5B6044",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "TYPE:CLASSIC"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 90.0
+     },
+     {
+      "material": "METALLIC",
+      "pct": 10.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Holland Cooper",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold buckle",
+      "The belt has a gold-toned buckle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C19A6B",
+      "pct": 90.0
+     },
+     {
+      "hex": "#D4AF37",
+      "pct": 10.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:BALLET"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Zara",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "suede finish",
+      "The flats have a suede finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A67B5B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:HEADBAND"
+    ],
+    "material": [
+     {
+      "material": "RESIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "TORTOISESHELL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Amazon",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tortoiseshell pattern",
+      "The headband features a tortoiseshell pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A2E1B",
+      "pct": 50.0
+     },
+     {
+      "hex": "#D4A373",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "delicate chain",
+      "The necklace has a delicate chain."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "SUBTYPE:HOOP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "small hoops",
+      "The earrings are small hoops."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D4AF37",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

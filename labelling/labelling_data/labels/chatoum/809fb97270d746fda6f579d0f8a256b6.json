@@ -1,0 +1,46 @@
+{
+ "video_id": "809fb97270d746fda6f579d0f8a256b6",
+ "post_id": "3998519268769279469",
+ "row_index": 22579,
+ "source": "https://static.inditex.com/assets/public/809f/b972/70d746fda6f5/79d0f8a256b6/naomi_3998519268769279469_2026-10-01T18_51_03_1.mp4",
+ "username": "naomi",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 10.57,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:23:06",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

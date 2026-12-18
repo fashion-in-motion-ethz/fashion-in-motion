@@ -1,0 +1,398 @@
+{
+ "clip_id": "d963feb2407f4caeaad9d0faed4b114d",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:13:28",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "DRESSES",
+  "HEELS",
+  "JACKETS",
+  "PANTS",
+  "SKIRTS",
+  "SWEATERS"
+ ],
+ "unsure": false,
+ "notes": "runway, too many people",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "DRESSES",
+   "HEELS",
+   "JACKETS",
+   "PANTS",
+   "SKIRTS",
+   "SWEATERS"
+  ],
+  "items": [
+   {
+    "family": "SWEATERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fine knit",
+      "The sweater is made of a fine, lightweight knit material."
+     ],
+     [
+      "fitted silhouette",
+      "The garment closely follows the contours of the body."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI"
+    ],
+    "material": [
+     {
+      "material": "HIGH SHINE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic finish",
+      "The skirt has a highly reflective, metallic appearance."
+     ],
+     [
+      "textured surface",
+      "The fabric of the skirt appears to have a crinkled or textured surface."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFA500",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "HEEL HEIGHT:MID",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching color",
+      "The shoes match the color of the skirt."
+     ],
+     [
+      "slip-on style",
+      "The shoes are designed to be easily slipped on without fastenings."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFA500",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "GEOMETRIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "draped collar",
+      "The jacket features a soft, draped collar design."
+     ],
+     [
+      "structured shoulders",
+      "The shoulders of the jacket have a defined, structured shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#808080",
+      "pct": 60.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:A-LINE",
+     "LENGTH:MAXI",
+     "TYPE:WRAP"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tie waist",
+      "The skirt is secured with a fabric tie at the waist."
+     ],
+     [
+      "layered design",
+      "The skirt appears to have a layered or wrap construction."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4682B4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "stand collar",
+      "The blazer features a high, stand-up collar."
+     ],
+     [
+      "sleek finish",
+      "The fabric has a smooth, slightly shiny finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "stirrup hem",
+      "The trousers feature a stirrup detail under the foot."
+     ],
+     [
+      "tailored cut",
+      "The pants have a sharp, tailored appearance."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "SHAPE:MEDIUM",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The bag maintains a firm, structured form."
+     ],
+     [
+      "underarm carry",
+      "The bag is designed to be tucked under the arm."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:SHORT"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "angel motif",
+      "The dress features a large, prominent print of an angel."
+     ],
+     [
+      "fluid fabric",
+      "The material of the dress drapes and flows softly."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 60.0
+     },
+     {
+      "hex": "#ADD8E6",
+      "pct": 20.0
+     },
+     {
+      "hex": "#FFC0CB",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "SHAPE:MINI",
+     "TYPE:CLUTCH"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "box shape",
+      "The clutch has a rigid, box-like structure."
+     ],
+     [
+      "vibrant color",
+      "The bag is a bright, eye-catching shade of pink."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF1493",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

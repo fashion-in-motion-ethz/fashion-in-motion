@@ -1,0 +1,301 @@
+{
+ "clip_id": "82df28ae438643a497b3f97ee082c484",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:27:16",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "FLATS & LOAFERS",
+  "JACKETS",
+  "PAJAMAS & LOUNGEWEAR",
+  "SANDALS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BRAS",
+   "FLATS & LOAFERS",
+   "JACKETS",
+   "PAJAMAS & LOUNGEWEAR",
+   "SANDALS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "PAJAMAS & LOUNGEWEAR",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "LENGTH:STANDARD",
+     "TYPE:ROBE"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hotel style",
+      "The robe resembles a classic white hotel robe."
+     ],
+     [
+      "tie waist",
+      "The robe is fastened with a tie belt at the waist."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:FLAT",
+     "TOE SHAPE:ROUND",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "LOUNGEWEAR"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hotel slippers",
+      "The footwear resembles classic white hotel slippers."
+     ],
+     [
+      "closed toe",
+      "The slippers feature a closed toe design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BRAS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:UNDERWIRED",
+     "TYPE:BALCONETTE"
+    ],
+    "material": [
+     {
+      "material": "POLYESTER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "leather look",
+      "The bra has a slight sheen resembling leather."
+     ],
+     [
+      "demi cup",
+      "The bra features demi cups for partial coverage."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "RISE:MID",
+     "TYPE:WRAP"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wrap detail",
+      "The skirt features a wrap-style front panel."
+     ],
+     [
+      "faux leather",
+      "The skirt appears to be made of faux leather material."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:TANK"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BASIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "scoop neck",
+      "The tank top features a scoop neckline."
+     ],
+     [
+      "wide straps",
+      "The tank top has wide shoulder straps."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:TOE POST",
+     "HEEL HEIGHT:LOW",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:SQUARE",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thong strap",
+      "The sandals feature a thong-style strap between the toes."
+     ],
+     [
+      "minimalist design",
+      "The sandals have a simple, minimalist design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:BOXY",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARED",
+     "SLEEVES:DROP SHOULDER",
+     "SLEEVES:LONG",
+     "TYPE:BOMBER"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "elastic hem",
+      "The jacket features an elasticated hem."
+     ],
+     [
+      "voluminous sleeves",
+      "The jacket has wide, voluminous sleeves."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A8A39D",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

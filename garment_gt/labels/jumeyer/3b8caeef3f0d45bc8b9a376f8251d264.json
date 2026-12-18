@@ -1,0 +1,358 @@
+{
+ "clip_id": "3b8caeef3f0d45bc8b9a376f8251d264",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:41:54",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "BAGS",
+  "JACKETS",
+  "JEANS",
+  "PANTS",
+  "SHIRTS",
+  "SWEATSHIRTS",
+  "TOPS"
+ ],
+ "unsure": true,
+ "notes": "some clothes are in hangers but they are talking about them, they are not shown as full outfits",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "JACKETS",
+   "JEANS",
+   "PANTS",
+   "SHIRTS",
+   "SWEATSHIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG",
+     "TYPE:POLO SHIRT"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "OLIVIER ROGERS",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "text detail",
+      "The shirt has text printed on the chest."
+     ],
+     [
+      "silver buttons",
+      "The polo features silver-tone buttons."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D11919",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SWEATSHIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:ZIP FRONT",
+     "FIT:BOXY",
+     "NECKLINE:FUNNEL",
+     "SLEEVES:LONG",
+     "TYPE:ZIP-UP"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 90.0
+     },
+     {
+      "print": "LOGO",
+      "pct": 10.0
+     }
+    ],
+    "style_look": [
+     "ACTIVE"
+    ],
+    "brand": "OLIVIER ROGERS",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "colourblock design",
+      "The jacket features a colourblock pattern."
+     ],
+     [
+      "white piping",
+      "There is white piping across the chest."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A2342",
+      "pct": 60.0
+     },
+     {
+      "hex": "#D11919",
+      "pct": 25.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 15.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:PATCH POCKETS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "buttoned cuffs",
+      "The shirt has buttoned cuffs."
+     ],
+     [
+      "flap pockets",
+      "The chest pockets have buttoned flaps."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A0B8D9",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DENIM WASH:DARK WASH",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "TYPE:BAGGY"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "contrast stitching",
+      "The jeans feature white contrast stitching."
+     ],
+     [
+      "curved pockets",
+      "The jeans have curved front pockets."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3A3A3A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:HOOD",
+     "DETAILS:ZIP FRONT",
+     "FIT:REGULAR",
+     "NECKLINE:HOODED",
+     "SLEEVES:LONG",
+     "TYPE:WIND BREAKER"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "ACTIVE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "panelled design",
+      "The jacket has a panelled construction."
+     ],
+     [
+      "elasticated cuffs",
+      "The sleeves have elasticated cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A2342",
+      "pct": 60.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:TOP HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "OLIVIER ROGERS",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metal logo",
+      "The bag has a metal logo on the front."
+     ],
+     [
+      "slouchy shape",
+      "The bag has a soft, slouchy structure."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:HOOD",
+     "FIT:REGULAR",
+     "NECKLINE:HOODED",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "STRIPES",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pinstripe pattern",
+      "The jacket features a pinstripe pattern."
+     ],
+     [
+      "drawstring hood",
+      "The hood has a drawstring."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 95.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 5.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:ELASTIC WAIST",
+     "FIT:STRAIGHT",
+     "LENGTH:LONG",
+     "TYPE:JOGGER"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "LOGO",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "OLIVIER ROGERS",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "front seams",
+      "The sweatpants have seams running down the front."
+     ],
+     [
+      "curved pockets",
+      "The sweatpants feature curved front pockets."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A2342",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

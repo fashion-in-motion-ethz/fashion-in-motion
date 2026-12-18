@@ -1,0 +1,67 @@
+{
+ "video_id": "aabf61bf66d448e7aadcc68b13c21a4e",
+ "post_id": "4000580359141647684",
+ "row_index": 84482,
+ "source": "https://static.inditex.com/assets/public/aabf/61bf/66d448e7aadc/c68b13c21a4e/elenaora_4000580359141647684_2026-10-04T15_06_04_4.mp4",
+ "username": "elenaora",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 12.97,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:53:57",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 2,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Man with gold and black dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "Woman with paiette purple dress",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

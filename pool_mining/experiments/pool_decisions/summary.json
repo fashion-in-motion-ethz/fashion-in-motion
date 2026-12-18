@@ -1,0 +1,34 @@
+{
+ "experiment": "pool_decisions",
+ "what": "Decisions API (config D question) on a random sample of the Inditex pool, to find videos to label",
+ "script": "pool_mining/mine_pool.py run --n 5000 (seed 0)",
+ "run_utc": [
+  "2026-11-30T11:54:06+00:00",
+  "2026-11-30T12:23:23+00:00"
+ ],
+ "data": {
+  "source": "labelling/itx_instagram_videos.csv (87,198 rows)",
+  "candidates": 38739,
+  "sampled": 5000,
+  "answered": 4995,
+  "clip_ids_sha256": "68e88cbb1e76a1e7d28598b1a335c120c90a99d568bf56316e1c7fa77d635c30"
+ },
+ "results": {
+  "status": {
+   "ok": 4984,
+   "blocked": 5,
+   "download_failed": 6
+  },
+  "predicted": {
+   "NOT_FASHION": 2280,
+   "OUTFIT_STYLING": 917,
+   "FASHION_COMMENTARY": 1462,
+   "SHOPPING_DISCOVERY": 249,
+   "HAUL": 76
+  },
+  "cost_usd": 0.94,
+  "mean_api_s": 1.76
+ },
+ "raw_answers": "pool_mining/out/pool_decisions.jsonl (local only, Inditex data)",
+ "shared_predictions": "predictions.csv: one row per video (clip_id = AMANDA_ASSET_ID), status, predicted category, confidence and the 5 probabilities. No URLs or usernames: join on clip_id with your own copy of itx_instagram_videos.csv."
+}

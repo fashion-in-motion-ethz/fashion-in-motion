@@ -1,0 +1,75 @@
+{
+ "experiment": "two_stage_lean",
+ "what": "D2-lean (two questions in one call, short 'about fashion?' option) on the same 294 clips as two_stage",
+ "script": "pool_mining/two_stage.py run --variants onecall_lean --out pool_mining/out/two_stage_lean.jsonl",
+ "run_utc": [
+  "2026-11-30T13:24:41+00:00",
+  "2026-11-30T13:25:27+00:00"
+ ],
+ "data": {
+  "clips": 294,
+  "splits": "dev + pool of labelling/splits_v2.csv",
+  "gold": "reviewed labels (labelling_checker/labels_checked)",
+  "clip_ids_sha256": "c1465024cadf408b587fee7a3308836f2b115f6bc3ef58ed75b32617d673c5a5"
+ },
+ "results_table": [
+  "D2-lean gives the same answer as D2 on 288/294 clips",
+  "294 clips (145 fashion, 149 not) \u00b7 gold = reviewed labels",
+  "",
+  "route                                   exact  macroF1  fash/not  type|fash   $/video  s/video  vs D: +fixed / -broke",
+  "1 call: 5 categories (D)                73.1%     0.58     79.9%      71.0%   0.00019      1.8  +0 / -0",
+  "1 call, 2 questions lean (D2-lean)      78.2%     0.61     83.7%      75.9%   0.00020      1.2  +22 / -7"
+ ],
+ "cost_usd": 0.06,
+ "raw_answers": "pool_mining/out/two_stage_lean.jsonl (local only)",
+ "test_split_check": {
+  "what": "D and D2-lean run once on the frozen 100-clip test split with vdepalma's benchmark (garment_pipeline_bench, branch jcm-decision-two-questions, --runs 1, 2026-11-30)",
+  "exact_original_labels": {
+   "D": 0.81,
+   "D2-lean": 0.79
+  },
+  "exact_reviewed_labels": {
+   "D": 0.84,
+   "D2-lean": 0.82
+  },
+  "fashion_vs_not": {
+   "D": 0.92,
+   "D2-lean": 0.9
+  },
+  "D2-lean_vs_D": "+3 fixed / -5 broke",
+  "note": "D had 1 failed request out of 100 (counted wrong in bench summary.csv: 0.91). Raw test results stay local (bench/results/ is gitignored).",
+  "conclusion": "The +22/-7 gain on dev+pool did not replicate on test; keep D for the MVP. Pooled over 394 clips D2-lean is +25/-12 (not conclusive)."
+ },
+ "route_metrics": {
+  "1 call: 5 categories (D)": {
+   "accuracy": 0.7313,
+   "macro_f1": 0.5834,
+   "fashion_vs_not_accuracy": 0.7993,
+   "cost_per_video_positive_usd": 0.000195,
+   "cost_per_video_negative_usd": 0.000186,
+   "mean_latency_s": 1.77,
+   "clips": 294,
+   "fixed_vs_D": 0,
+   "broke_vs_D": 0,
+   "type_accuracy_on_fashion": 0.7103,
+   "type_accuracy_when_both_fashion": 0.8374,
+   "n_both_fashion": 123,
+   "macro_f1_fashion_types": 0.6056
+  },
+  "1 call, 2 questions lean (D2-lean)": {
+   "accuracy": 0.7823,
+   "macro_f1": 0.6112,
+   "fashion_vs_not_accuracy": 0.8367,
+   "cost_per_video_positive_usd": 0.000203,
+   "cost_per_video_negative_usd": 0.000194,
+   "mean_latency_s": 1.2,
+   "clips": 294,
+   "fixed_vs_D": 22,
+   "broke_vs_D": 7,
+   "type_accuracy_on_fashion": 0.7586,
+   "type_accuracy_when_both_fashion": 0.873,
+   "n_both_fashion": 126,
+   "macro_f1_fashion_types": 0.6417
+  }
+ }
+}

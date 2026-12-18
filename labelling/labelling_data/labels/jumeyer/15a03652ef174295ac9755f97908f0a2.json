@@ -1,0 +1,24 @@
+{
+ "video_id": "15a03652ef174295ac9755f97908f0a2",
+ "post_id": "3953486080129235269",
+ "row_index": 78559,
+ "source": "https://static.inditex.com/assets/public/15a0/3652/ef174295ac97/55f97908f0a2/emmagrede_3953486080129235269_2026-07-31T15_38_08_8.mp4",
+ "username": "emmagrede",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 13.23,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:26:18",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "clothes not clearly visible",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "there is people in the scene but not clearly visible"
+}

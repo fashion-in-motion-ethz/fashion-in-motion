@@ -1,0 +1,15 @@
+{
+ "alias": "E3",
+ "approach": "product of 5 wordings",
+ "task": "video type (derived from DE, no extra API call)",
+ "source": "gemini_decision_ensemble",
+ "questions_used": [
+  "video_type",
+  "intent",
+  "retailer",
+  "contrastive",
+  "examples"
+ ],
+ "production_question_tokens": 2225,
+ "escalation": null
+}

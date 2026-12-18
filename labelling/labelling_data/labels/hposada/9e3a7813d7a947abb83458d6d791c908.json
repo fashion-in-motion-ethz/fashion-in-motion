@@ -1,0 +1,67 @@
+{
+ "video_id": "9e3a7813d7a947abb83458d6d791c908",
+ "post_id": "3999312726395988100",
+ "row_index": 16361,
+ "source": "https://static.inditex.com/assets/public/9e3a/7813/d7a947abb834/58d6d791c908/suzymenkes_3999312726395988100_2026-10-02T21_07_30_2.mp4",
+ "username": "suzymenkes",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:41:55",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 2,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "model 1",
+   "visible": {
+    "head": false,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": true
+    }
+   }
+  },
+  {
+   "id": 2,
+   "description": "model 2",
+   "visible": {
+    "head": false,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": false,
+     "back": true
+    },
+    "lower_body": {
+     "front": false,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

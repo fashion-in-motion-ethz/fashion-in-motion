@@ -1,0 +1,196 @@
+{
+ "clip_id": "f860347f134f47a2876ba58fea83e535",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:17:47",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "JEWELRY",
+  "SCARVES & WRAPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JEWELRY",
+   "SCARVES & WRAPS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 50,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "FIT:OVERSIZED",
+     "NECKLINE:DEEP PLUNGE V-NECK",
+     "SLEEVES:LONG",
+     "TYPE:KAFTAN"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BOHO",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The dress is made of a sheer, lightweight fabric."
+     ],
+     [
+      "flowing silhouette",
+      "The garment has a loose, flowing silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C19A6B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SCARVES & WRAPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "TYPE:SHAWL"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 60.0
+     },
+     {
+      "material": "METALLIC",
+      "pct": 40.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "BOHO",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "metallic pattern",
+      "The scarf features a shiny, metallic pattern."
+     ],
+     [
+      "sheer base",
+      "The base fabric of the scarf is sheer."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#708090",
+      "pct": 60.0
+     },
+     {
+      "hex": "#CD7F32",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SUBTYPE:DROP EARRINGS",
+     "TYPE:EARRINGS"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "VINTAGE"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ornate setting",
+      "The earrings have an ornate, vintage-style setting."
+     ],
+     [
+      "oval stone",
+      "The earrings feature a large oval stone."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 50.0
+     },
+     {
+      "hex": "#008080",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "GOLD",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thin chain",
+      "The necklace consists of a thin, delicate chain."
+     ],
+     [
+      "metallic finish",
+      "The necklace has a shiny metallic finish."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFD700",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

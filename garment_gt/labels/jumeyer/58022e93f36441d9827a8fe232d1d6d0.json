@@ -1,0 +1,196 @@
+{
+ "clip_id": "58022e93f36441d9827a8fe232d1d6d0",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:00:57",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "FLATS & LOAFERS",
+  "PUFFERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "FLATS & LOAFERS",
+   "PUFFERS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:SOFT TOUCH",
+     "FIT:OVERSIZED",
+     "LENGTH:MIDI",
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "faux fur texture",
+      "The dress has a fluffy, faux fur-like texture throughout."
+     ],
+     [
+      "voluminous silhouette",
+      "The garment has a very large, voluminous shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF6699",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLIP-ON",
+     "DETAILS:SOFT TOUCH",
+     "HEEL HEIGHT:FLAT",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "FUR",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fluffy texture",
+      "The shoes are covered in a fluffy material."
+     ],
+     [
+      "monochrome look",
+      "The shoes match the colour of the dress perfectly."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF3366",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PUFFERS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:HOOD",
+     "DETAILS:QUILTED",
+     "DETAILS:ZIP FRONT",
+     "FIT:A-LINE",
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ballgown shape",
+      "The puffer coat is shaped like a voluminous ballgown."
+     ],
+     [
+      "contrast trim",
+      "There is a contrasting trim along the hem and cuffs."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FADADD",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PUFFERS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:HOOD",
+     "DETAILS:QUILTED",
+     "FIT:A-LINE",
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI"
+    ],
+    "material": [
+     {
+      "material": "TECHNICAL FABRIC",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "ballgown shape",
+      "The puffer coat is shaped like a voluminous ballgown."
+     ],
+     [
+      "vibrant colours",
+      "The garment features very bright and saturated colours."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E0115F",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FF0000",
+      "pct": 50.0
+     }
+    ]
+   }
+  ]
+ }
+}

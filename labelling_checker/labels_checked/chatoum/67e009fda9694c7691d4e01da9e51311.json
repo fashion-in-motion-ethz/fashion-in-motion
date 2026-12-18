@@ -1,0 +1,21 @@
+{
+ "clip_id": "67e009fda9694c7691d4e01da9e51311",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:44:44",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 21,
+ "sampling_fps": 2,
+ "notes": "comedy with masks and an orange box; could be an unboxing",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:06:09",
+ "check_note": "",
+ "changed": []
+}

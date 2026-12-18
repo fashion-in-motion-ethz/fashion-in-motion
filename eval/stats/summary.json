@@ -1,0 +1,107 @@
+{
+ "dataset": {
+  "videos": 100,
+  "labels": 112,
+  "mean_duration_s": 12.5,
+  "count": {
+   "useful": 54,
+   "not useful": 27,
+   "uncertain": 19
+  },
+  "share": {
+   "useful": "54%",
+   "not useful": "27%",
+   "uncertain": "19%"
+  }
+ },
+ "test_set": "useful for every labeller, none uncertain",
+ "test_videos": 54,
+ "labelers": [
+  "chatoum",
+  "hposada",
+  "jumeyer",
+  "vdepalma"
+ ],
+ "skipped": [],
+ "mean_per_test_clip": {
+  "duration_s": 13.86,
+  "all_frames": 407.56,
+  "sampled": 28.41,
+  "clean": 26.8,
+  "keyframes": 2.0,
+  "tag_images": 5.2,
+  "img_person": 2.0,
+  "img_top": 1.72,
+  "img_bottom": 1.48,
+  "s_sample": 0.15,
+  "s_scenes": 0.0,
+  "s_quality": 0.06,
+  "s_detect": 1.49,
+  "s_track": 0.0,
+  "s_protagonist": 0.0,
+  "s_visibility": 0.03,
+  "s_select": 0.0,
+  "s_export": 0.06,
+  "s_total": 1.78
+ },
+ "agreement": {
+  "pipeline": {
+   "useful": "59/63 = 94%",
+   "n_protagonists": "45/59 = 76%",
+   "visible:upper_body": "58/59 = 98%",
+   "visible:arms": "57/59 = 97%",
+   "visible:lower_body": "52/59 = 88%",
+   "visible:feet": "40/59 = 68%",
+   "seen:upper_body_front": "56/59 = 95%",
+   "seen:upper_body_back": "52/59 = 88%",
+   "seen:lower_body_front": "50/59 = 85%",
+   "seen:lower_body_back": "49/59 = 83%"
+  },
+  "human vs human": {
+   "useful": "9/9 = 100%",
+   "n_protagonists": "8/9 = 89%",
+   "visible:upper_body": "9/9 = 100%",
+   "visible:arms": "9/9 = 100%",
+   "visible:lower_body": "9/9 = 100%",
+   "visible:feet": "9/9 = 100%",
+   "seen:upper_body_front": "9/9 = 100%",
+   "seen:upper_body_back": "7/9 = 78%",
+   "seen:lower_body_front": "9/9 = 100%",
+   "seen:lower_body_back": "6/9 = 67%"
+  }
+ },
+ "tokens": {
+  "model": "gemini-3.8-flash",
+  "prompt": 100,
+  "image": {
+   "frame": 1120,
+   "person": 1120,
+   "top": 1130,
+   "bottom": 1129
+  }
+ },
+ "price_usd_per_1M_input_tokens": {
+  "now": 0.75,
+  "from 2027": 1.5
+ },
+ "tokens_and_cost": {
+  "every frame": {
+   "tokens_per_clip": 497218,
+   "usd_per_1000_clips (now)": 372.91,
+   "usd_per_1000_clips (from 2027)": 745.83,
+   "usd_whole_dataset_86036_videos (now)": 32084
+  },
+  "every sampled frame": {
+   "tokens_per_clip": 34657,
+   "usd_per_1000_clips (now)": 25.99,
+   "usd_per_1000_clips (from 2027)": 51.99,
+   "usd_whole_dataset_86036_videos (now)": 2236
+  },
+  "our crops": {
+   "tokens_per_clip": 6379,
+   "usd_per_1000_clips (now)": 4.78,
+   "usd_per_1000_clips (from 2027)": 9.57,
+   "usd_whole_dataset_86036_videos (now)": 412
+  }
+ }
+}

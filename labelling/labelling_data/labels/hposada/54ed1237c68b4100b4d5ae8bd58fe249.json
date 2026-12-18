@@ -1,0 +1,24 @@
+{
+ "video_id": "54ed1237c68b4100b4d5ae8bd58fe249",
+ "post_id": "3971475726063082882",
+ "row_index": 45759,
+ "source": "https://static.inditex.com/assets/public/54ed/1237/c68b4100b4d5/ae8bd58fe249/dailyfashion_news_3971475726063082882_2026-08-26T01_00_02_6.mp4",
+ "username": "dailyfashion_news",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 6.63,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:24:44",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

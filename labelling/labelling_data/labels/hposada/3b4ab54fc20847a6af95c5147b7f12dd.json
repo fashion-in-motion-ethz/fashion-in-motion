@@ -1,0 +1,24 @@
+{
+ "video_id": "3b4ab54fc20847a6af95c5147b7f12dd",
+ "post_id": "3959110847497837932",
+ "row_index": 71446,
+ "source": "https://static.inditex.com/assets/public/3b4a/b54f/c20847a6af95/c5147b7f12dd/vittoriadecarlo_3959110847497837932_2026-08-08T09_53_33_9.mp4",
+ "username": "vittoriadecarlo",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 15.0,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:40:41",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

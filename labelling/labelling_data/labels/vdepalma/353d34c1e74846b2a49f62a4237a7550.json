@@ -1,0 +1,46 @@
+{
+ "video_id": "353d34c1e74846b2a49f62a4237a7550",
+ "post_id": "3979775243740605809",
+ "row_index": 13238,
+ "source": "https://static.inditex.com/assets/public/353d/34c1/e74846b2a49f/62a4237a7550/nikkie_official_3979775243740605809_2026-09-05T22_10_01_13.mp4",
+ "username": "nikkie_official",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 4.93,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:50:30",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Man playing bagpipes dressing black boots, scottish skirt, blue shirt and grey gilet",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "Protagonist is not a woman"
+}

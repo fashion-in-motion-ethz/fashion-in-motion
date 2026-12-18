@@ -1,0 +1,404 @@
+{
+ "clip_id": "801119d42d68494aa65b671d11eee68e",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:24:43",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "COATS",
+  "DRESSES",
+  "HEELS",
+  "JACKETS",
+  "SANDALS",
+  "SKIRTS",
+  "T-SHIRTS"
+ ],
+ "unsure": false,
+ "notes": "runway",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "COATS",
+   "DRESSES",
+   "HEELS",
+   "JACKETS",
+   "SANDALS",
+   "SKIRTS",
+   "T-SHIRTS"
+  ],
+  "items": [
+   {
+    "family": "JACKETS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:OPEN FRONT",
+     "DETAILS:SEQUINS",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:COLLARLESS",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "embellished",
+      "The jacket is heavily embellished with sequins and beads."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A1A24",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "T-SHIRTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#9E9E9E",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:SEQUINS",
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "embellished",
+      "The skirt features 3D embellishments over a floral print."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#6495ED",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:LARGE",
+     "SHAPE:SLOUCHY",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "TREND"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized",
+      "The bag is oversized and held under the arm."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:SEQUINS",
+     "FIT:OVERSIZED",
+     "LENGTH:KNEE-LENGTH",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "embellished",
+      "The coat features scattered embellishments and appliqués."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8FBC8F",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:SEQUINS",
+     "FIT:REGULAR",
+     "LENGTH:KNEE-LENGTH",
+     "NECKLINE:ROUND"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 50.0
+     }
+    ],
+    "print": [
+     {
+      "print": "PAINTERLY",
+      "pct": 50.0
+     },
+     {
+      "print": "FLORAL",
+      "pct": 50.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "TREND"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "mixed media",
+      "The dress has a sheer printed top and a sequined skirt portion."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 50.0
+     },
+     {
+      "hex": "#8B0000",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:MEDIUM",
+     "SHAPE:SLOUCHY",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:OPEN BACK",
+     "DETAILS:SLIP-ON",
+     "HEEL HEIGHT:MID",
+     "TOE SHAPE:OPEN TOE",
+     "TYPE:MULE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "EVENT"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#3E2723",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:SEQUINS",
+     "FIT:SLIM FIT",
+     "LENGTH:KNEE-LENGTH",
+     "NECKLINE:ROUND",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "embellished",
+      "The dress features placed embellishments and appliqués."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4B0082",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:MEDIUM",
+     "SHAPE:SLOUCHY",
+     "TYPE:CLUTCH"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#FF69B4",
+      "pct": 50.0
+     },
+     {
+      "hex": "#008080",
+      "pct": 50.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:STRAPS",
+     "DETAILS:TIE-UP",
+     "HEEL HEIGHT:MID",
+     "TYPE:GLADIATOR"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "Dries Van Noten",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace-up",
+      "The sandals lace up around the ankle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

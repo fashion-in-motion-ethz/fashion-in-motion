@@ -1,0 +1,24 @@
+{
+ "video_id": "a99a8037e35e4647b7268f5f1d154318",
+ "post_id": "4001135108174256035",
+ "row_index": 35833,
+ "source": "https://static.inditex.com/assets/public/a99a/8037/e35e4647b726/8f5f1d154318/voguehongkong_4001135108174256035_2026-10-05T09_28_15_8.mp4",
+ "username": "voguehongkong",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 11.93,
+ "labeler": {
+  "type": "human",
+  "id": "hposada"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T14:39:04",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

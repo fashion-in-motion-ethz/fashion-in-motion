@@ -1,0 +1,24 @@
+{
+ "video_id": "67fd368e3c964a0782beae9ec0774b57",
+ "post_id": "3962138751530231270",
+ "row_index": 26365,
+ "source": "https://static.inditex.com/assets/public/67fd/368e/3c964a0782be/ae9ec0774b57/hypnotique_3962138751530231270_2026-08-12T14_10_16_0.mp4",
+ "username": "hypnotique",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.1,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:41:18",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "other (write in notes)",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": true,
+ "uncertain_reason": "No clear protagonist of the video",
+ "notes": "No clear protagonist of the video"
+}

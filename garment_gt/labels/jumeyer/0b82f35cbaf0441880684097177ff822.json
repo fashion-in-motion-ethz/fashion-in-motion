@@ -1,0 +1,380 @@
+{
+ "clip_id": "0b82f35cbaf0441880684097177ff822",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:06:50",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "DRESSES",
+  "PANTS",
+  "TOPS",
+  "TRENCHES"
+ ],
+ "unsure": false,
+ "notes": "too many people",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "DRESSES",
+   "PANTS",
+   "TOPS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:LONG LINE",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The blazer has structured shoulders"
+     ],
+     [
+      "melange effect",
+      "The fabric of the blazer has a slight melange effect"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B5A2B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:FRONT PLEATS",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "RISE:HIGH WAIST",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "OFFICE",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:FLAP CLOSURE",
+     "DETAILS:HARDWARE",
+     "DETAILS:SHOULDER STRAP",
+     "SHAPE:MEDIUM",
+     "TYPE:SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "Celine",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "gold logo",
+      "The bag features a prominent gold logo on the front flap"
+     ],
+     [
+      "curved bottom",
+      "The bag has a rounded, curved bottom silhouette"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4682B4",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RUCHED",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:BOAT",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "side gathering",
+      "The dress has gathering details along the side seams"
+     ],
+     [
+      "lustrous finish",
+      "The fabric of the dress has a lustrous, shiny finish"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5F5",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BOX STRUCTURE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "vanity case style",
+      "The bag resembles a structured vanity case"
+     ],
+     [
+      "silver hardware",
+      "The bag features silver-toned hardware"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SIDE POCKETS",
+     "FIT:SLIM FIT",
+     "LENGTH:MIDI",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:ONE-SHOULDER",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured bodice",
+      "The dress appears to have a structured or tailored bodice"
+     ],
+     [
+      "fluid skirt",
+      "The skirt portion of the dress has a fluid drape"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:DOUBLE HANDLE",
+     "SHAPE:LARGE",
+     "TYPE:TOTE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "east-west silhouette",
+      "The tote bag has a wide, east-west silhouette"
+     ],
+     [
+      "minimalist design",
+      "The bag features a clean, minimalist design without visible hardware"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B22222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer panels",
+      "The top features sheer panels on the sleeves"
+     ],
+     [
+      "monochromatic look",
+      "The top is styled as part of a monochromatic red outfit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B22222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fluid fabric",
+      "The pants are made from a fluid, draping fabric"
+     ],
+     [
+      "monochromatic look",
+      "The pants are styled as part of a monochromatic red outfit"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B22222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TRENCHES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:CLASSIC TRENCH"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CITY",
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "relaxed drape",
+      "The trench coat has a relaxed, unstructured drape"
+     ],
+     [
+      "wide lapels",
+      "The coat features wide, prominent lapels"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

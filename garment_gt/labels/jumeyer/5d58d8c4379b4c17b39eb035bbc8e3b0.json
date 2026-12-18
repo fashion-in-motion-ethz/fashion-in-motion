@@ -1,0 +1,268 @@
+{
+ "clip_id": "5d58d8c4379b4c17b39eb035bbc8e3b0",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:05:49",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BLAZERS",
+  "GLASSES",
+  "HEELS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BLAZERS",
+   "GLASSES",
+   "HEELS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "BLAZERS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "DETAILS:FLAP POCKETS",
+     "DETAILS:PADDED SHOULDER",
+     "DETAILS:SINGLE-BREASTED",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG LINE",
+     "NECKLINE:NOTCHED LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shoulders",
+      "The blazer features structured, padded shoulders."
+     ],
+     [
+      "monochrome outfit",
+      "The blazer is part of a matching monochrome outfit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F0EAD6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:EMBROIDERY",
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED",
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The top is made of a sheer, see-through fabric."
+     ],
+     [
+      "intricate pattern",
+      "The top features an intricate embroidered pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F0EAD6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "back slit",
+      "The skirt features a high slit at the back."
+     ],
+     [
+      "straight silhouette",
+      "The skirt has a straight, column-like silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F0EAD6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "HEEL HEIGHT:MID",
+     "HEEL TYPE:KITTEN",
+     "TOE SHAPE:POINTED",
+     "TYPE:PUMPS"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "SOPHISTICATED",
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching material",
+      "The shoes are made of a lace material that matches the top."
+     ],
+     [
+      "low heel",
+      "The shoes feature a low, thin kitten heel."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F0EAD6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:BOX STRUCTURE",
+     "SHAPE:STRUCTURED",
+     "TYPE:CLUTCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "rectangular shape",
+      "The bag has a rigid, elongated rectangular shape."
+     ],
+     [
+      "minimalist design",
+      "The bag features a clean, minimalist design without visible hardware."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F0EAD6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FRAME STYLE:RECTANGULAR",
+     "LENS COLOR:BLACK",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED",
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "thick frame",
+      "The sunglasses feature a thick, dark frame."
+     ],
+     [
+      "oversized fit",
+      "The sunglasses have a slightly oversized fit on the face."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

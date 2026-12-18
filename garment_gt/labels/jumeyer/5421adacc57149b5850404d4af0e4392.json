@@ -1,0 +1,333 @@
+{
+ "clip_id": "5421adacc57149b5850404d4af0e4392",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:27:32",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "JACKETS",
+  "PANTS",
+  "SANDALS",
+  "SHIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "JACKETS",
+   "PANTS",
+   "SANDALS",
+   "SHIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "SANDALS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "TYPE:SLIDE"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 50.0
+     },
+     {
+      "material": "COTTON",
+      "pct": 50.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Gulrai",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "denim footbed",
+      "The sandals feature a footbed made of denim material."
+     ],
+     [
+      "printed bow",
+      "The sandals are decorated with a fabric bow featuring a floral print."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1E3F66",
+      "pct": 50.0
+     },
+     {
+      "hex": "#FFFFFF",
+      "pct": 30.0
+     },
+     {
+      "hex": "#E8A3B9",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "JACKETS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "DETAILS:STUDS",
+     "NECKLINE:COLLARED",
+     "SLEEVES:ROLLED-UP"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "Not So Serious by Pallavi Mohan",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral embellishments",
+      "The jacket features large, 3D floral embellishments on the chest."
+     ],
+     [
+      "metallic studs",
+      "Small metallic studs line the seams and edges of the jacket."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#7CB9E8",
+      "pct": 80.0
+     },
+     {
+      "hex": "#E8A3B9",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "SHIRTS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:BUTTONS",
+     "FIT:REGULAR",
+     "NECKLINE:COLLARED",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "solid color",
+      "The shirt is a solid pink color without any patterns."
+     ],
+     [
+      "relaxed fit",
+      "The shirt appears to have a relaxed, comfortable fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FF9999",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "DETAILS:FRINGE",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "TWEED",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "CHECKS",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "Not So Serious by Pallavi Mohan",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather trim",
+      "The dress features a voluminous feather trim at the hem."
+     ],
+     [
+      "textured fabric",
+      "The dress is made of a textured, woven fabric resembling tweed."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#800020",
+      "pct": 70.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:BEADS & PEARLS",
+     "DETAILS:FRINGE",
+     "DETAILS:SEQUINS",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "TULLE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Not So Serious by Pallavi Mohan",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "3D floral embellishments",
+      "The dress is heavily decorated with 3D floral embellishments."
+     ],
+     [
+      "feather hem",
+      "The dress features a feather trim at the bottom edge."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "NECKLINE:MOCKNECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Aroka",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer lace",
+      "The top is made of a sheer lace fabric."
+     ],
+     [
+      "floral lace pattern",
+      "The lace fabric features a delicate floral pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "RISE:HIGH WAIST"
+    ],
+    "material": [
+     {
+      "material": "VELVET",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "ANIMAL PRINT",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "Aroka",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured fabric",
+      "The pants are made of a textured, velvet-like fabric."
+     ],
+     [
+      "animal print pattern",
+      "The fabric features a subtle animal print pattern."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#556B2F",
+      "pct": 60.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 40.0
+     }
+    ]
+   }
+  ]
+ }
+}

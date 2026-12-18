@@ -1,0 +1,21 @@
+{
+ "clip_id": "5493bfac0cb34e768dad0cbdea2842d7",
+ "labeler": "hposada",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T22:36:40",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "race event",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:05:02",
+ "check_note": "",
+ "changed": []
+}

@@ -1,0 +1,547 @@
+{
+ "clip_id": "63c26cf253cf48658b548f5a0e600efc",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:10:38",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "BELTS",
+  "BLAZERS",
+  "COATS",
+  "DRESSES",
+  "PANTS",
+  "SWEATERS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "BELTS",
+   "BLAZERS",
+   "COATS",
+   "DRESSES",
+   "PANTS",
+   "SWEATERS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "SWEATERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:TURTLENECK",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "KNIT",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "turtleneck sweater",
+      "The sweater features a high turtleneck design."
+     ],
+     [
+      "fitted silhouette",
+      "The garment has a slim, form-fitting shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:WIDE LEG",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide leg fit",
+      "The trousers have a loose, wide leg silhouette."
+     ],
+     [
+      "flowing fabric",
+      "The material of the pants appears soft and flowing."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F0F0F0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BELTS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:OVERSIZED",
+     "DETAILS:STATEMENT BUCKLE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide belt",
+      "The belt is exceptionally wide, acting as a statement piece."
+     ],
+     [
+      "large gold buckle",
+      "The belt features a prominent, sculptural gold-toned buckle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "TYPE:TOP HANDLE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structured shape",
+      "The bag has a firm, structured design."
+     ],
+     [
+      "tan leather",
+      "The bag is made of smooth tan-coloured leather."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C19A6B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:SLIP"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "slip dress style",
+      "The dress has a simple, slip-like silhouette."
+     ],
+     [
+      "v-neckline",
+      "The dress features a classic v-shaped neckline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:TAILORED",
+     "LENGTH:HIP",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "tailored fit",
+      "The blazer is sharply tailored to the body."
+     ],
+     [
+      "structured shoulders",
+      "The jacket features defined, structured shoulders."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:LONG LINE",
+     "SLEEVES:CAPE",
+     "TYPE:CAPE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cape silhouette",
+      "The coat has a dramatic, flowing cape design."
+     ],
+     [
+      "draped fabric",
+      "The material drapes elegantly around the body."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#2B3C5A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:LARGE",
+     "TYPE:TOTE"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "large tote",
+      "The bag is a spacious, oversized tote style."
+     ],
+     [
+      "vibrant green",
+      "The bag is a striking, bright green colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#008000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:LONG LINE",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "long leather coat",
+      "The garment is a full-length coat made of leather."
+     ],
+     [
+      "brown leather",
+      "The coat is crafted from smooth brown leather."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "high neckline",
+      "The top features a high, draped neckline."
+     ],
+     [
+      "vibrant red",
+      "The garment is a bold, solid red colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#CC0000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:STRAIGHT",
+     "LENGTH:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "straight leg",
+      "The trousers have a classic straight leg cut."
+     ],
+     [
+      "matching set",
+      "The pants match the colour of the top perfectly."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#CC0000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:LONG",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "asymmetric design",
+      "The top features an uneven, asymmetric cut."
+     ],
+     [
+      "draped silhouette",
+      "The fabric drapes loosely over the body."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A243B",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "FIT:OVERSIZED",
+     "LENGTH:LONG LINE",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral appliqué",
+      "The coat is decorated with small floral or star-shaped appliqués."
+     ],
+     [
+      "oversized fit",
+      "The coat has a loose, voluminous silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E5D3B3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MIDI",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [
+     {
+      "material": "SATIN",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "satin finish",
+      "The dress is made of a smooth, shiny satin material."
+     ],
+     [
+      "sleeveless design",
+      "The dress has no sleeves, exposing the arms."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BLAZERS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:HIP",
+     "SLEEVES:LONG",
+     "TYPE:SINGLE-BREASTED"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized blazer",
+      "The jacket has a relaxed, oversized fit."
+     ],
+     [
+      "earth tone",
+      "The blazer is a muted, earthy brown colour."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

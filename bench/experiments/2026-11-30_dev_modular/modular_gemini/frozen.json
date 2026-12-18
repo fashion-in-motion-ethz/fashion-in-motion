@@ -1,0 +1,42 @@
+{
+ "sha256": "946f50311640c43e5fe5355a8463fab416054c2dd3825b433d4819e681f1ea30",
+ "frozen_at_utc": "2026-11-30T19:56:16.560+00:00",
+ "git": {
+  "commit": "5765ddfd6a4f30563fddb99e6b3b8d15807ebccc",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.6.1"
+ },
+ "frozen": {
+  "model": "gemini-3.8-flash",
+  "api_version": "v1beta1",
+  "task": "classify",
+  "prompt": "You classify a short Instagram video for a fashion retailer. Fill every field of the JSON schema.\n\nvideo_type: the MAIN INTENT of the video, not only what is visible. One of:\n- HAUL: What have I bought / received? Videos whose main focus is showing clothing, accessories, or other fashion products that the person has recently bought or received. They may show them, try them on, or comment on them. The key point is that the narrative revolves around products they have already acquired. Examples: \"Zara haul\", \"everything I bought\", clothing unboxing, PR haul, try-on haul.\n- SHOPPING_DISCOVERY: What can I find / buy? Videos whose main focus is discovering or exploring fashion products that are available to buy. They usually take place during the shopping process, whether in a physical store, on a website, or in an app. Examples: \"Come shopping with me\", \"New in Zara\", store walkthrough, new collection arrivals, products discovered while shopping.\n- OUTFIT_STYLING: What should I wear / how should I style it? Videos whose main focus is showing, building, or inspiring looks and ways of wearing garments. This includes OOTDs, fit checks, clothing-focused GRWMs, outfit inspiration, transitions, and \"how to style\" videos. Examples: \"Outfit of the day\", \"3 ways to style...\", \"GRWM for dinner\", \"5 looks with these trousers\", fit check.\n- FASHION_COMMENTARY: What do I think / know / observe about fashion? Videos whose main value comes from talking about fashion: giving opinions, analyzing, reacting, recommending, evaluating, explaining, or informing. This includes commentary on looks and runway shows, reviews, trends, fashion news, and educational content. Examples: Reaction to a runway show, analysis of celebrity looks, \"ballet flats are coming back\", a jeans review, seasonal trends, news about a brand.\n- NOT_FASHION: Fashion is not really the subject. Videos where clothing or dressed people may appear, but fashion does not play a relevant role in the content. This category is used to remove noise and avoid treating any video featuring clothing as a trend signal. Examples: Storytime while getting dressed, dance videos, comedy, travel, podcasts, celebrity or lifestyle content where clothing is incidental.\nTest for NOT_FASHION: If the clothing or fashion element were removed, would the video still make essentially the same sense? If yes, it is NOT_FASHION. If no, it is one of the four fashion types.\nRunway rule: Runway videos, even with no one commenting (only models walking or posing), are FASHION_COMMENTARY.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "video_type": {
+     "type": "string",
+     "enum": [
+      "HAUL",
+      "SHOPPING_DISCOVERY",
+      "OUTFIT_STYLING",
+      "FASHION_COMMENTARY",
+      "NOT_FASHION"
+     ]
+    }
+   },
+   "required": [
+    "video_type"
+   ]
+  },
+  "local": {
+   "stages": "run.py --to export",
+   "max_frames": 4,
+   "frames": "evenly spaced over the keyframes",
+   "frames_note": "The video is given as a few keyframes of one short Instagram video, in time order, without audio.",
+   "config_yaml_sha256": "295e9afb6416939991366fa1590bb73d4e7da581d7c2d0630d2715d153974af5"
+  }
+ }
+}

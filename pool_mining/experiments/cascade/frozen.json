@@ -1,0 +1,83 @@
+{
+ "sha256": "9305d282ea24d564af75c32af205f5d0f6f53ebf3155f507e20c5eceb173db54",
+ "frozen_at_utc": "2026-11-30T20:21:54+00:00",
+ "git": {
+  "commit": "377615f3873c2e9753c852ed1605e13f4c290f33",
+  "dirty": true,
+  "dirty_files": [
+   "pool_mining/cascade.py"
+  ]
+ },
+ "versions": {
+  "google-genai": "3.6.1"
+ },
+ "frozen": {
+  "stage1": "D2-lean answers in out/two_stage_lean.jsonl (no new calls)",
+  "model": "gemini-3.8-flash",
+  "api_version": "v1beta1",
+  "endpoint": "Vertex AI, global",
+  "variants": {
+   "agentic_scoped": [
+    "AGENTIC",
+    "scoped"
+   ],
+   "static_scoped": [
+    "STATIC",
+    "scoped"
+   ],
+   "agentic_top2": [
+    "AGENTIC",
+    "top2"
+   ],
+   "static_top2": [
+    "STATIC",
+    "top2"
+   ]
+  },
+  "fps_static": 1,
+  "prompt_all_5": "You classify a short Instagram video for a fashion retailer. Fill every field of the JSON schema.\n\nvideo_type: the MAIN INTENT of the video, not only what is visible. One of:\n- HAUL: What have I bought / received? Videos whose main focus is showing clothing, accessories, or other fashion products that the person has recently bought or received. They may show them, try them on, or comment on them. The key point is that the narrative revolves around products they have already acquired. Examples: \"Zara haul\", \"everything I bought\", clothing unboxing, PR haul, try-on haul.\n- SHOPPING_DISCOVERY: What can I find / buy? Videos whose main focus is discovering or exploring fashion products that are available to buy. They usually take place during the shopping process, whether in a physical store, on a website, or in an app. Examples: \"Come shopping with me\", \"New in Zara\", store walkthrough, new collection arrivals, products discovered while shopping.\n- OUTFIT_STYLING: What should I wear / how should I style it? Videos whose main focus is showing, building, or inspiring looks and ways of wearing garments. This includes OOTDs, fit checks, clothing-focused GRWMs, outfit inspiration, transitions, and \"how to style\" videos. Examples: \"Outfit of the day\", \"3 ways to style...\", \"GRWM for dinner\", \"5 looks with these trousers\", fit check.\n- FASHION_COMMENTARY: What do I think / know / observe about fashion? Videos whose main value comes from talking about fashion: giving opinions, analyzing, reacting, recommending, evaluating, explaining, or informing. This includes commentary on looks and runway shows, reviews, trends, fashion news, and educational content. Examples: Reaction to a runway show, analysis of celebrity looks, \"ballet flats are coming back\", a jeans review, seasonal trends, news about a brand.\n- NOT_FASHION: Fashion is not really the subject. Videos where clothing or dressed people may appear, but fashion does not play a relevant role in the content. This category is used to remove noise and avoid treating any video featuring clothing as a trend signal. Examples: Storytime while getting dressed, dance videos, comedy, travel, podcasts, celebrity or lifestyle content where clothing is incidental.\nTest for NOT_FASHION: If the clothing or fashion element were removed, would the video still make essentially the same sense? If yes, it is NOT_FASHION. If no, it is one of the four fashion types.\nRunway rule: Runway videos, even with no one commenting (only models walking or posing), are FASHION_COMMENTARY.",
+  "schema_all_5": {
+   "type": "object",
+   "properties": {
+    "video_type": {
+     "type": "string",
+     "enum": [
+      "HAUL",
+      "SHOPPING_DISCOVERY",
+      "OUTFIT_STYLING",
+      "FASHION_COMMENTARY",
+      "NOT_FASHION"
+     ]
+    }
+   },
+   "required": [
+    "video_type"
+   ]
+  },
+  "prompt_fashion_4": "You classify a short Instagram video for a fashion retailer. Fill every field of the JSON schema.\n\nvideo_type: the MAIN INTENT of the video, not only what is visible. One of:\n- HAUL: What have I bought / received? Videos whose main focus is showing clothing, accessories, or other fashion products that the person has recently bought or received. They may show them, try them on, or comment on them. The key point is that the narrative revolves around products they have already acquired. Examples: \"Zara haul\", \"everything I bought\", clothing unboxing, PR haul, try-on haul.\n- SHOPPING_DISCOVERY: What can I find / buy? Videos whose main focus is discovering or exploring fashion products that are available to buy. They usually take place during the shopping process, whether in a physical store, on a website, or in an app. Examples: \"Come shopping with me\", \"New in Zara\", store walkthrough, new collection arrivals, products discovered while shopping.\n- OUTFIT_STYLING: What should I wear / how should I style it? Videos whose main focus is showing, building, or inspiring looks and ways of wearing garments. This includes OOTDs, fit checks, clothing-focused GRWMs, outfit inspiration, transitions, and \"how to style\" videos. Examples: \"Outfit of the day\", \"3 ways to style...\", \"GRWM for dinner\", \"5 looks with these trousers\", fit check.\n- FASHION_COMMENTARY: What do I think / know / observe about fashion? Videos whose main value comes from talking about fashion: giving opinions, analyzing, reacting, recommending, evaluating, explaining, or informing. This includes commentary on looks and runway shows, reviews, trends, fashion news, and educational content. Examples: Reaction to a runway show, analysis of celebrity looks, \"ballet flats are coming back\", a jeans review, seasonal trends, news about a brand.\nRunway rule: Runway videos, even with no one commenting (only models walking or posing), are FASHION_COMMENTARY.",
+  "schema_fashion_4": {
+   "type": "object",
+   "properties": {
+    "video_type": {
+     "type": "string",
+     "enum": [
+      "HAUL",
+      "SHOPPING_DISCOVERY",
+      "OUTFIT_STYLING",
+      "FASHION_COMMENTARY"
+     ]
+    }
+   },
+   "required": [
+    "video_type"
+   ]
+  },
+  "prompt_top2": "same prompt with only the two most likely stage-1 categories (+ their rules)",
+  "scoped_rule": "4 fashion types if stage-1 P(fashion) >= fashion_sure, else all 5",
+  "max_conf": 0.95,
+  "clear_top2_mass": 0.8,
+  "fashion_sure": 0.9,
+  "clips": "labelled dev+pool clips (labelling/clips, first 20 s); never the test split",
+  "gold": "labelling_checker/labels_checked (main labels)"
+ }
+}

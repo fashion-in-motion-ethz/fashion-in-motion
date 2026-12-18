@@ -1,0 +1,82 @@
+{
+ "clip_id": "4e66c02849514e35aa04b31824ebcef4",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:57:03",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "JEWELRY",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "JEWELRY",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "JEWELRY",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "SUBTYPE:STATEMENT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 80.0
+     },
+     {
+      "material": "GOLD",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "BOHO"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fringe detail",
+      "The necklace features long fringe hanging down the front."
+     ],
+     [
+      "chain collar",
+      "The top part of the necklace consists of a chunky chain."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D2B48C",
+      "pct": 80.0
+     },
+     {
+      "hex": "#DAA520",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 30,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+# Every stage reads only its own block. Override any value from the CLI:
+#   python run.py video.mp4 --set sample.fps=1 --set select.strategy=uniform
+
+# Stages that are part of the pipeline. Remove a line to remove that stage:
+#   quality, export, report  -> can go; later stages run without them
+#   scenes                   -> can go; the whole video becomes one scene
+#   anything else            -> later stages that need it stop with a clear message
+# What ran, was removed or stopped (and how long it took) is written to run_log.json.
+steps:
+  - sample
+  - scenes
+  - quality
+  - detect
+  - track
+  - protagonist
+  - visibility
+  - select
+  - export
+  - tag
+  - report
+
+sample:                 # 1. decode + subsample
+  fps: 2.0              # analysis frames per second
+  max_side: 960         # analysis frames are resized so the long side is <= this
+
+scenes:                 # 2. shot detection (PySceneDetect)
+  detector: adaptive    # adaptive | content
+  threshold: 3.0        # adaptive: 3.0 default; content: ~27
+  min_scene_len_s: 1.0
+
+quality:                # 3. frame-level quality filter (cheap pixel stats)
+  analysis_width: 320
+  min_sharpness: 40.0   # Laplacian variance at analysis_width
+  min_brightness: 25
+  max_brightness: 235
+  min_contrast: 15
+
+detect:                 # 4. person detection + pose (YOLO-pose)
+  model: yolo11n-pose.pt
+  imgsz: 640
+  conf: 0.35
+  skip_unusable_frames: true   # uses quality.json if present (saves compute)
+  batch: 8
+
+track:                  # 5. link detections across frames, per scene
+  iou_match: 0.25
+  max_center_dist: 0.6  # fallback match: centre distance in units of box height
+  max_gap_frames: 3     # a track survives this many missing sampled frames
+
+protagonist:            # 6. who is the protagonist in each scene
+  max_protagonists: 2
+  relative_score: 0.6   # secondary protagonists need >= this x top score
+  min_presence: 0.3     # fraction of the scene's frames the track must appear in
+  ambiguous_ratio: 0.8  # 2nd/1st score above this -> scene flagged ambiguous
+  crowd_size: 8         # this many simultaneous people -> flagged crowd
+
+visibility:             # 7. per-frame, per-protagonist visibility of body regions
+  kp_conf: 0.5
+  edge_margin: 0.01     # box within this of the border -> truncated on that side
+  view_margin: 0.15     # shoulder x-order margin (relative to box width) for front/back
+
+select:                 # 8. keyframe selection
+  strategy: coverage    # coverage | gate | sharpness | uniform
+  budget: 4             # max frames per (scene, protagonist)
+  min_gain: 0.05        # coverage: stop when the best frame adds less than this
+  min_gap_s: 1.0        # gate/sharpness: minimum time between picked frames
+  good_height: 0.35     # person box height (fraction of frame) that counts as "large enough"
+  sharp_target: 150.0   # crop Laplacian variance that counts as "sharp enough"
+  unit_weights:         # coverage units and how much each matters
+    upper_front: 1.0
+    upper_back: 0.7
+    arms: 0.5
+    lower_front: 1.0
+    lower_back: 0.6
+    legs: 0.7
+    feet: 0.5
+  compare: [uniform, sharpness, gate, coverage]   # strategies scored in the report
+
+export:                 # 9. crops for the tagger
+  person_pad: 0.08
+  region_crops: true
+  jpeg_quality: 92
+
+tag:                    # 11. garment tags per crop (Gemini on Vertex AI; needs gcloud auth application-default login)
+  backend: gemini       # gemini | null (null = no tags, no network)
+  project: itx-ethcolab-dev
+  location: global      # the models available to this project are served from global
+  model: gemini-3.8-flash
+  regions: [person, top, bottom]
+  workers: 8            # parallel model calls
+  attributes: [garment_type, colour, pattern, sleeve_length, neckline, fit, length, material]

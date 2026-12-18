@@ -1,0 +1,21 @@
+{
+ "clip_id": "ff663fe24e3f4695844fcc08775d22ee",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:14:09",
+ "category": "NOT_FASHION",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 8,
+ "sampling_fps": 2,
+ "notes": "person waving hands, photo with Matt Damon",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T19:18:20",
+ "check_note": "",
+ "changed": []
+}

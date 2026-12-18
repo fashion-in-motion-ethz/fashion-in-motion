@@ -1,0 +1,24 @@
+alias,source,approach,usd_per_1000,accuracy,on_front
+D,this experiment,"Gemini Decision 1 (Decisions API), calibrated probabilities",0.19,0.7,True
+E4,this experiment,soft two-step (fashion? x type),0.2,0.72,True
+E14,this experiment,"D's question, NOT_FASHION if P >= 0.3 (jcm)",0.2,0.7,False
+E6,this experiment,one yes/no question per class,0.22,0.74,True
+E16,this experiment,"D first; top-2 gap < 0.2 -> 2nd call, E8",0.24,0.74,False
+E1,this experiment,mean of 5 wordings,0.35,0.74,False
+E2,this experiment,"5 wordings, confidence-weighted",0.35,0.74,False
+E3,this experiment,product of 5 wordings,0.35,0.74,False
+E15,this experiment,"D first; conf < 0.7 -> 2nd call, E8",0.36,0.74,False
+E5,this experiment,5 wordings + soft two-step,0.42,0.74,False
+E7,this experiment,5 wordings + yes/no per class,0.43,0.74,False
+DG,2026-11-23_dev_baseline,"Gemini Decision 1 (Decisions API), calibrated probabilities",0.47,0.72,False
+DE,this experiment,"Gemini Decision 1 (Decisions API), 13 questions in 1 call",0.51,0.7,False
+E8,this experiment,"mean of all (wordings, two-step, yes/no)",0.51,0.74,False
+E10,this experiment,"E8 + per-class bias, 5-fold CV",0.51,0.64,False
+E9,this experiment,E8 + OUTFIT vs COMMENTARY tie-break,0.53,0.6,False
+E11,this experiment,"logistic regression on all answers, 5-fold CV",0.53,0.7,False
+E12,this experiment,"E8, conf < 0.6 -> gemini_static (2026-11-23_dev_baseline)",1.34,0.76,True
+B,2026-11-23_dev_baseline,"Gemini 3.8 Flash, static processing at 1 fps",2.25,0.72,False
+BG,2026-11-23_dev_baseline,"Gemini 3.8 Flash, static processing at 1 fps",3.16,0.72,False
+E13,this experiment,"E8, conf < 0.7 -> gemini_agentic (2026-11-23_dev_baseline)",3.32,0.76,False
+A,2026-11-23_dev_baseline,"Gemini 3.8 Flash, agentic processing",4.98,0.74,False
+AG,2026-11-23_dev_baseline,"Gemini 3.8 Flash, agentic processing",9.72,0.72,False

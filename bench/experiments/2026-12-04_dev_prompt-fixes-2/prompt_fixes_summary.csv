@@ -1,0 +1,6 @@
+variant,what,clips,accuracy,accuracy_low,accuracy_high,not_fashion_recall,fashion_clips_called_not,fashion_type_correct,fixed_vs_control,broke_vs_control,sign_test_p,close_calls_correct,confident_wrong_correct,recall_HAUL,recall_SHOPPING_DISCOVERY,recall_OUTFIT_STYLING,recall_RUNWAYS_EVENTS,recall_FASHION_COMMENTARY,recall_NOT_FASHION
+G0,"round 1: subject, then type question with fixes (= F4)",100,0.88,0.802,0.93,0.88,2,44/50,0,0,1.0,19/25,9/12,2/2,3/5,15/17,22/23,2/3,44/50
+G1,"subject v2, then round-1 type question",100,0.9,0.826,0.945,0.92,2,44/50,2,0,0.5,20/25,10/12,2/2,3/5,15/17,22/23,2/3,46/50
+G2,"subject v2, then type question v2",100,0.9,0.826,0.945,0.92,2,44/50,3,1,0.625,21/25,10/12,2/2,4/5,14/17,22/23,2/3,46/50
+G3,G2; commentary about another topic -> NOT_FASHION (talk question),100,0.9,0.826,0.945,0.92,2,44/50,3,1,0.625,21/25,10/12,2/2,4/5,14/17,22/23,2/3,46/50
+G4,"round-1 subject, then type question v2",100,0.88,0.802,0.93,0.88,2,44/50,1,1,1.0,20/25,9/12,2/2,4/5,14/17,22/23,2/3,44/50

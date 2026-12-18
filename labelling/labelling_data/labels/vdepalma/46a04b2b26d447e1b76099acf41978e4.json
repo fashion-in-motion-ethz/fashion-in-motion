@@ -1,0 +1,46 @@
+{
+ "video_id": "46a04b2b26d447e1b76099acf41978e4",
+ "post_id": "3999661087611796937",
+ "row_index": 60591,
+ "source": "https://static.inditex.com/assets/public/46a0/4b2b/26d447e1b760/99acf41978e4/karenbritchick_3999661087611796937_2026-10-03T08_39_38_8.mp4",
+ "username": "karenbritchick",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:52:55",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "Multiple protagonist walking the runway",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": true
+    },
+    "lower_body": {
+     "front": true,
+     "back": true
+    }
+   }
+  }
+ ],
+ "uncertain": true,
+ "uncertain_reason": "Edge Case: Fashion show with multiple protagonists",
+ "notes": ""
+}

@@ -1,0 +1,174 @@
+{
+ "clip_id": "809fb97270d746fda6f579d0f8a256b6",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:24:55",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "HEELS",
+  "JEWELRY"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "HEELS",
+   "JEWELRY"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:V-NECK",
+     "SLEEVES:SLEEVELESS",
+     "TYPE:MAXI"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 50.0
+     },
+     {
+      "material": "TULLE",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer fabric",
+      "The dress is made of a transparent material."
+     ],
+     [
+      "feather-like trim",
+      "The dress features voluminous, feather-like ruffles on the shoulders and skirt."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEELS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "HEEL HEIGHT:HIGH",
+     "SOLE TYPE:PLATFORM",
+     "TOE SHAPE:ROUND",
+     "TYPE:PUMPS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SUBTYPE:PENDANT NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 80.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 20.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pendant",
+      "The necklace has a distinct pendant hanging from it."
+     ],
+     [
+      "sparkling",
+      "The necklace features sparkling stones."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 60,
+    "list_of_tags": [
+     "SUBTYPE:STATEMENT BRACELET",
+     "TYPE:BRACELET"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 50.0
+     },
+     {
+      "material": "GEMSTONES",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "wide band",
+      "The bracelet has a wide, cuff-like design."
+     ],
+     [
+      "sparkling",
+      "The bracelet appears to be covered in sparkling stones."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C0C0C0",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

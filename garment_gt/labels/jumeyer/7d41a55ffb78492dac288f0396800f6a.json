@@ -1,0 +1,328 @@
+{
+ "clip_id": "7d41a55ffb78492dac288f0396800f6a",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:22:27",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES"
+ ],
+ "unsure": false,
+ "notes": "runway",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:EMBROIDERY",
+     "DETAILS:RUFFLES",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG",
+     "SLEEVES:PUFF SLEEVE"
+    ],
+    "material": [
+     {
+      "material": "TULLE",
+      "pct": 100.0
+     }
+    ],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer overlay",
+      "The dress features a sheer overlay fabric"
+     ],
+     [
+      "floral embroidery",
+      "The dress is covered in small floral embroidery"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F5F5DC",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:CRYSTALS & RHINESTONES",
+     "DETAILS:SEQUINS",
+     "FIT:SLIM FIT",
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:SLEEVELESS",
+     "SLEEVES:STRAPS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "PAINTERLY",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT",
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "textured embellishments",
+      "The dress is heavily textured with various embellishments"
+     ],
+     [
+      "multicolored design",
+      "The dress features a vibrant, multicolored abstract design"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#87CEEB",
+      "pct": 40.0
+     },
+     {
+      "hex": "#FFFACD",
+      "pct": 30.0
+     },
+     {
+      "hex": "#000080",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:SLITS",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:SLEEVELESS",
+     "SLEEVES:STRAPS",
+     "TYPE:SLIP"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lace trim",
+      "The dress features delicate lace trim along the neckline"
+     ],
+     [
+      "high slit",
+      "The dress has a high slit on the skirt"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "NECKLINE:ROUND",
+     "SLEEVES:CAPE"
+    ],
+    "material": [
+     {
+      "material": "CHIFFON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "voluminous silhouette",
+      "The dress has a very wide and voluminous shape"
+     ],
+     [
+      "flutter sleeves",
+      "The dress features large, flowing flutter sleeves"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "DETAILS:TIERED",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:HIGH",
+     "SLEEVES:BELL SLEEVE",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "matching headpiece",
+      "The model is wearing a matching lace head covering"
+     ],
+     [
+      "tiered skirt",
+      "The skirt of the dress is constructed in multiple tiers"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "NECKLINE:ASYMMETRIC",
+     "SLEEVES:LONG",
+     "SLEEVES:STRAPS"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 50.0
+     },
+     {
+      "material": "SHEER",
+      "pct": 50.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "sheer panels",
+      "The dress incorporates sheer fabric panels"
+     ],
+     [
+      "lace inserts",
+      "The dress features decorative lace inserts"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:RUFFLES",
+     "DETAILS:TIERED",
+     "FIT:FLARED",
+     "LENGTH:MAXI",
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [
+     {
+      "material": "LACE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT",
+     "ROMANTIC"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "all-over lace",
+      "The dress is constructed entirely from lace fabric"
+     ],
+     [
+      "ruffled tiers",
+      "The dress features multiple ruffled tiers throughout"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

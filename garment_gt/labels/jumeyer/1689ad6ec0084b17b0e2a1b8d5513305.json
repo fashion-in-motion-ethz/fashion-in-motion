@@ -1,0 +1,191 @@
+{
+ "clip_id": "1689ad6ec0084b17b0e2a1b8d5513305",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:26:49",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "OUTFIT_STYLING",
+ "families": [
+  "BAGS",
+  "GLASSES",
+  "JEANS",
+  "TRENCHES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "GLASSES",
+   "JEANS",
+   "TRENCHES"
+  ],
+  "items": [
+   {
+    "family": "TRENCHES",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:BELTED",
+     "DETAILS:BUTTONS",
+     "DETAILS:CUFF STRAPS",
+     "DETAILS:DOUBLE-BREASTED",
+     "DETAILS:EPAULETTES",
+     "FIT:REGULAR",
+     "LENGTH:CROPPED",
+     "NECKLINE:LAPEL",
+     "SLEEVES:LONG",
+     "TYPE:CLASSIC TRENCH"
+    ],
+    "material": [
+     {
+      "material": "COTTON",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "cropped length",
+      "The trench coat has a cropped length."
+     ],
+     [
+      "wide lapels",
+      "The trench coat features wide lapels."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C2A88D",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEANS",
+    "visible_pct": 95,
+    "list_of_tags": [
+     "DENIM WASH:DARK WASH",
+     "FIT:SLIM FIT",
+     "LENGTH:LONG",
+     "RISE:MID",
+     "TYPE:BOOTCUT"
+    ],
+    "material": [
+     {
+      "material": "DENIM",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "flared hem",
+      "The jeans have a flared hem."
+     ],
+     [
+      "date night style",
+      "The jeans are styled for a date night look."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3A5A78",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "DETAILS:HARDWARE",
+     "DETAILS:TOP HANDLE",
+     "SHAPE:STRUCTURED",
+     "TYPE:POUCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "pyramid shape",
+      "The bag has a distinctive pyramid shape."
+     ],
+     [
+      "ring detail",
+      "The bag features a metal ring detail on the handle."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#F0F0F0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "GLASSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FRAME STYLE:ROUND",
+     "LENS COLOR:SMOKE",
+     "LENS TYPE:TINTED",
+     "TYPE:SUNGLASSES"
+    ],
+    "material": [
+     {
+      "material": "ACETATE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "CASUAL",
+     "CITY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "oversized frames",
+      "The sunglasses have oversized frames."
+     ],
+     [
+      "gradient lenses",
+      "The lenses appear to have a slight gradient tint."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#2A2A2A",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

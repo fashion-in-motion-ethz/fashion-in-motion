@@ -1,0 +1,32 @@
+{
+ "clip_id": "60d5bd0ea78a43f1890c79a7263db40a",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:08:18",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [],
+ "unsure": false,
+ "notes": "closeup skirts in mannequin",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [],
+  "items": [
+   {
+    "family": "UNKNOWN",
+    "visible_pct": 0,
+    "list_of_tags": [],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "UNKNOWN"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": []
+   }
+  ]
+ }
+}

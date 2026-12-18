@@ -1,0 +1,46 @@
+{
+ "video_id": "c494b9468bae4517838c8a7408ce51c5",
+ "post_id": "3994793520511724378",
+ "row_index": 23593,
+ "source": "https://static.inditex.com/assets/public/c494/b946/8bae4517838c/8a7408ce51c5/alexiiak_3994793520511724378_2026-09-26T15_32_51_0.mp4",
+ "username": "alexiiak",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 12.48,
+ "labeler": {
+  "type": "human",
+  "id": "chatoum"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T16:20:30",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "clothes not clearly visible",
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "protagonist changes clothes every half a second"
+}

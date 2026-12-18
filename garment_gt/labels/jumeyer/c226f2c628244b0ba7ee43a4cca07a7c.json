@@ -1,0 +1,358 @@
+{
+ "clip_id": "c226f2c628244b0ba7ee43a4cca07a7c",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T18:07:22",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "PANTS",
+  "SKIRTS",
+  "TOPS"
+ ],
+ "unsure": false,
+ "notes": "runway, too many outfits",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "PANTS",
+   "SKIRTS",
+   "TOPS"
+  ],
+  "items": [
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:SLIM FIT",
+     "NECKLINE:SWEETHEART",
+     "SLEEVES:STRAPLESS",
+     "TYPE:TUBE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "corset style",
+      "The top has a structured corset style design."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#E8E823",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:PLEATED",
+     "FIT:REGULAR",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "lettuce hem",
+      "The skirt features a wavy lettuce hemline."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#C388D9",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "TOPS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:SEQUINS",
+     "FIT:SLIM FIT",
+     "SLEEVES:STRAPLESS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral applique",
+      "The top is covered in textured floral appliques."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#228B22",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "DETAILS:SEQUINS",
+     "FIT:PENCIL",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "PARTY"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "floral applique",
+      "The skirt is covered in textured floral appliques."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#40E0D0",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:PENCIL",
+     "LENGTH:MIDI"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "fur trim",
+      "The skirt features a thick fur or feather trim at the hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8B4513",
+      "pct": 60.0
+     },
+     {
+      "hex": "#FF69B4",
+      "pct": 40.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:APPLIQUÉ",
+     "FIT:SLIM FIT",
+     "LENGTH:MAXI",
+     "NECKLINE:HIGH",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "IKAT",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "shoulder applique",
+      "The dress has a large, prominent floral applique on one shoulder."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#8A2BE2",
+      "pct": 70.0
+     },
+     {
+      "hex": "#4169E1",
+      "pct": 30.0
+     }
+    ]
+   },
+   {
+    "family": "SKIRTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:PENCIL",
+     "LENGTH:KNEE-LENGTH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "feather trim",
+      "The skirt has a voluminous feather trim at the hem."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#008000",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:BOW",
+     "DETAILS:HARDWARE",
+     "LENGTH:MAXI",
+     "SLEEVES:OFF-SHOULDER"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 70.0
+     },
+     {
+      "material": "VELVET",
+      "pct": 30.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "bustier detail",
+      "The dress features a velvet bustier section."
+     ],
+     [
+      "large back bow",
+      "The dress has a very large, contrasting bow at the back."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4A3C31",
+      "pct": 60.0
+     },
+     {
+      "hex": "#000000",
+      "pct": 20.0
+     },
+     {
+      "hex": "#9ACD32",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:DRAPED FRONT",
+     "DETAILS:RUFFLES",
+     "LENGTH:MIDI",
+     "NECKLINE:ROUND",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "exaggerated shoulder",
+      "The dress features one highly structured, exaggerated shoulder."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#DAA520",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "PANTS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:LONG",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "CASUAL"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "slouchy fit",
+      "The trousers have a relaxed, slouchy fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#32CD32",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

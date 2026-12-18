@@ -1,0 +1,32 @@
+{
+ "sha256": "b89c7fa3eaf8f040d1147cb7126153e28ae25f1619573a047f75e4ea08f461db",
+ "frozen_at_utc": "2026-11-30T14:40:11.407+00:00",
+ "git": {
+  "commit": "0ea08ccff2f8a89afe3a409a9823c3d561132994",
+  "dirty": false
+ },
+ "versions": {
+  "google-genai": "3.6.1",
+  "google-cloud-videointelligence": "2.21.0",
+  "google-cloud-storage": "3.17.1"
+ },
+ "frozen": {
+  "model": "gemini-decision-1",
+  "api_version": "v1beta",
+  "task": "short",
+  "questions": {
+   "video_type": {
+    "type": "choice",
+    "instructions": "Main intent of this short Instagram video, for a fashion retailer. NOT_FASHION if clothes are only incidental.",
+    "criteria": {
+     "HAUL": "What have I bought / received?",
+     "SHOPPING_DISCOVERY": "What can I find / buy?",
+     "OUTFIT_STYLING": "What should I wear / how should I style it?",
+     "FASHION_COMMENTARY": "What do I think / know / observe about fashion?",
+     "NOT_FASHION": "Fashion is not really the subject."
+    }
+   }
+  },
+  "worn_threshold": 0.5
+ }
+}

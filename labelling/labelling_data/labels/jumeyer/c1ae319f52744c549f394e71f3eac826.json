@@ -1,0 +1,46 @@
+{
+ "video_id": "c1ae319f52744c549f394e71f3eac826",
+ "post_id": "4001452078489817828",
+ "row_index": 37210,
+ "source": "https://static.inditex.com/assets/public/c1ae/319f/52744c549f39/4e71f3eac826/lofficielitalia_4001452078489817828_2026-10-05T20_00_14_0.mp4",
+ "username": "lofficielitalia",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:19:45",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "woman in black shirt being interviewed",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": false,
+    "feet": false
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": false,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": "It is a gala, there is people in the backround out of focus"
+}

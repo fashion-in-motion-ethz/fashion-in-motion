@@ -1,0 +1,46 @@
+{
+ "video_id": "d6220f2ee61b494e86449e1ad1781b87",
+ "post_id": "3951119209024501254",
+ "row_index": 72644,
+ "source": "https://static.inditex.com/assets/public/d622/0f2e/e61b494e8644/9e1ad1781b87/numero_netherlands_3951119209024501254_2026-07-28T09_37_16_0.mp4",
+ "username": "numero_netherlands",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 20.07,
+ "labeler": {
+  "type": "human",
+  "id": "jumeyer"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-09T12:22:04",
+ "status": "labeled",
+ "useful": true,
+ "not_useful_reason": null,
+ "n_protagonists": 1,
+ "protagonists": [
+  {
+   "id": 1,
+   "description": "man in shorts, striped shirt and short sleeve jacket",
+   "visible": {
+    "head": true,
+    "upper_body": true,
+    "arms": true,
+    "lower_body": true,
+    "feet": true
+   },
+   "views": {
+    "upper_body": {
+     "front": true,
+     "back": false
+    },
+    "lower_body": {
+     "front": true,
+     "back": false
+    }
+   }
+  }
+ ],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

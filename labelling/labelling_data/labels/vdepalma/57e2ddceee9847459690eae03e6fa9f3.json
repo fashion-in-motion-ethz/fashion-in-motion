@@ -1,0 +1,24 @@
+{
+ "video_id": "57e2ddceee9847459690eae03e6fa9f3",
+ "post_id": "3977515850348901772",
+ "row_index": 76836,
+ "source": "https://static.inditex.com/assets/public/57e2/ddce/ee9847459690/eae03e6fa9f3/amandadjerf_3977515850348901772_2026-09-02T19_21_00_2.mp4",
+ "username": "amandadjerf",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 6.83,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:40:04",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}

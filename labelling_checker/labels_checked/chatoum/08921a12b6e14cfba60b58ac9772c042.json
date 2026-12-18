@@ -1,0 +1,32 @@
+{
+ "clip_id": "08921a12b6e14cfba60b58ac9772c042",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:32:42",
+ "category": "OUTFIT_STYLING",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 12,
+   "timestamp_s": 5.5,
+   "source_frame_index": 165
+  },
+  {
+   "frame_number": 26,
+   "timestamp_s": 12.5,
+   "source_frame_index": 375
+  }
+ ],
+ "n_frames_available": 26,
+ "sampling_fps": 2,
+ "notes": "wearing vs styling comparison of black trousers and tee",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:54:31",
+ "check_note": "",
+ "changed": []
+}

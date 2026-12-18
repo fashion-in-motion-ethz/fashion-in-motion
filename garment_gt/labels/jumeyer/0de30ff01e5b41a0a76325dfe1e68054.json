@@ -1,0 +1,62 @@
+{
+ "clip_id": "0de30ff01e5b41a0a76325dfe1e68054",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T14:15:11",
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "SHOPPING_DISCOVERY",
+ "families": [
+  "SHOES"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "SHOES"
+  ],
+  "items": [
+   {
+    "family": "SHOES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "DETAILS:EYELETS",
+     "DETAILS:TIE-UP",
+     "FIT:REGULAR",
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ALMOND",
+     "TYPE:DERBY"
+    ],
+    "material": [
+     {
+      "material": "CANVAS",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "MINIMAL"
+    ],
+    "brand": "JIL SANDER",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "stitched toe cap",
+      "The shoe has a distinct stitched toe cap design."
+     ],
+     [
+      "woven fabric",
+      "The shoe is made from a textured woven fabric."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#A9A9A9",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

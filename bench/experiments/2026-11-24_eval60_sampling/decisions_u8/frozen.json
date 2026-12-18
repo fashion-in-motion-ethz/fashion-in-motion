@@ -1,0 +1,36 @@
+{
+ "model": "gemini-decision-1",
+ "setting": "u8",
+ "frame_setting": {
+  "mode": "uniform",
+  "n_frames": 8
+ },
+ "audio_attached": null,
+ "thinking_level": null,
+ "image_resolution": "low",
+ "prompt_file": null,
+ "prompt_sha256": null,
+ "questions": {
+  "category": {
+   "type": "choice",
+   "instructions": "What is the main intent of this video, i.e. what role does fashion play?",
+   "criteria": {
+    "HAUL": "Showing clothing or accessories the person has recently bought or received: haul, unboxing, try-on haul.",
+    "SHOPPING_DISCOVERY": "Discovering fashion products available to buy, usually while shopping in a store, website or app.",
+    "OUTFIT_STYLING": "Showing, building or inspiring looks: outfit of the day, fit check, get ready with me, how to style.",
+    "FASHION_COMMENTARY": "Fashion itself presented or discussed: opinions, reviews, trends, news, and visualizations of looks, runway shows, red carpet, photoshoots and campaigns, even without commentary.",
+    "NOT_FASHION": "Clothing may appear but fashion is not the subject: storytime, dance, comedy, travel, podcasts, lifestyle."
+   }
+  },
+  "fashion": {
+   "type": "noul",
+   "instructions": "If the clothing/fashion element were removed, would the video lose its purpose? (i.e. is fashion the subject of the video?)",
+   "criteria": {
+    "true_description": "Fashion is necessary to understand the purpose of the video.",
+    "false_description": "The video would make essentially the same sense without the fashion."
+   }
+  }
+ },
+ "location": null,
+ "saved_responses": 60
+}

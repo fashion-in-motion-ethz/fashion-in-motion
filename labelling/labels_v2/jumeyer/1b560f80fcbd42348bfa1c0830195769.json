@@ -1,0 +1,17 @@
+{
+ "clip_id": "1b560f80fcbd42348bfa1c0830195769",
+ "labeler": "jumeyer",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T13:13:36",
+ "category": "NOT_FASHION",
+ "category_unsure": true,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [],
+ "n_frames_available": 26,
+ "sampling_fps": 2,
+ "notes": "the \"accessory\" is a fashion show invitation but it is not a garment"
+}

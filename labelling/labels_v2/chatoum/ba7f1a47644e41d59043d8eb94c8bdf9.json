@@ -1,0 +1,23 @@
+{
+ "clip_id": "ba7f1a47644e41d59043d8eb94c8bdf9",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-20T15:42:37",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "runway",
+ "keyframes": [
+  {
+   "frame_number": 6,
+   "timestamp_s": 2.5,
+   "source_frame_index": 60
+  }
+ ],
+ "n_frames_available": 9,
+ "sampling_fps": 2,
+ "notes": "runway, no commentary"
+}

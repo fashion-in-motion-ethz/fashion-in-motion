@@ -1,0 +1,132 @@
+{
+ "clip_id": "9e3a7813d7a947abb83458d6d791c908",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:46:45",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "DRESSES",
+  "FLATS & LOAFERS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "DRESSES",
+   "FLATS & LOAFERS"
+  ],
+  "items": [
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "DETAILS:FRINGE",
+     "LENGTH:MAXI",
+     "SLEEVES:LONG",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "FLORAL",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structural details",
+      "The dress features 3D structural details on the hips."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3A3B3E",
+      "pct": 80.0
+     },
+     {
+      "hex": "#C83A32",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "FLATS & LOAFERS",
+    "visible_pct": 40,
+    "list_of_tags": [
+     "HEEL HEIGHT:FLAT",
+     "SOLE TYPE:FLAT",
+     "TOE SHAPE:ALMOND",
+     "TYPE:LOAFERS"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#1A1A1A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:CUT-OUTS",
+     "DETAILS:FRINGE",
+     "DETAILS:OPEN BACK",
+     "LENGTH:MAXI",
+     "SLEEVES:LONG",
+     "TYPE:ASYMMETRIC"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 50.0
+     }
+    ],
+    "print": [
+     {
+      "print": "GRAPHIC",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "TREND"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "structural details",
+      "The dress features 3D structural details on the back."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#3A3B3E",
+      "pct": 80.0
+     },
+     {
+      "hex": "#4CAF50",
+      "pct": 20.0
+     }
+    ]
+   }
+  ]
+ }
+}

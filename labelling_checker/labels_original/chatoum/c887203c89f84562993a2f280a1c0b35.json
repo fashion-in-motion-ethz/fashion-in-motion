@@ -1,0 +1,28 @@
+{
+ "clip_id": "c887203c89f84562993a2f280a1c0b35",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:15:03",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 1,
+   "timestamp_s": 0.0,
+   "source_frame_index": 0
+  },
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 120
+  }
+ ],
+ "n_frames_available": 12,
+ "sampling_fps": 2,
+ "notes": "behind the scenes of a shoot, greeting; audio needed"
+}

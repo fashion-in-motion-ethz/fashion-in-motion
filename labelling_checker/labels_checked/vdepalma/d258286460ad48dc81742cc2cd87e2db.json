@@ -1,0 +1,30 @@
+{
+ "clip_id": "d258286460ad48dc81742cc2cd87e2db",
+ "labeler": "vdepalma",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 2,
+ "labeled_at": "2026-11-19T15:53:05",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": true,
+ "difficult": true,
+ "difficult_reason": "the woman is not actually reacting to the garments",
+ "keyframes": [
+  {
+   "frame_number": 2,
+   "timestamp_s": 0.5,
+   "source_frame_index": 12
+  }
+ ],
+ "n_frames_available": 41,
+ "sampling_fps": 2,
+ "notes": "woman in clothing brand event",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:37:04",
+ "check_note": "",
+ "changed": [
+  "category_unsure",
+  "difficult"
+ ]
+}

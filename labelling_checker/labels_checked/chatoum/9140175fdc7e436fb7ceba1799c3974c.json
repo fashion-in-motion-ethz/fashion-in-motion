@@ -1,0 +1,27 @@
+{
+ "clip_id": "9140175fdc7e436fb7ceba1799c3974c",
+ "labeler": "chatoum",
+ "guide_version": "v4-intent-taxonomy-2026-11-17",
+ "status": "done",
+ "role": "main",
+ "round": 1,
+ "labeled_at": "2026-11-20T15:30:04",
+ "category": "FASHION_COMMENTARY",
+ "category_unsure": false,
+ "difficult": false,
+ "difficult_reason": "",
+ "keyframes": [
+  {
+   "frame_number": 9,
+   "timestamp_s": 4.0,
+   "source_frame_index": 120
+  }
+ ],
+ "n_frames_available": 17,
+ "sampling_fps": 2,
+ "notes": "front row",
+ "checked_by": "jumeyer",
+ "checked_at": "2026-11-22T18:53:32",
+ "check_note": "",
+ "changed": []
+}

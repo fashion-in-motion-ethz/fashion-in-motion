@@ -1,0 +1,240 @@
+{
+ "clip_id": "46a04b2b26d447e1b76099acf41978e4",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T16:48:16",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "COATS",
+  "DRESSES",
+  "JUMPSUITS"
+ ],
+ "unsure": true,
+ "notes": "runway but the people look too far away, hard to identify details",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "COATS",
+   "DRESSES",
+   "JUMPSUITS"
+  ],
+  "items": [
+   {
+    "family": "COATS",
+    "visible_pct": 90,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "NECKLINE:HOODED",
+     "TYPE:CAPE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hooded cape",
+      "The garment is a large hooded cape."
+     ],
+     [
+      "bright color",
+      "The coat is a very bright, solid color."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFF00",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MAXI",
+     "SLEEVES:CAPE",
+     "TYPE:MAXI"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "draped back",
+      "The dress has a draped back design."
+     ],
+     [
+      "flowing silhouette",
+      "The dress has a loose, flowing silhouette."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#B22222",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JUMPSUITS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH OF LEG:MAXI",
+     "SLEEVES:LONG"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "balloon legs",
+      "The jumpsuit has voluminous, balloon-style legs."
+     ],
+     [
+      "loose fit",
+      "The garment has a very loose, relaxed fit."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#ADD8E6",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MIDI",
+     "NECKLINE:HOODED",
+     "TYPE:CAPE"
+    ],
+    "material": [],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "hooded cape",
+      "The garment is a hooded cape."
+     ],
+     [
+      "voluminous shape",
+      "The coat has a large, voluminous shape."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#4169E1",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "DRESSES",
+    "visible_pct": 70,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH:MAXI",
+     "SLEEVES:SLEEVELESS"
+    ],
+    "material": [],
+    "print": [
+     {
+      "print": "COLORBLOCK",
+      "pct": 100.0
+     }
+    ],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "colorblock design",
+      "The dress features a colorblock pattern."
+     ],
+     [
+      "sleeveless maxi",
+      "The dress is a sleeveless maxi style."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#000000",
+      "pct": 50.0
+     },
+     {
+      "hex": "#008080",
+      "pct": 30.0
+     },
+     {
+      "hex": "#0000FF",
+      "pct": 20.0
+     }
+    ]
+   },
+   {
+    "family": "COATS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "FIT:OVERSIZED",
+     "LENGTH:MIDI",
+     "NECKLINE:HOODED",
+     "TYPE:CAPE"
+    ],
+    "material": [
+     {
+      "material": "SHEER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "EVENT"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "translucent fabric",
+      "The cape is made of a sheer, translucent material."
+     ],
+     [
+      "hooded design",
+      "The garment features a hood."
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#FFFFFF",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

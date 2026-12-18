@@ -1,0 +1,226 @@
+{
+ "clip_id": "580c69234f09410c931e48d08a177e3c",
+ "labeler": "jumeyer",
+ "labeled_at": "2026-12-03T17:01:06",
+ "blind": false,
+ "rules": "inditex-tagging-prompt (women, main subject, staged standalone items; no racks)",
+ "video_type": "FASHION_COMMENTARY",
+ "families": [
+  "BAGS",
+  "HEAD ACCESSORIES",
+  "JEWELRY",
+  "JUMPSUITS",
+  "SANDALS"
+ ],
+ "unsure": false,
+ "notes": "",
+ "draft": {
+  "model": "gemini-3.1-pro-preview",
+  "source": "both",
+  "families": [
+   "BAGS",
+   "HEAD ACCESSORIES",
+   "JEWELRY",
+   "JUMPSUITS",
+   "SANDALS"
+  ],
+  "items": [
+   {
+    "family": "JUMPSUITS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "FIT:REGULAR",
+     "LENGTH OF LEG:MAXI",
+     "NECKLINE:V-NECK",
+     "SLEEVES:STRAPS",
+     "TYPE:SLIP",
+     "TYPE:WIDE LEG"
+    ],
+    "material": [
+     {
+      "material": "SILK",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "teal color",
+      "The jumpsuit is a dark teal color"
+     ],
+     [
+      "fluid drape",
+      "The fabric has a fluid, relaxed drape"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A5F6A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "SHAPE:LARGE",
+     "SHAPE:SLOUCHY"
+    ],
+    "material": [
+     {
+      "material": "SUEDE",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "held under arm",
+      "The large bag is carried tucked under the arm"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#1A5F6A",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "BAGS",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SHAPE:MINI",
+     "TYPE:POUCH"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "neck lanyard",
+      "The small pouch is worn around the neck on a cord"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "JEWELRY",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "SUBTYPE:CHAIN NECKLACE",
+     "SUBTYPE:LONG NECKLACE",
+     "TYPE:NECKLACES"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "chunky chain",
+      "The necklace features a chunky chain design"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D3D3D3",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "SANDALS",
+    "visible_pct": 80,
+    "list_of_tags": [
+     "DETAILS:TOE POST",
+     "HEEL HEIGHT:FLAT",
+     "TYPE:THONG"
+    ],
+    "material": [
+     {
+      "material": "LEATHER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [],
+    "colour_hex": [
+     {
+      "hex": "#111111",
+      "pct": 100.0
+     }
+    ]
+   },
+   {
+    "family": "HEAD ACCESSORIES",
+    "visible_pct": 100,
+    "list_of_tags": [
+     "TYPE:HEADBAND"
+    ],
+    "material": [
+     {
+      "material": "SILVER",
+      "pct": 100.0
+     }
+    ],
+    "print": [],
+    "style_look": [
+     "SOPHISTICATED"
+    ],
+    "brand": "UNKNOWN",
+    "model": "UNKNOWN",
+    "candidate_tags": [
+     [
+      "forehead piece",
+      "The accessory is worn across the forehead"
+     ]
+    ],
+    "colour_hex": [
+     {
+      "hex": "#D3D3D3",
+      "pct": 100.0
+     }
+    ]
+   }
+  ]
+ }
+}

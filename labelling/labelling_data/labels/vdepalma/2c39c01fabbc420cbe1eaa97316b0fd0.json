@@ -1,0 +1,24 @@
+{
+ "video_id": "2c39c01fabbc420cbe1eaa97316b0fd0",
+ "post_id": "4000608667934035379",
+ "row_index": 83559,
+ "source": "https://static.inditex.com/assets/public/2c39/c01f/abbc420cbe1e/aa97316b0fd0/nouraridaofficial_4000608667934035379_2026-10-04T16_02_18_5.mp4",
+ "username": "nouraridaofficial",
+ "role": "main",
+ "start_s": 0,
+ "duration_s": 2.7,
+ "labeler": {
+  "type": "human",
+  "id": "vdepalma"
+ },
+ "guide_version": "v3",
+ "labeled_at": "2026-11-07T22:36:44",
+ "status": "labeled",
+ "useful": false,
+ "not_useful_reason": "no person",
+ "n_protagonists": 0,
+ "protagonists": [],
+ "uncertain": false,
+ "uncertain_reason": null,
+ "notes": ""
+}
